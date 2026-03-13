@@ -1,0 +1,509 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>respaldo_real</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #eef3f8;
+      --surface: #ffffff;
+      --fg: #0f172a;
+      --muted: #64748b;
+      --border: #dbe4ef;
+      --header: #1565c0;
+      --header-fg: #ffffff;
+      --chip-in: #e8f5e9;
+      --chip-in-fg: #1b5e20;
+      --chip-out: #e3f2fd;
+      --chip-out-fg: #0d47a1;
+      --chip-status: #fff3e0;
+      --chip-status-fg: #e65100;
+      --shadow: 0 8px 24px rgba(15, 23, 42, 0.09);
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 16px;
+      font-family: "Roboto", "Segoe UI", sans-serif;
+      color: var(--fg);
+      background: var(--bg);
+    }
+    h1 {
+      margin: 0 0 8px 0;
+      font-size: 1.35rem;
+    }
+    .meta {
+      color: var(--muted);
+      font-size: 0.9rem;
+      line-height: 1.45;
+      margin-bottom: 10px;
+    }
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+      gap: 8px;
+      margin-bottom: 10px;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      box-shadow: var(--shadow);
+      padding: 9px 10px;
+    }
+    .card .label {
+      display: block;
+      color: var(--muted);
+      text-transform: uppercase;
+      letter-spacing: 0.03em;
+      font-size: 0.73rem;
+      margin-bottom: 4px;
+      font-weight: 500;
+    }
+    .card .value {
+      font-size: 1.05rem;
+      font-weight: 700;
+    }
+    .panel {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      box-shadow: var(--shadow);
+      margin-bottom: 10px;
+      overflow: hidden;
+    }
+    .panel h2 {
+      margin: 0;
+      padding: 9px 10px;
+      font-size: 1rem;
+      border-bottom: 1px solid var(--border);
+      background: #f7fbff;
+    }
+    .toolbar {
+      display: flex;
+      gap: 8px;
+      align-items: center;
+      flex-wrap: wrap;
+      padding: 8px 10px;
+      border-bottom: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 0.82rem;
+    }
+    .toolbar input {
+      border: 1px solid #cbd5e1;
+      border-radius: 8px;
+      padding: 5px 8px;
+      font-size: 0.82rem;
+      min-width: 220px;
+    }
+    .toolbar button {
+      border: 0;
+      border-radius: 999px;
+      background: #1976d2;
+      color: #fff;
+      font-size: 0.8rem;
+      font-weight: 500;
+      padding: 5px 12px;
+      cursor: pointer;
+      box-shadow: 0 2px 8px rgba(25, 118, 210, 0.35);
+    }
+    .toolbar button:disabled {
+      opacity: 0.5;
+      box-shadow: none;
+      cursor: not-allowed;
+    }
+    .table-wrap {
+      overflow-x: auto;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      min-width: 1020px;
+    }
+    th {
+      background: var(--header);
+      color: var(--header-fg);
+      text-align: left;
+      font-size: 0.78rem;
+      padding: 7px 8px;
+      font-weight: 600;
+      position: sticky;
+      top: 0;
+      z-index: 1;
+      white-space: nowrap;
+    }
+    td {
+      border-top: 1px solid var(--border);
+      font-size: 0.78rem;
+      padding: 4px 8px;
+      line-height: 1.25;
+      vertical-align: middle;
+      white-space: nowrap;
+    }
+    tbody tr:nth-child(even) {
+      background: #f8fbff;
+    }
+    td.msg {
+      max-width: 300px;
+      white-space: normal;
+      word-break: break-word;
+      display: -webkit-box;
+      -webkit-line-clamp: 2;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+    }
+    td.det {
+      max-width: 160px;
+      white-space: normal;
+    }
+    details > summary {
+      cursor: pointer;
+      list-style: none;
+      display: inline-block;
+      padding: 1px 8px;
+      border-radius: 999px;
+      background: #e8eef7;
+      color: #334155;
+      font-size: 0.72rem;
+      font-weight: 500;
+    }
+    details > summary::-webkit-details-marker {
+      display: none;
+    }
+    pre {
+      margin: 6px 0 0 0;
+      max-width: 420px;
+      max-height: 200px;
+      overflow: auto;
+      padding: 6px;
+      border-radius: 8px;
+      border: 1px solid #e2e8f0;
+      background: #f8fafc;
+      font-family: Consolas, monospace;
+      font-size: 0.72rem;
+      white-space: pre-wrap;
+      word-break: break-word;
+    }
+    .chip {
+      display: inline-block;
+      padding: 1px 8px;
+      border-radius: 999px;
+      font-size: 0.72rem;
+      font-weight: 600;
+      white-space: nowrap;
+    }
+    .chip.inbound {
+      background: var(--chip-in);
+      color: var(--chip-in-fg);
+    }
+    .chip.outbound {
+      background: var(--chip-out);
+      color: var(--chip-out-fg);
+    }
+    .chip.status {
+      background: var(--chip-status);
+      color: var(--chip-status-fg);
+    }
+    .chip.event {
+      background: #e8eef7;
+      color: #334155;
+      font-weight: 500;
+    }
+    .small {
+      font-size: 0.75rem;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <h1>respaldo_real (webhook)</h1>
+  <div class="meta">
+    Generado (UTC): 2026-02-20T01:51:39.864467+00:00<br/>
+    Hora mostrada con offset: -03:00<br/>
+    Dia local filtrado: 2026-02-19<br/>
+    Filtro user_id: 56935281354<br/>
+    Origen: solo eventos reales recibidos por webhook/API (sin OCR).<br/>
+    Endpoint listener: http://127.0.0.1:8000/respaldo-real-data?utc_offset=-03%3A00&amp;local_day=2026-02-19&amp;direction=chat&amp;user_id=56935281354
+  </div>
+
+  <div class="cards">
+    <div class="card">
+      <span class="label">numero respaldo</span>
+      <span class="value" id="summaryNumero">56935281354</span>
+    </div>
+    <div class="card">
+      <span class="label">contactos respaldo</span>
+      <span class="value" id="summaryContactos">1</span>
+    </div>
+    <div class="card">
+      <span class="label">mensajes respaldo</span>
+      <span class="value" id="summaryMensajes">48</span>
+    </div>
+    <div class="card">
+      <span class="label">inbound</span>
+      <span class="value" id="summaryInbound">33</span>
+    </div>
+    <div class="card">
+      <span class="label">outbound</span>
+      <span class="value" id="summaryOutbound">15</span>
+    </div>
+    <div class="card">
+      <span class="label">status</span>
+      <span class="value" id="summaryStatus">0</span>
+    </div>
+  </div>
+
+  <div class="panel">
+    <h2>Contactos respaldados</h2>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>user_id</th>
+            <th>nombre_usuario</th>
+            <th>mensajes</th>
+            <th>ultimo_evento_utc</th>
+            <th>ultimo_mensaje</th>
+          </tr>
+        </thead>
+        <tbody id="contactsBody"></tbody>
+      </table>
+    </div>
+  </div>
+
+  <div class="panel">
+    <h2>Mensajes respaldados</h2>
+    <div class="toolbar">
+      <input id="searchInput" type="text" placeholder="Buscar por user, nombre, mensaje, event..." />
+      <button id="prevBtn" type="button">Anterior</button>
+      <button id="nextBtn" type="button">Siguiente</button>
+      <span id="pageInfo">Pagina 1/1</span>
+      <span id="countInfo">Registros: 0</span>
+      <span class="small" id="refreshInfo"></span>
+    </div>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>hora_evento</th>
+            <th>user_id</th>
+            <th>nombre_usuario</th>
+            <th>direction</th>
+            <th>event_name</th>
+            <th>mensaje_o_status</th>
+            <th>message_id</th>
+            <th>ip_address</th>
+            <th>details</th>
+          </tr>
+        </thead>
+        <tbody id="eventsBody"></tbody>
+      </table>
+    </div>
+  </div>
+
+  <script>
+    const endpointUrl = "http://127.0.0.1:8000/respaldo-real-data?utc_offset=-03%3A00&local_day=2026-02-19&direction=chat&user_id=56935281354";
+    let contactsData = [{"user_id": "56935281354", "profile_name": "Javi Parada", "messages_count": 48, "last_event_utc": "2026-02-19T20:31:18+00:00", "last_message_preview": "como estas"}];
+    let eventsData = [{"id": 219, "created_at_utc": "2026-02-19T20:31:18+00:00", "created_at_local": "2026-02-19 17:31", "user_id": "56935281354", "event_name": "whatsapp_reply", "direction": "inbound", "message_text": "como estas", "profile_name": "Javi Parada", "message_id": "wamid.HBgLNTY5MzUyODEzNTQVAgASGBYzRUIwMjFGRjQyOUVBQjA2NURCNDQ0AA==", "phone": "", "ip_address": "2a03:2880:22ff:73::", "status": "", "details_json": "{\"message_id\":\"wamid.HBgLNTY5MzUyODEzNTQVAgASGBYzRUIwMjFGRjQyOUVBQjA2NURCNDQ0AA==\",\"message_type\":\"text\",\"text\":\"como estas\",\"text_normalized\":\"como estas\",\"text_source\":\"text.body\",\"intent\":\"otro\",\"intent_score\":0.571,\"has_text\":true,\"profile_name\":\"Javi Parada\",\"from\":\"56935281354\",\"raw_message\":{\"from\":\"56935281354\",\"id\":\"wamid.HBgLNTY5MzUyODEzNTQVAgASGBYzRUIwMjFGRjQyOUVBQjA2NURCNDQ0AA==\",\"timestamp\":\"1771533078\",\"text\":{\"body\":\"como estas\"},\"type\":\"text\"}}"}, {"id": 217, "created_at_utc": "2026-02-19T20:30:55+00:00", "created_at_local": "2026-02-19 17:30", "user_id": "56935281354", "event_name": "whatsapp_reply", "direction": "inbound", "message_text": "Hola2", "profile_name": "Javi Parada", "message_id": "wamid.HBgLNTY5MzUyODEzNTQVAgASGBYzRUIwNTk4NkRBRDQzNzhCMTEwN0Y4AA==", "phone": "", "ip_address": "2a03:2880:21ff:9::", "status": "", "details_json": "{\"message_id\":\"wamid.HBgLNTY5MzUyODEzNTQVAgASGBYzRUIwNTk4NkRBRDQzNzhCMTEwN0Y4AA==\",\"message_type\":\"text\",\"text\":\"Hola2\",\"text_normalized\":\"hola2\",\"text_source\":\"text.body\",\"intent\":\"otro\",\"intent_score\":0.5,\"has_text\":true,\"profile_name\":\"Javi Parada\",\"from\":\"56935281354\",\"raw_message\":{\"from\":\"56935281354\",\"id\":\"wamid.HBgLNTY5MzUyODEzNTQVAgASGBYzRUIwNTk4NkRBRDQzNzhCMTEwN0Y4AA==\",\"timestamp\":\"1771533055\",\"text\":{\"body\":\"Hola2\"},\"type\":\"text\"}}"}, {"id": 215, "created_at_utc": "2026-02-19T20:30:49+00:00", "created_at_local": "2026-02-19 17:30", "user_id": "56935281354", "event_name": "whatsapp_reply", "direction": "inbound", "message_text": "Hola", "profile_name": "Javi Parada", "message_id": "wamid.HBgLNTY5MzUyODEzNTQVAgASGBYzRUIwOTQ4RTlCMzQ1OTAwRjIwQUU3AA==", "phone": "", "ip_address": "2a03:2880:22ff:9::", "status": "", "details_json": "{\"message_id\":\"wamid.HBgLNTY5MzUyODEzNTQVAgASGBYzRUIwOTQ4RTlCMzQ1OTAwRjIwQUU3AA==\",\"message_type\":\"text\",\"text\":\"Hola\",\"text_normalized\":\"hola\",\"text_source\":\"text.body\",\"intent\":\"otro\",\"intent_score\":0.571,\"has_text\":true,\"profile_name\":\"Javi Parada\",\"from\":\"56935281354\",\"raw_message\":{\"from\":\"56935281354\",\"id\":\"wamid.HBgLNTY5MzUyODEzNTQVAgASGBYzRUIwOTQ4RTlCMzQ1OTAwRjIwQUU3AA==\",\"timestamp\":\"1771533049\",\"text\":{\"body\":\"Hola\"},\"type\":\"text\"}}"}, {"id": 213, "created_at_utc": "2026-02-19T20:30:22+00:00", "created_at_local": "2026-02-19 17:30", "user_id": "56935281354", "event_name": "whatsapp_reply", "direction": "inbound", "message_text": "fff", "profile_name": "Javi Parada", "message_id": "wamid.HBgLNTY5MzUyODEzNTQVAgASGBYzRUIwNjAwOUE3QzExM0VCRDJCODIzAA==", "phone": "", "ip_address": "2a03:2880:10ff:72::", "status": "", "details_json": "{\"message_id\":\"wamid.HBgLNTY5MzUyODEzNTQVAgASGBYzRUIwNjAwOUE3QzExM0VCRDJCODIzAA==\",\"message_type\":\"text\",\"text\":\"fff\",\"text_normalized\":\"ff\",\"text_source\":\"text.body\",\"intent\":\"otro\",\"intent_score\":0.222,\"has_text\":true,\"profile_name\":\"Javi Parada\",\"from\":\"56935281354\",\"raw_message\":{\"from\":\"56935281354\",\"id\":\"wamid.HBgLNTY5MzUyODEzNTQVAgASGBYzRUIwNjAwOUE3QzExM0VCRDJCODIzAA==\",\"timestamp\":\"1771533022\",\"text\":{\"body\":\"fff\"},\"type\":\"text\"}}"}, {"id": 221, "created_at_utc": "2026-02-19T20:13:47+00:00", "created_at_local": "2026-02-19 17:13", "user_id": "56935281354", "event_name": "whatsapp_reply", "direction": "inbound", "message_text": "grasi", "profile_name": "Javi Parada", "message_id": "wamid.HBgLNTY5MzUyODEzNTQVAgASGBYzRUIwRDVGNDdBN0Q5QTA3ODlFNTczAA==", "phone": "", "ip_address": "2a03:2880:22ff:74::", "status": "", "details_json": "{\"message_id\":\"wamid.HBgLNTY5MzUyODEzNTQVAgASGBYzRUIwRDVGNDdBN0Q5QTA3ODlFNTczAA==\",\"message_type\":\"text\",\"text\":\"grasi\",\"text_normalized\":\"grasi\",\"text_source\":\"text.body\",\"intent\":\"otro\",\"intent_score\":0.571,\"has_text\":true,\"profile_name\":\"Javi Parada\",\"from\":\"56935281354\",\"raw_message\":{\"from\":\"56935281354\",\"id\":\"wamid.HBgLNTY5MzUyODEzNTQVAgASGBYzRUIwRDVGNDdBN0Q5QTA3ODlFNTczAA==\",\"timestamp\":\"1771532027\",\"text\":{\"body\":\"grasi\"},\"type\":\"text\"}}"}, {"id": 223, "created_at_utc": "2026-02-19T20:12:51+00:00", "created_at_local": "2026-02-19 17:12", "user_id": "56935281354", "event_name": "whatsapp_reply", "direction": "inbound", "message_text": "sd", "profile_name": "Javi Parada", "message_id": "wamid.HBgLNTY5MzUyODEzNTQVAgASGBYzRUIwOEJFRTQ0MjJCNjY4MkYyOTQxAA==", "phone": "", "ip_address": "2a03:2880:21ff:71::", "status": "", "details_json": "{\"message_id\":\"wamid.HBgLNTY5MzUyODEzNTQVAgASGBYzRUIwOEJFRTQ0MjJCNjY4MkYyOTQxAA==\",\"message_type\":\"text\",\"text\":\"sd\",\"text_normalized\":\"sd\",\"text_source\":\"text.body\",\"intent\":\"otro\",\"intent_score\":0.5,\"has_text\":true,\"profile_name\":\"Javi Parada\",\"from\":\"56935281354\",\"raw_message\":{\"from\":\"56935281354\",\"id\":\"wamid.HBgLNTY5MzUyODEzNTQVAgASGBYzRUIwOEJFRTQ0MjJCNjY4MkYyOTQxAA==\",\"timestamp\":\"1771531971\",\"text\":{\"body\":\"sd\"},\"type\":\"text\"}}"}, {"id": 225, "created_at_utc": "2026-02-19T20:12:16+00:00", "created_at_local": "2026-02-19 17:12", "user_id": "56935281354", "event_name": "whatsapp_reply", "direction": "inbound", "message_text": "que talca", "profile_name": "Javi Parada", "message_id": "wamid.HBgLNTY5MzUyODEzNTQVAgASGBYzRUIwNEJCRDY0NkY3QjY4NDQ2MUQ4AA==", "phone": "", "ip_address": "2a03:2880:12ff:70::", "status": "", "details_json": "{\"message_id\":\"wamid.HBgLNTY5MzUyODEzNTQVAgASGBYzRUIwNEJCRDY0NkY3QjY4NDQ2MUQ4AA==\",\"message_type\":\"text\",\"text\":\"que talca\",\"text_normalized\":\"que talca\",\"text_source\":\"text.body\",\"intent\":\"otro\",\"intent_score\":0.5,\"has_text\":true,\"profile_name\":\"Javi Parada\",\"from\":\"56935281354\",\"raw_message\":{\"from\":\"56935281354\",\"id\":\"wamid.HBgLNTY5MzUyODEzNTQVAgASGBYzRUIwNEJCRDY0NkY3QjY4NDQ2MUQ4AA==\",\"timestamp\":\"1771531936\",\"text\":{\"body\":\"que talca\"},\"type\":\"text\"}}"}, {"id": 211, "created_at_utc": "2026-02-19T19:47:36+00:00", "created_at_local": "2026-02-19 16:47", "user_id": "56935281354", "event_name": "whatsapp_reply", "direction": "inbound", "message_text": "sdfsdfsdf", "profile_name": "Javi Parada", "message_id": "wamid.HBgLNTY5MzUyODEzNTQVAgASGBYzRUIwRjI5ODJDRjVENTI3RDA0NUE0AA==", "phone": "", "ip_address": "2a03:2880:21ff:4c::", "status": "", "details_json": "{\"message_id\":\"wamid.HBgLNTY5MzUyODEzNTQVAgASGBYzRUIwRjI5ODJDRjVENTI3RDA0NUE0AA==\",\"message_type\":\"text\",\"text\":\"sdfsdfsdf\",\"text_normalized\":\"sdfsdfsdf\",\"text_source\":\"text.body\",\"intent\":\"otro\",\"intent_score\":0.308,\"has_text\":true,\"profile_name\":\"Javi Parada\",\"from\":\"56935281354\",\"raw_message\":{\"from\":\"56935281354\",\"id\":\"wamid.HBgLNTY5MzUyODEzNTQVAgASGBYzRUIwRjI5ODJDRjVENTI3RDA0NUE0AA==\",\"timestamp\":\"1771530456\",\"text\":{\"body\":\"sdfsdfsdf\"},\"type\":\"text\"}}"}, {"id": 209, "created_at_utc": "2026-02-19T18:41:28+00:00", "created_at_local": "2026-02-19 15:41", "user_id": "56935281354", "event_name": "whatsapp_reply", "direction": "inbound", "message_text": "sdf", "profile_name": "Javi Parada", "message_id": "wamid.HBgLNTY5MzUyODEzNTQVAgASGBYzRUIwM0Q5Q0EzREYzQjk1RUZFRjdBAA==", "phone": "", "ip_address": "2a03:2880:22ff:55::", "status": "", "details_json": "{\"message_id\":\"wamid.HBgLNTY5MzUyODEzNTQVAgASGBYzRUIwM0Q5Q0EzREYzQjk1RUZFRjdBAA==\",\"message_type\":\"text\",\"text\":\"sdf\",\"text_normalized\":\"sdf\",\"text_source\":\"text.body\",\"intent\":\"otro\",\"intent_score\":0.4,\"has_text\":true,\"profile_name\":\"Javi Parada\",\"from\":\"56935281354\",\"raw_message\":{\"from\":\"56935281354\",\"id\":\"wamid.HBgLNTY5MzUyODEzNTQVAgASGBYzRUIwM0Q5Q0EzREYzQjk1RUZFRjdBAA==\",\"timestamp\":\"1771526488\",\"text\":{\"body\":\"sdf\"},\"type\":\"text\"}}"}, {"id": 207, "created_at_utc": "2026-02-19T18:36:28+00:00", "created_at_local": "2026-02-19 15:36", "user_id": "56935281354", "event_name": "whatsapp_reply", "direction": "inbound", "message_text": "kajsdskajd", "profile_name": "Javi Parada", "message_id": "wamid.HBgLNTY5MzUyODEzNTQVAgASGBYzRUIwMDZDRjI2MkUyMzA2OUJCRDU4AA==", "phone": "", "ip_address": "2a03:2880:22ff:46::", "status": "", "details_json": "{\"message_id\":\"wamid.HBgLNTY5MzUyODEzNTQVAgASGBYzRUIwMDZDRjI2MkUyMzA2OUJCRDU4AA==\",\"message_type\":\"text\",\"text\":\"kajsdskajd\",\"text_normalized\":\"kajsdskajd\",\"text_source\":\"text.body\",\"intent\":\"otro\",\"intent_score\":0.4,\"has_text\":true,\"profile_name\":\"Javi Parada\",\"from\":\"56935281354\",\"raw_message\":{\"from\":\"56935281354\",\"id\":\"wamid.HBgLNTY5MzUyODEzNTQVAgASGBYzRUIwMDZDRjI2MkUyMzA2OUJCRDU4AA==\",\"timestamp\":\"1771526188\",\"text\":{\"body\":\"kajsdskajd\"},\"type\":\"text\"}}"}, {"id": 205, "created_at_utc": "2026-02-19T18:28:51+00:00", "created_at_local": "2026-02-19 15:28", "user_id": "56935281354", "event_name": "whatsapp_reply", "direction": "inbound", "message_text": "holaaa", "profile_name": "Javi Parada", "message_id": "wamid.HBgLNTY5MzUyODEzNTQVAgASGBYzRUIwNDYxQjQzMzdDRTkyMkY1QTI3AA==", "phone": "", "ip_address": "2a03:2880:10ff:6::", "status": "", "details_json": "{\"message_id\":\"wamid.HBgLNTY5MzUyODEzNTQVAgASGBYzRUIwNDYxQjQzMzdDRTkyMkY1QTI3AA==\",\"message_type\":\"text\",\"text\":\"holaaa\",\"text_normalized\":\"holaa\",\"text_source\":\"text.body\",\"intent\":\"otro\",\"intent_score\":0.5,\"has_text\":true,\"profile_name\":\"Javi Parada\",\"from\":\"56935281354\",\"raw_message\":{\"from\":\"56935281354\",\"id\":\"wamid.HBgLNTY5MzUyODEzNTQVAgASGBYzRUIwNDYxQjQzMzdDRTkyMkY1QTI3AA==\",\"timestamp\":\"1771525731\",\"text\":{\"body\":\"holaaa\"},\"type\":\"text\"}}"}, {"id": 203, "created_at_utc": "2026-02-19T18:23:04+00:00", "created_at_local": "2026-02-19 15:23", "user_id": "56935281354", "event_name": "whatsapp_reply", "direction": "inbound", "message_text": "te digo", "profile_name": "Javi Parada", "message_id": "wamid.HBgLNTY5MzUyODEzNTQVAgASGBYzRUIwNTM2RTEwRUM5RDc0RUJDNzE1AA==", "phone": "", "ip_address": "2a03:2880:22ff:70::", "status": "", "details_json": "{\"message_id\":\"wamid.HBgLNTY5MzUyODEzNTQVAgASGBYzRUIwNTM2RTEwRUM5RDc0RUJDNzE1AA==\",\"message_type\":\"text\",\"text\":\"te digo\",\"text_normalized\":\"te digo\",\"text_source\":\"text.body\",\"intent\":\"otro\",\"intent_score\":0.462,\"has_text\":true,\"profile_name\":\"Javi Parada\",\"from\":\"56935281354\",\"raw_message\":{\"from\":\"56935281354\",\"id\":\"wamid.HBgLNTY5MzUyODEzNTQVAgASGBYzRUIwNTM2RTEwRUM5RDc0RUJDNzE1AA==\",\"timestamp\":\"1771525384\",\"text\":{\"body\":\"te digo\"},\"type\":\"text\"}}"}, {"id": 201, "created_at_utc": "2026-02-19T18:20:02+00:00", "created_at_local": "2026-02-19 15:20", "user_id": "56935281354", "event_name": "whatsapp_reply", "direction": "inbound", "message_text": "hola", "profile_name": "Javi Parada", "message_id": "wamid.HBgLNTY5MzUyODEzNTQVAgASGBYzRUIwNzgxMjAxQkYwRUYxODRFNzE2AA==", "phone": "", "ip_address": "2a03:2880:12ff:7::", "status": "", "details_json": "{\"message_id\":\"wamid.HBgLNTY5MzUyODEzNTQVAgASGBYzRUIwNzgxMjAxQkYwRUYxODRFNzE2AA==\",\"message_type\":\"text\",\"text\":\"hola\",\"text_normalized\":\"hola\",\"text_source\":\"text.body\",\"intent\":\"otro\",\"intent_score\":0.571,\"has_text\":true,\"profile_name\":\"Javi Parada\",\"from\":\"56935281354\",\"raw_message\":{\"from\":\"56935281354\",\"id\":\"wamid.HBgLNTY5MzUyODEzNTQVAgASGBYzRUIwNzgxMjAxQkYwRUYxODRFNzE2AA==\",\"timestamp\":\"1771525202\",\"text\":{\"body\":\"hola\"},\"type\":\"text\"}}"}, {"id": 199, "created_at_utc": "2026-02-19T18:16:02+00:00", "created_at_local": "2026-02-19 15:16", "user_id": "56935281354", "event_name": "whatsapp_reply", "direction": "inbound", "message_text": "macanudio", "profile_name": "Javi Parada", "message_id": "wamid.HBgLNTY5MzUyODEzNTQVAgASGBYzRUIwNzI4RTMwODU0MDc1MkREQTEwAA==", "phone": "", "ip_address": "2a03:2880:10ff:71::", "status": "", "details_json": "{\"message_id\":\"wamid.HBgLNTY5MzUyODEzNTQVAgASGBYzRUIwNzI4RTMwODU0MDc1MkREQTEwAA==\",\"message_type\":\"text\",\"text\":\"macanudio\",\"text_normalized\":\"macanudio\",\"text_source\":\"text.body\",\"intent\":\"otro\",\"intent_score\":0.632,\"has_text\":true,\"profile_name\":\"Javi Parada\",\"from\":\"56935281354\",\"raw_message\":{\"from\":\"56935281354\",\"id\":\"wamid.HBgLNTY5MzUyODEzNTQVAgASGBYzRUIwNzI4RTMwODU0MDc1MkREQTEwAA==\",\"timestamp\":\"1771524962\",\"text\":{\"body\":\"macanudio\"},\"type\":\"text\"}}"}, {"id": 197, "created_at_utc": "2026-02-19T18:11:22+00:00", "created_at_local": "2026-02-19 15:11", "user_id": "56935281354", "event_name": "whatsapp_reply", "direction": "inbound", "message_text": "todo bien", "profile_name": "Javi Parada", "message_id": "wamid.HBgLNTY5MzUyODEzNTQVAgASGBYzRUIwNzAyN0E0NUMwODdDQjg1MDY4AA==", "phone": "", "ip_address": "2a03:2880:10ff:5::", "status": "", "details_json": "{\"message_id\":\"wamid.HBgLNTY5MzUyODEzNTQVAgASGBYzRUIwNzAyN0E0NUMwODdDQjg1MDY4AA==\",\"message_type\":\"text\",\"text\":\"todo bien\",\"text_normalized\":\"todo bien\",\"text_source\":\"text.body\",\"intent\":\"otro\",\"intent_score\":0.462,\"has_text\":true,\"profile_name\":\"Javi Parada\",\"from\":\"56935281354\",\"raw_message\":{\"from\":\"56935281354\",\"id\":\"wamid.HBgLNTY5MzUyODEzNTQVAgASGBYzRUIwNzAyN0E0NUMwODdDQjg1MDY4AA==\",\"timestamp\":\"1771524682\",\"text\":{\"body\":\"todo bien\"},\"type\":\"text\"}}"}, {"id": 195, "created_at_utc": "2026-02-19T18:06:54+00:00", "created_at_local": "2026-02-19 15:06", "user_id": "56935281354", "event_name": "whatsapp_reply", "direction": "inbound", "message_text": "jhola", "profile_name": "Javi Parada", "message_id": "wamid.HBgLNTY5MzUyODEzNTQVAgASGBYzRUIwOTk3Njg1RjkzQjE4QzJGQjJBAA==", "phone": "", "ip_address": "2a03:2880:10ff:56::", "status": "", "details_json": "{\"message_id\":\"wamid.HBgLNTY5MzUyODEzNTQVAgASGBYzRUIwOTk3Njg1RjkzQjE4QzJGQjJBAA==\",\"message_type\":\"text\",\"text\":\"jhola\",\"text_normalized\":\"jhola\",\"text_source\":\"text.body\",\"intent\":\"otro\",\"intent_score\":0.5,\"has_text\":true,\"profile_name\":\"Javi Parada\",\"from\":\"56935281354\",\"raw_message\":{\"from\":\"56935281354\",\"id\":\"wamid.HBgLNTY5MzUyODEzNTQVAgASGBYzRUIwOTk3Njg1RjkzQjE4QzJGQjJBAA==\",\"timestamp\":\"1771524414\",\"text\":{\"body\":\"jhola\"},\"type\":\"text\"}}"}, {"id": 192, "created_at_utc": "2026-02-19T17:36:02+00:00", "created_at_local": "2026-02-19 14:36", "user_id": "56935281354", "event_name": "whatsapp_reply", "direction": "inbound", "message_text": "[audio]", "profile_name": "Javi Parada", "message_id": "wamid.HBgLNTY5MzUyODEzNTQVAgASGBQzQUNDMTY1REEzQUEwMjJENkU5NQA=", "phone": "", "ip_address": "2a03:2880:10ff:45::", "status": "", "details_json": "{\"message_id\":\"wamid.HBgLNTY5MzUyODEzNTQVAgASGBQzQUNDMTY1REEzQUEwMjJENkU5NQA=\",\"message_type\":\"audio\",\"text\":\"[audio]\",\"text_normalized\":\"audio\",\"text_source\":\"audio.caption\",\"intent\":\"otro\",\"intent_score\":0.6,\"has_text\":true,\"profile_name\":\"Javi Parada\",\"from\":\"56935281354\",\"raw_message\":{\"from\":\"56935281354\",\"id\":\"wamid.HBgLNTY5MzUyODEzNTQVAgASGBQzQUNDMTY1REEzQUEwMjJENkU5NQA=\",\"timestamp\":\"1771522562\",\"type\":\"audio\",\"audio\":{\"mime_type\":\"audio/ogg; codecs=opus\",\"sha256\":\"OiLnGEBhe1RqIlFB99FxcIC7qdGfIm7VmRxyd2r+LbI=\",\"id\":\"2701330490265788\",\"url\":\"https://lookaside.fbsbx.com/whatsapp_business/attachments/?mid=2701330490265788&source=webhook&ext=1771522863&hash=ARlzekc4dcu1xnPcpFF-Qeskr8H57di-JvpyucahBXj9HA\",\"voice\":true}}}"}, {"id": 190, "created_at_utc": "2026-02-19T17:35:57+00:00", "created_at_local": "2026-02-19 14:35", "user_id": "56935281354", "event_name": "whatsapp_reply", "direction": "inbound", "message_text": "[audio]", "profile_name": "Javi Parada", "message_id": "wamid.HBgLNTY5MzUyODEzNTQVAgASGBQzQUY2RjE3N0M4Mzc1MDdGNDEwNgA=", "phone": "", "ip_address": "2a03:2880:12ff:1::", "status": "", "details_json": "{\"message_id\":\"wamid.HBgLNTY5MzUyODEzNTQVAgASGBQzQUY2RjE3N0M4Mzc1MDdGNDEwNgA=\",\"message_type\":\"audio\",\"text\":\"[audio]\",\"text_normalized\":\"audio\",\"text_source\":\"audio.caption\",\"intent\":\"otro\",\"intent_score\":0.6,\"has_text\":true,\"profile_name\":\"Javi Parada\",\"from\":\"56935281354\",\"raw_message\":{\"from\":\"56935281354\",\"id\":\"wamid.HBgLNTY5MzUyODEzNTQVAgASGBQzQUY2RjE3N0M4Mzc1MDdGNDEwNgA=\",\"timestamp\":\"1771522557\",\"type\":\"audio\",\"audio\":{\"mime_type\":\"audio/ogg; codecs=opus\",\"sha256\":\"OAgjr0LMDqePN7eUMmUjjCbqCG7d+soz+xo286FfqJk=\",\"id\":\"849214538072988\",\"url\":\"https://lookaside.fbsbx.com/whatsapp_business/attachments/?mid=849214538072988&source=webhook&ext=1771522858&hash=ARn-uiAUuASPv0VgetnZUaPX7_umXcWQO8QCNTJ-IAwCAg\",\"voice\":true}}}"}, {"id": 188, "created_at_utc": "2026-02-19T17:35:53+00:00", "created_at_local": "2026-02-19 14:35", "user_id": "56935281354", "event_name": "whatsapp_reply", "direction": "inbound", "message_text": "Gracias", "profile_name": "Javi Parada", "message_id": "wamid.HBgLNTY5MzUyODEzNTQVAgASGBQzQTc4RjExNUQ0NDk5N0RGQkFENAA=", "phone": "", "ip_address": "2a03:2880:12ff:71::", "status": "", "details_json": "{\"message_id\":\"wamid.HBgLNTY5MzUyODEzNTQVAgASGBQzQTc4RjExNUQ0NDk5N0RGQkFENAA=\",\"message_type\":\"text\",\"text\":\"Gracias\",\"text_normalized\":\"gracias\",\"text_source\":\"text.body\",\"intent\":\"otro\",\"intent_score\":0.375,\"has_text\":true,\"profile_name\":\"Javi Parada\",\"from\":\"56935281354\",\"raw_message\":{\"from\":\"56935281354\",\"id\":\"wamid.HBgLNTY5MzUyODEzNTQVAgASGBQzQTc4RjExNUQ0NDk5N0RGQkFENAA=\",\"timestamp\":\"1771522553\",\"text\":{\"body\":\"Gracias\"},\"type\":\"text\"}}"}, {"id": 185, "created_at_utc": "2026-02-19T17:35:28.358696+00:00", "created_at_local": "2026-02-19 14:35", "user_id": "56935281354", "event_name": "whatsapp_outbound_local", "direction": "outbound", "message_text": "Hola 56935281354, te comparto el video de induccion de la plataforma: https://aug-freebsd-rip-examining.trycloudflare.com/c/eyJleHAiOjE3NzQxMTQ1MDgsInUiOiI1NjkzNTI4MTM1NCIsInYiOiJodHRwczovL3d3dy55b3V0dWJlLmNvbS93YXRjaD92PUlJVGZWY2dXWVBVIn0.1c1c8b7c38a4e5a82598513e8e39057012f2a9bb0b03f6e1ecc1d1d6629cb679 Cuando abras el enlace se registrara tu acceso para confirmar tu capacitacion.", "profile_name": "Javi Parada", "message_id": "", "phone": "+56935281354", "ip_address": "local_sender", "status": "", "details_json": "{\"phone\":\"+56935281354\",\"video_url\":\"https://www.youtube.com/watch?v=IITfVcgWYPU\",\"tracking_url\":\"https://aug-freebsd-rip-examining.trycloudflare.com/c/eyJleHAiOjE3NzQxMTQ1MDgsInUiOiI1NjkzNTI4MTM1NCIsInYiOiJodHRwczovL3d3dy55b3V0dWJlLmNvbS93YXRjaD92PUlJVGZWY2dXWVBVIn0.1c1c8b7c38a4e5a82598513e8e39057012f2a9bb0b03f6e1ecc1d1d6629cb679\",\"click_only\":true,\"message_text\":\"Hola 56935281354, te comparto el video de induccion de la plataforma: https://aug-freebsd-rip-examining.trycloudflare.com/c/eyJleHAiOjE3NzQxMTQ1MDgsInUiOiI1NjkzNTI4MTM1NCIsInYiOiJodHRwczovL3d3dy55b3V0dWJlLmNvbS93YXRjaD92PUlJVGZWY2dXWVBVIn0.1c1c8b7c38a4e5a82598513e8e39057012f2a9bb0b03f6e1ecc1d1d6629cb679 Cuando abras el enlace se registrara tu acceso para confirmar tu capacitacion.\",\"provider\":\"web\",\"send_status\":\"sent_by_pywhatkit\"}"}, {"id": 183, "created_at_utc": "2026-02-19T17:34:02+00:00", "created_at_local": "2026-02-19 14:34", "user_id": "56935281354", "event_name": "whatsapp_reply", "direction": "inbound", "message_text": "todo all", "profile_name": "Javi Parada", "message_id": "wamid.HBgLNTY5MzUyODEzNTQVAgASGBYzRUIwQ0UwNEE5MjRDNjNDNDg4NTcyAA==", "phone": "", "ip_address": "2a03:2880:22ff:46::", "status": "", "details_json": "{\"message_id\":\"wamid.HBgLNTY5MzUyODEzNTQVAgASGBYzRUIwQ0UwNEE5MjRDNjNDNDg4NTcyAA==\",\"message_type\":\"text\",\"text\":\"todo all\",\"text_normalized\":\"todo all\",\"text_source\":\"text.body\",\"intent\":\"otro\",\"intent_score\":0.571,\"has_text\":true,\"profile_name\":\"Javi Parada\",\"from\":\"56935281354\",\"raw_message\":{\"from\":\"56935281354\",\"id\":\"wamid.HBgLNTY5MzUyODEzNTQVAgASGBYzRUIwQ0UwNEE5MjRDNjNDNDg4NTcyAA==\",\"timestamp\":\"1771522442\",\"text\":{\"body\":\"todo all\"},\"type\":\"text\"}}"}, {"id": 181, "created_at_utc": "2026-02-19T17:25:59+00:00", "created_at_local": "2026-02-19 14:25", "user_id": "56935281354", "event_name": "whatsapp_reply", "direction": "inbound", "message_text": "Bejehe", "profile_name": "Javi Parada", "message_id": "wamid.HBgLNTY5MzUyODEzNTQVAgASGBQzQTQyMEQ5NDlDNDNBMEEyRDZENgA=", "phone": "", "ip_address": "2a03:2880:10ff:5d::", "status": "", "details_json": "{\"message_id\":\"wamid.HBgLNTY5MzUyODEzNTQVAgASGBQzQTQyMEQ5NDlDNDNBMEEyRDZENgA=\",\"message_type\":\"text\",\"text\":\"Bejehe\",\"text_normalized\":\"bejehe\",\"text_source\":\"text.body\",\"intent\":\"otro\",\"intent_score\":0.308,\"has_text\":true,\"profile_name\":\"Javi Parada\",\"from\":\"56935281354\",\"raw_message\":{\"from\":\"56935281354\",\"id\":\"wamid.HBgLNTY5MzUyODEzNTQVAgASGBQzQTQyMEQ5NDlDNDNBMEEyRDZENgA=\",\"timestamp\":\"1771521959\",\"text\":{\"body\":\"Bejehe\"},\"type\":\"text\"}}"}, {"id": 179, "created_at_utc": "2026-02-19T17:25:57+00:00", "created_at_local": "2026-02-19 14:25", "user_id": "56935281354", "event_name": "whatsapp_reply", "direction": "inbound", "message_text": "Hola", "profile_name": "Javi Parada", "message_id": "wamid.HBgLNTY5MzUyODEzNTQVAgASGBQzQTRGQjBCOEVCMjYzNDQ1N0IwRgA=", "phone": "", "ip_address": "2a03:2880:10ff:7d::", "status": "", "details_json": "{\"message_id\":\"wamid.HBgLNTY5MzUyODEzNTQVAgASGBQzQTRGQjBCOEVCMjYzNDQ1N0IwRgA=\",\"message_type\":\"text\",\"text\":\"Hola\",\"text_normalized\":\"hola\",\"text_source\":\"text.body\",\"intent\":\"otro\",\"intent_score\":0.571,\"has_text\":true,\"profile_name\":\"Javi Parada\",\"from\":\"56935281354\",\"raw_message\":{\"from\":\"56935281354\",\"id\":\"wamid.HBgLNTY5MzUyODEzNTQVAgASGBQzQTRGQjBCOEVCMjYzNDQ1N0IwRgA=\",\"timestamp\":\"1771521957\",\"text\":{\"body\":\"Hola\"},\"type\":\"text\"}}"}, {"id": 177, "created_at_utc": "2026-02-19T17:03:10+00:00", "created_at_local": "2026-02-19 14:03", "user_id": "56935281354", "event_name": "whatsapp_reply", "direction": "inbound", "message_text": "gefo", "profile_name": "Javi Parada", "message_id": "wamid.HBgLNTY5MzUyODEzNTQVAgASGBYzRUIwMTg4MjNGMkUyMTY5MDM1QjQ0AA==", "phone": "", "ip_address": "2a03:2880:22ff:73::", "status": "", "details_json": "{\"message_id\":\"wamid.HBgLNTY5MzUyODEzNTQVAgASGBYzRUIwMTg4MjNGMkUyMTY5MDM1QjQ0AA==\",\"message_type\":\"text\",\"text\":\"gefo\",\"text_normalized\":\"gefo\",\"text_source\":\"text.body\",\"intent\":\"otro\",\"intent_score\":0.5,\"has_text\":true,\"profile_name\":\"Javi Parada\",\"from\":\"56935281354\",\"raw_message\":{\"from\":\"56935281354\",\"id\":\"wamid.HBgLNTY5MzUyODEzNTQVAgASGBYzRUIwMTg4MjNGMkUyMTY5MDM1QjQ0AA==\",\"timestamp\":\"1771520590\",\"text\":{\"body\":\"gefo\"},\"type\":\"text\"}}"}, {"id": 175, "created_at_utc": "2026-02-19T16:56:25+00:00", "created_at_local": "2026-02-19 13:56", "user_id": "56935281354", "event_name": "whatsapp_reply", "direction": "inbound", "message_text": "holaaa", "profile_name": "Javi Parada", "message_id": "wamid.HBgLNTY5MzUyODEzNTQVAgASGBYzRUIwQTE0RTM0RjZEQ0E3MDMyMThCAA==", "phone": "", "ip_address": "2a03:2880:10ff:7c::", "status": "", "details_json": "{\"message_id\":\"wamid.HBgLNTY5MzUyODEzNTQVAgASGBYzRUIwQTE0RTM0RjZEQ0E3MDMyMThCAA==\",\"message_type\":\"text\",\"text\":\"holaaa\",\"text_normalized\":\"holaa\",\"text_source\":\"text.body\",\"intent\":\"otro\",\"intent_score\":0.5,\"has_text\":true,\"profile_name\":\"Javi Parada\",\"from\":\"56935281354\",\"raw_message\":{\"from\":\"56935281354\",\"id\":\"wamid.HBgLNTY5MzUyODEzNTQVAgASGBYzRUIwQTE0RTM0RjZEQ0E3MDMyMThCAA==\",\"timestamp\":\"1771520185\",\"text\":{\"body\":\"holaaa\"},\"type\":\"text\"}}"}, {"id": 173, "created_at_utc": "2026-02-19T16:10:58+00:00", "created_at_local": "2026-02-19 13:10", "user_id": "56935281354", "event_name": "whatsapp_reply", "direction": "inbound", "message_text": "Me parece perfect el plan ;)", "profile_name": "Javi Parada", "message_id": "wamid.HBgLNTY5MzUyODEzNTQVAgASGBYzRUIwRjA4QzkxN0I5MDRFMzE5NUExAA==", "phone": "", "ip_address": "2a03:2880:12ff:72::", "status": "", "details_json": "{\"message_id\":\"wamid.HBgLNTY5MzUyODEzNTQVAgASGBYzRUIwRjA4QzkxN0I5MDRFMzE5NUExAA==\",\"message_type\":\"text\",\"text\":\"Me parece perfect el plan ;)\",\"text_normalized\":\"me parece perfect el plan\",\"text_source\":\"text.body\",\"intent\":\"ok\",\"intent_score\":0.933,\"has_text\":true,\"profile_name\":\"Javi Parada\",\"from\":\"56935281354\",\"raw_message\":{\"from\":\"56935281354\",\"id\":\"wamid.HBgLNTY5MzUyODEzNTQVAgASGBYzRUIwRjA4QzkxN0I5MDRFMzE5NUExAA==\",\"timestamp\":\"1771517458\",\"text\":{\"body\":\"Me parece perfect el plan ;)\"},\"type\":\"text\"}}"}, {"id": 171, "created_at_utc": "2026-02-19T16:08:29+00:00", "created_at_local": "2026-02-19 13:08", "user_id": "56935281354", "event_name": "whatsapp_reply", "direction": "inbound", "message_text": "[image]", "profile_name": "Javi Parada", "message_id": "wamid.HBgLNTY5MzUyODEzNTQVAgASGBQ0QTkxNUI0QTA0QjAwQTUzRDBFMwA=", "phone": "", "ip_address": "2a03:2880:12ff:74::", "status": "", "details_json": "{\"message_id\":\"wamid.HBgLNTY5MzUyODEzNTQVAgASGBQ0QTkxNUI0QTA0QjAwQTUzRDBFMwA=\",\"message_type\":\"image\",\"text\":\"[image]\",\"text_normalized\":\"image\",\"text_source\":\"image.caption\",\"intent\":\"otro\",\"intent_score\":0.444,\"has_text\":true,\"profile_name\":\"Javi Parada\",\"from\":\"56935281354\",\"raw_message\":{\"from\":\"56935281354\",\"id\":\"wamid.HBgLNTY5MzUyODEzNTQVAgASGBQ0QTkxNUI0QTA0QjAwQTUzRDBFMwA=\",\"timestamp\":\"1771517309\",\"type\":\"image\",\"image\":{\"mime_type\":\"image/jpeg\",\"sha256\":\"xRKIER+gW5NWvZkGb+LVQEkEX9XsaTRBxjUAG4UGxz8=\",\"id\":\"1570276020932677\",\"url\":\"https://lookaside.fbsbx.com/whatsapp_business/attachments/?mid=1570276020932677&source=webhook&ext=1771517611&hash=ARk8gdNjUI4KJ8fvpq7KzKj0SXe7BK9aReMSExl1-8O9EQ\"}}}"}, {"id": 169, "created_at_utc": "2026-02-19T16:01:27+00:00", "created_at_local": "2026-02-19 13:01", "user_id": "56935281354", "event_name": "whatsapp_reply", "direction": "inbound", "message_text": "hola", "profile_name": "Javi Parada", "message_id": "wamid.HBgLNTY5MzUyODEzNTQVAgASGBYzRUIwQTBCQ0VEMkFDNTM5OTQzNDIwAA==", "phone": "", "ip_address": "2a03:2880:22ff:4::", "status": "", "details_json": "{\"message_id\":\"wamid.HBgLNTY5MzUyODEzNTQVAgASGBYzRUIwQTBCQ0VEMkFDNTM5OTQzNDIwAA==\",\"message_type\":\"text\",\"text\":\"hola\",\"text_normalized\":\"hola\",\"text_source\":\"text.body\",\"intent\":\"otro\",\"intent_score\":0.571,\"has_text\":true,\"profile_name\":\"Javi Parada\",\"from\":\"56935281354\",\"raw_message\":{\"from\":\"56935281354\",\"id\":\"wamid.HBgLNTY5MzUyODEzNTQVAgASGBYzRUIwQTBCQ0VEMkFDNTM5OTQzNDIwAA==\",\"timestamp\":\"1771516887\",\"text\":{\"body\":\"hola\"},\"type\":\"text\"}}"}, {"id": 167, "created_at_utc": "2026-02-19T16:01:13+00:00", "created_at_local": "2026-02-19 13:01", "user_id": "56935281354", "event_name": "whatsapp_reply", "direction": "inbound", "message_text": "Hola hola", "profile_name": "Javi Parada", "message_id": "wamid.HBgLNTY5MzUyODEzNTQVAgASGBQzQTk2Q0EwMDc4NEVDQ0I5MTQ1RAA=", "phone": "", "ip_address": "2a03:2880:22ff:70::", "status": "", "details_json": "{\"message_id\":\"wamid.HBgLNTY5MzUyODEzNTQVAgASGBQzQTk2Q0EwMDc4NEVDQ0I5MTQ1RAA=\",\"message_type\":\"text\",\"text\":\"Hola hola\",\"text_normalized\":\"hola hola\",\"text_source\":\"text.body\",\"intent\":\"otro\",\"intent_score\":0.571,\"has_text\":true,\"profile_name\":\"Javi Parada\",\"from\":\"56935281354\",\"raw_message\":{\"from\":\"56935281354\",\"id\":\"wamid.HBgLNTY5MzUyODEzNTQVAgASGBQzQTk2Q0EwMDc4NEVDQ0I5MTQ1RAA=\",\"timestamp\":\"1771516873\",\"text\":{\"body\":\"Hola hola\"},\"type\":\"text\"}}"}, {"id": 165, "created_at_utc": "2026-02-19T15:51:10+00:00", "created_at_local": "2026-02-19 12:51", "user_id": "56935281354", "event_name": "whatsapp_reply", "direction": "inbound", "message_text": "Holaa ☺️", "profile_name": "Javi Parada", "message_id": "wamid.HBgLNTY5MzUyODEzNTQVAgASGBQzQTFERTBBNkI4MjhEQjIxRjlGNwA=", "phone": "", "ip_address": "2a03:2880:10ff:71::", "status": "", "details_json": "{\"message_id\":\"wamid.HBgLNTY5MzUyODEzNTQVAgASGBQzQTFERTBBNkI4MjhEQjIxRjlGNwA=\",\"message_type\":\"text\",\"text\":\"Holaa ☺️\",\"text_normalized\":\"holaa\",\"text_source\":\"text.body\",\"intent\":\"otro\",\"intent_score\":0.5,\"has_text\":true,\"profile_name\":\"Javi Parada\",\"from\":\"56935281354\",\"raw_message\":{\"from\":\"56935281354\",\"id\":\"wamid.HBgLNTY5MzUyODEzNTQVAgASGBQzQTFERTBBNkI4MjhEQjIxRjlGNwA=\",\"timestamp\":\"1771516270\",\"text\":{\"body\":\"Holaa ☺️\"},\"type\":\"text\"}}"}, {"id": 163, "created_at_utc": "2026-02-19T15:50:53+00:00", "created_at_local": "2026-02-19 12:50", "user_id": "56935281354", "event_name": "whatsapp_reply", "direction": "inbound", "message_text": "Cómo te a ido", "profile_name": "Javi Parada", "message_id": "wamid.HBgLNTY5MzUyODEzNTQVAgASGBQzQTM0MDg5QTkwNTc4RjlCMEQ1RgA=", "phone": "", "ip_address": "2a03:2880:22ff:3::", "status": "", "details_json": "{\"message_id\":\"wamid.HBgLNTY5MzUyODEzNTQVAgASGBQzQTM0MDg5QTkwNTc4RjlCMEQ1RgA=\",\"message_type\":\"text\",\"text\":\"Cómo te a ido\",\"text_normalized\":\"como te a ido\",\"text_source\":\"text.body\",\"intent\":\"otro\",\"intent_score\":0.533,\"has_text\":true,\"profile_name\":\"Javi Parada\",\"from\":\"56935281354\",\"raw_message\":{\"from\":\"56935281354\",\"id\":\"wamid.HBgLNTY5MzUyODEzNTQVAgASGBQzQTM0MDg5QTkwNTc4RjlCMEQ1RgA=\",\"timestamp\":\"1771516253\",\"text\":{\"body\":\"Cómo te a ido\"},\"type\":\"text\"}}"}, {"id": 161, "created_at_utc": "2026-02-19T15:49:07+00:00", "created_at_local": "2026-02-19 12:49", "user_id": "56935281354", "event_name": "whatsapp_reply", "direction": "inbound", "message_text": "Sabes no me llegó el link", "profile_name": "Javi Parada", "message_id": "wamid.HBgLNTY5MzUyODEzNTQVAgASGBQzQTMxNUY3RTc0RjczNkE3MDg2MQA=", "phone": "", "ip_address": "2a03:2880:12ff:70::", "status": "", "details_json": "{\"message_id\":\"wamid.HBgLNTY5MzUyODEzNTQVAgASGBQzQTMxNUY3RTc0RjczNkE3MDg2MQA=\",\"message_type\":\"text\",\"text\":\"Sabes no me llegó el link\",\"text_normalized\":\"sabes no me llego el link\",\"text_source\":\"text.body\",\"intent\":\"otro\",\"intent_score\":0.5,\"has_text\":true,\"profile_name\":\"Javi Parada\",\"from\":\"56935281354\",\"raw_message\":{\"from\":\"56935281354\",\"id\":\"wamid.HBgLNTY5MzUyODEzNTQVAgASGBQzQTMxNUY3RTc0RjczNkE3MDg2MQA=\",\"timestamp\":\"1771516147\",\"text\":{\"body\":\"Sabes no me llegó el link\"},\"type\":\"text\"}}"}, {"id": 159, "created_at_utc": "2026-02-19T15:38:43+00:00", "created_at_local": "2026-02-19 12:38", "user_id": "56935281354", "event_name": "whatsapp_reply", "direction": "inbound", "message_text": "Te escribo para saber cómo te va", "profile_name": "Javi Parada", "message_id": "wamid.HBgLNTY5MzUyODEzNTQVAgASGBQzQTQ0NUMwRDg0ODIzQTAxN0QwOAA=", "phone": "", "ip_address": "2a03:2880:21ff:57::", "status": "", "details_json": "{\"message_id\":\"wamid.HBgLNTY5MzUyODEzNTQVAgASGBQzQTQ0NUMwRDg0ODIzQTAxN0QwOAA=\",\"message_type\":\"text\",\"text\":\"Te escribo para saber cómo te va\",\"text_normalized\":\"te escribo para saber como te va\",\"text_source\":\"text.body\",\"intent\":\"otro\",\"intent_score\":0.667,\"has_text\":true,\"profile_name\":\"Javi Parada\",\"from\":\"56935281354\",\"raw_message\":{\"from\":\"56935281354\",\"id\":\"wamid.HBgLNTY5MzUyODEzNTQVAgASGBQzQTQ0NUMwRDg0ODIzQTAxN0QwOAA=\",\"timestamp\":\"1771515523\",\"text\":{\"body\":\"Te escribo para saber cómo te va\"},\"type\":\"text\"}}"}, {"id": 157, "created_at_utc": "2026-02-19T15:37:15+00:00", "created_at_local": "2026-02-19 12:37", "user_id": "56935281354", "event_name": "whatsapp_reply", "direction": "inbound", "message_text": "Hola cómo estás", "profile_name": "Javi Parada", "message_id": "wamid.HBgLNTY5MzUyODEzNTQVAgASGBQzQUI0RUVCNzQyNjZDREI4ODk2MAA=", "phone": "", "ip_address": "2a03:2880:22ff:4::", "status": "", "details_json": "{\"message_id\":\"wamid.HBgLNTY5MzUyODEzNTQVAgASGBQzQUI0RUVCNzQyNjZDREI4ODk2MAA=\",\"message_type\":\"text\",\"text\":\"Hola cómo estás\",\"text_normalized\":\"hola como estas\",\"text_source\":\"text.body\",\"intent\":\"otro\",\"intent_score\":0.571,\"has_text\":true,\"profile_name\":\"Javi Parada\",\"from\":\"56935281354\",\"raw_message\":{\"from\":\"56935281354\",\"id\":\"wamid.HBgLNTY5MzUyODEzNTQVAgASGBQzQUI0RUVCNzQyNjZDREI4ODk2MAA=\",\"timestamp\":\"1771515435\",\"text\":{\"body\":\"Hola cómo estás\"},\"type\":\"text\"}}"}, {"id": 148, "created_at_utc": "2026-02-19T15:37:05.611319+00:00", "created_at_local": "2026-02-19 12:37", "user_id": "56935281354", "event_name": "whatsapp_outbound_cloud", "direction": "outbound", "message_text": "Prueba post-suscripcion: abre https://aug-freebsd-rip-examining.trycloudflare.com/c/eyJleHAiOjE3NzQxMDc0MjQsInUiOiI1NjkzNTI4MTM1NCIsInYiOiJodHRwczovL3d3dy55b3V0dWJlLmNvbS93YXRjaD92PUlJVGZWY2dXWVBVIn0.1b300502c33f94306ed709ca3396744e024831b898cf25f6722cde07ba1efc3d y responde cualquier texto para validar webhook real.", "profile_name": "Javi Parada", "message_id": "wamid.HBgLNTY5MzUyODEzNTQVAgARGBI4NThGMUI5NUY2MUJCQjQyQjIA", "phone": "+56935281354", "ip_address": "local_sender", "status": "", "details_json": "{\"phone\":\"+56935281354\",\"video_url\":\"https://www.youtube.com/watch?v=IITfVcgWYPU\",\"tracking_url\":\"https://aug-freebsd-rip-examining.trycloudflare.com/c/eyJleHAiOjE3NzQxMDc0MjQsInUiOiI1NjkzNTI4MTM1NCIsInYiOiJodHRwczovL3d3dy55b3V0dWJlLmNvbS93YXRjaD92PUlJVGZWY2dXWVBVIn0.1b300502c33f94306ed709ca3396744e024831b898cf25f6722cde07ba1efc3d\",\"click_only\":true,\"message_text\":\"Prueba post-suscripcion: abre https://aug-freebsd-rip-examining.trycloudflare.com/c/eyJleHAiOjE3NzQxMDc0MjQsInUiOiI1NjkzNTI4MTM1NCIsInYiOiJodHRwczovL3d3dy55b3V0dWJlLmNvbS93YXRjaD92PUlJVGZWY2dXWVBVIn0.1b300502c33f94306ed709ca3396744e024831b898cf25f6722cde07ba1efc3d y responde cualquier texto para validar webhook real.\",\"provider\":\"cloud\",\"send_status\":\"sent_by_cloud_api\",\"cloud_message_id\":\"wamid.HBgLNTY5MzUyODEzNTQVAgARGBI4NThGMUI5NUY2MUJCQjQyQjIA\",\"cloud_response\":{\"messaging_product\":\"whatsapp\",\"contacts\":[{\"input\":\"56935281354\",\"wa_id\":\"56935281354\"}],\"messages\":[{\"id\":\"wamid.HBgLNTY5MzUyODEzNTQVAgARGBI4NThGMUI5NUY2MUJCQjQyQjIA\"}]}}"}, {"id": 146, "created_at_utc": "2026-02-19T15:33:43.134051+00:00", "created_at_local": "2026-02-19 12:33", "user_id": "56935281354", "event_name": "whatsapp_outbound_cloud", "direction": "outbound", "message_text": "Prueba webhook corregido: abre https://aug-freebsd-rip-examining.trycloudflare.com/c/eyJleHAiOjE3NzQxMDcyMjIsInUiOiI1NjkzNTI4MTM1NCIsInYiOiJodHRwczovL3d3dy55b3V0dWJlLmNvbS93YXRjaD92PUlJVGZWY2dXWVBVIn0.f47d6a401819965062e9857be01f50c68bb6340aca9203faf69c9f34810e3478 y responde este mismo mensaje con cualquier texto.", "profile_name": "Javi Parada", "message_id": "wamid.HBgLNTY5MzUyODEzNTQVAgARGBI1REY5REY3MzBBQTlGRTcwOTAA", "phone": "+56935281354", "ip_address": "local_sender", "status": "", "details_json": "{\"phone\":\"+56935281354\",\"video_url\":\"https://www.youtube.com/watch?v=IITfVcgWYPU\",\"tracking_url\":\"https://aug-freebsd-rip-examining.trycloudflare.com/c/eyJleHAiOjE3NzQxMDcyMjIsInUiOiI1NjkzNTI4MTM1NCIsInYiOiJodHRwczovL3d3dy55b3V0dWJlLmNvbS93YXRjaD92PUlJVGZWY2dXWVBVIn0.f47d6a401819965062e9857be01f50c68bb6340aca9203faf69c9f34810e3478\",\"click_only\":true,\"message_text\":\"Prueba webhook corregido: abre https://aug-freebsd-rip-examining.trycloudflare.com/c/eyJleHAiOjE3NzQxMDcyMjIsInUiOiI1NjkzNTI4MTM1NCIsInYiOiJodHRwczovL3d3dy55b3V0dWJlLmNvbS93YXRjaD92PUlJVGZWY2dXWVBVIn0.f47d6a401819965062e9857be01f50c68bb6340aca9203faf69c9f34810e3478 y responde este mismo mensaje con cualquier texto.\",\"provider\":\"cloud\",\"send_status\":\"sent_by_cloud_api\",\"cloud_message_id\":\"wamid.HBgLNTY5MzUyODEzNTQVAgARGBI1REY5REY3MzBBQTlGRTcwOTAA\",\"cloud_response\":{\"messaging_product\":\"whatsapp\",\"contacts\":[{\"input\":\"56935281354\",\"wa_id\":\"56935281354\"}],\"messages\":[{\"id\":\"wamid.HBgLNTY5MzUyODEzNTQVAgARGBI1REY5REY3MzBBQTlGRTcwOTAA\"}]}}"}, {"id": 143, "created_at_utc": "2026-02-19T15:29:57.983184+00:00", "created_at_local": "2026-02-19 12:29", "user_id": "56935281354", "event_name": "whatsapp_outbound_cloud", "direction": "outbound", "message_text": "Prueba final webhook: abre https://aug-freebsd-rip-examining.trycloudflare.com/c/eyJleHAiOjE3NzQxMDY5OTYsInUiOiI1NjkzNTI4MTM1NCIsInYiOiJodHRwczovL3d3dy55b3V0dWJlLmNvbS93YXRjaD92PUlJVGZWY2dXWVBVIn0.23f4c0bc040aab8cef44819ee69220439079be438cb2047bfde5db0ddeabe8d5 y responde cualquier cosa (ej: okk, no entnd, tengo dudas)", "profile_name": "Javi Parada", "message_id": "wamid.HBgLNTY5MzUyODEzNTQVAgARGBI1NjlFNjMzNDdGNUI2OTk5N0MA", "phone": "+56935281354", "ip_address": "local_sender", "status": "", "details_json": "{\"phone\":\"+56935281354\",\"video_url\":\"https://www.youtube.com/watch?v=IITfVcgWYPU\",\"tracking_url\":\"https://aug-freebsd-rip-examining.trycloudflare.com/c/eyJleHAiOjE3NzQxMDY5OTYsInUiOiI1NjkzNTI4MTM1NCIsInYiOiJodHRwczovL3d3dy55b3V0dWJlLmNvbS93YXRjaD92PUlJVGZWY2dXWVBVIn0.23f4c0bc040aab8cef44819ee69220439079be438cb2047bfde5db0ddeabe8d5\",\"click_only\":true,\"message_text\":\"Prueba final webhook: abre https://aug-freebsd-rip-examining.trycloudflare.com/c/eyJleHAiOjE3NzQxMDY5OTYsInUiOiI1NjkzNTI4MTM1NCIsInYiOiJodHRwczovL3d3dy55b3V0dWJlLmNvbS93YXRjaD92PUlJVGZWY2dXWVBVIn0.23f4c0bc040aab8cef44819ee69220439079be438cb2047bfde5db0ddeabe8d5 y responde cualquier cosa (ej: okk, no entnd, tengo dudas)\",\"provider\":\"cloud\",\"send_status\":\"sent_by_cloud_api\",\"cloud_message_id\":\"wamid.HBgLNTY5MzUyODEzNTQVAgARGBI1NjlFNjMzNDdGNUI2OTk5N0MA\",\"cloud_response\":{\"messaging_product\":\"whatsapp\",\"contacts\":[{\"input\":\"56935281354\",\"wa_id\":\"56935281354\"}],\"messages\":[{\"id\":\"wamid.HBgLNTY5MzUyODEzNTQVAgARGBI1NjlFNjMzNDdGNUI2OTk5N0MA\"}]}}"}, {"id": 140, "created_at_utc": "2026-02-19T15:18:08.332909+00:00", "created_at_local": "2026-02-19 12:18", "user_id": "56935281354", "event_name": "whatsapp_outbound_cloud", "direction": "outbound", "message_text": "Prueba final: abre el enlace https://aug-freebsd-rip-examining.trycloudflare.com/c/eyJleHAiOjE3NzQxMDYyODcsInUiOiI1NjkzNTI4MTM1NCIsInYiOiJodHRwczovL3d3dy55b3V0dWJlLmNvbS93YXRjaD92PUlJVGZWY2dXWVBVIn0.7a57f9c72bae9ea9841b091268235c92e9076b64dd9a7a48938b4e4f0c3b39d8 y responde cualquier texto (con o sin faltas) para validar captura total.", "profile_name": "Javi Parada", "message_id": "wamid.HBgLNTY5MzUyODEzNTQVAgARGBI0RjdDMTlGRjhGRTQ3NzA4NDUA", "phone": "+56935281354", "ip_address": "local_sender", "status": "", "details_json": "{\"phone\":\"+56935281354\",\"video_url\":\"https://www.youtube.com/watch?v=IITfVcgWYPU\",\"tracking_url\":\"https://aug-freebsd-rip-examining.trycloudflare.com/c/eyJleHAiOjE3NzQxMDYyODcsInUiOiI1NjkzNTI4MTM1NCIsInYiOiJodHRwczovL3d3dy55b3V0dWJlLmNvbS93YXRjaD92PUlJVGZWY2dXWVBVIn0.7a57f9c72bae9ea9841b091268235c92e9076b64dd9a7a48938b4e4f0c3b39d8\",\"click_only\":true,\"message_text\":\"Prueba final: abre el enlace https://aug-freebsd-rip-examining.trycloudflare.com/c/eyJleHAiOjE3NzQxMDYyODcsInUiOiI1NjkzNTI4MTM1NCIsInYiOiJodHRwczovL3d3dy55b3V0dWJlLmNvbS93YXRjaD92PUlJVGZWY2dXWVBVIn0.7a57f9c72bae9ea9841b091268235c92e9076b64dd9a7a48938b4e4f0c3b39d8 y responde cualquier texto (con o sin faltas) para validar captura total.\",\"provider\":\"cloud\",\"send_status\":\"sent_by_cloud_api\",\"cloud_message_id\":\"wamid.HBgLNTY5MzUyODEzNTQVAgARGBI0RjdDMTlGRjhGRTQ3NzA4NDUA\",\"cloud_response\":{\"messaging_product\":\"whatsapp\",\"contacts\":[{\"input\":\"56935281354\",\"wa_id\":\"56935281354\"}],\"messages\":[{\"id\":\"wamid.HBgLNTY5MzUyODEzNTQVAgARGBI0RjdDMTlGRjhGRTQ3NzA4NDUA\"}]}}"}, {"id": 137, "created_at_utc": "2026-02-19T14:03:08.775588+00:00", "created_at_local": "2026-02-19 11:03", "user_id": "56935281354", "event_name": "whatsapp_outbound_cloud", "direction": "outbound", "message_text": "Prueba: abre el enlace y responde OK si quedo claro, o DUDAS si necesitas ayuda.", "profile_name": "Javi Parada", "message_id": "wamid.HBgLNTY5MzUyODEzNTQVAgARGBJEMEYyRjBFOTU4N0E2QjJGNTAA", "phone": "+56935281354", "ip_address": "local_sender", "status": "", "details_json": "{\"phone\":\"+56935281354\",\"video_url\":\"https://www.youtube.com/watch?v=IITfVcgWYPU\",\"tracking_url\":\"https://aug-freebsd-rip-examining.trycloudflare.com/c/eyJleHAiOjE3NzQxMDE3ODcsInUiOiI1NjkzNTI4MTM1NCIsInYiOiJodHRwczovL3d3dy55b3V0dWJlLmNvbS93YXRjaD92PUlJVGZWY2dXWVBVIn0.213f328fe0370ca54fdc20f919d549005e5e8d36bf0c16760a419ab0b309d4bc\",\"click_only\":true,\"message_text\":\"Prueba: abre el enlace y responde OK si quedo claro, o DUDAS si necesitas ayuda.\",\"provider\":\"cloud\",\"send_status\":\"sent_by_cloud_api\",\"cloud_message_id\":\"wamid.HBgLNTY5MzUyODEzNTQVAgARGBJEMEYyRjBFOTU4N0E2QjJGNTAA\",\"cloud_response\":{\"messaging_product\":\"whatsapp\",\"contacts\":[{\"input\":\"56935281354\",\"wa_id\":\"56935281354\"}],\"messages\":[{\"id\":\"wamid.HBgLNTY5MzUyODEzNTQVAgARGBJEMEYyRjBFOTU4N0E2QjJGNTAA\"}]}}"}, {"id": 136, "created_at_utc": "2026-02-19T13:53:58.017716+00:00", "created_at_local": "2026-02-19 10:53", "user_id": "56935281354", "event_name": "whatsapp_outbound_cloud", "direction": "outbound", "message_text": "Prueba final: responde este mensaje con OK para confirmar captura webhook.", "profile_name": "Javi Parada", "message_id": "wamid.HBgLNTY5MzUyODEzNTQVAgARGBIxNTc3RDQwQzVFNzUwQjI1MDQA", "phone": "+56935281354", "ip_address": "local_sender", "status": "", "details_json": "{\"phone\":\"+56935281354\",\"video_url\":\"https://www.youtube.com/watch?v=IITfVcgWYPU\",\"tracking_url\":\"https://aug-freebsd-rip-examining.trycloudflare.com/c/eyJleHAiOjE3NzQxMDEyMzcsInUiOiI1NjkzNTI4MTM1NCIsInYiOiJodHRwczovL3d3dy55b3V0dWJlLmNvbS93YXRjaD92PUlJVGZWY2dXWVBVIn0.78bece6ab0b8016c0a11471c84bd9008e6afb22ba38e83a3b83e27a58961d54f\",\"click_only\":true,\"message_text\":\"Prueba final: responde este mensaje con OK para confirmar captura webhook.\",\"provider\":\"cloud\",\"send_status\":\"sent_by_cloud_api\",\"cloud_message_id\":\"wamid.HBgLNTY5MzUyODEzNTQVAgARGBIxNTc3RDQwQzVFNzUwQjI1MDQA\",\"cloud_response\":{\"messaging_product\":\"whatsapp\",\"contacts\":[{\"input\":\"56935281354\",\"wa_id\":\"56935281354\"}],\"messages\":[{\"id\":\"wamid.HBgLNTY5MzUyODEzNTQVAgARGBIxNTc3RDQwQzVFNzUwQjI1MDQA\"}]}}"}, {"id": 133, "created_at_utc": "2026-02-19T13:51:29.271461+00:00", "created_at_local": "2026-02-19 10:51", "user_id": "56935281354", "event_name": "whatsapp_outbound_cloud", "direction": "outbound", "message_text": "Hola 56935281354, por favor abre este enlace https://aug-freebsd-rip-examining.trycloudflare.com/c/eyJleHAiOjE3NzQxMDEwODgsInUiOiI1NjkzNTI4MTM1NCIsInYiOiJodHRwczovL3d3dy55b3V0dWJlLmNvbS93YXRjaD92PUlJVGZWY2dXWVBVIn0.1539ea562d16fa94211c2858ac950a4e831c70463ef0613be9c32aba32db6b41 y responde este mensaje con la palabra DUDAS o OK para validar captura.", "profile_name": "Javi Parada", "message_id": "wamid.HBgLNTY5MzUyODEzNTQVAgARGBJGQTA4Q0Y3QjcxQjE5RjdGRDgA", "phone": "+56935281354", "ip_address": "local_sender", "status": "", "details_json": "{\"phone\":\"+56935281354\",\"video_url\":\"https://www.youtube.com/watch?v=IITfVcgWYPU\",\"tracking_url\":\"https://aug-freebsd-rip-examining.trycloudflare.com/c/eyJleHAiOjE3NzQxMDEwODgsInUiOiI1NjkzNTI4MTM1NCIsInYiOiJodHRwczovL3d3dy55b3V0dWJlLmNvbS93YXRjaD92PUlJVGZWY2dXWVBVIn0.1539ea562d16fa94211c2858ac950a4e831c70463ef0613be9c32aba32db6b41\",\"click_only\":true,\"message_text\":\"Hola 56935281354, por favor abre este enlace https://aug-freebsd-rip-examining.trycloudflare.com/c/eyJleHAiOjE3NzQxMDEwODgsInUiOiI1NjkzNTI4MTM1NCIsInYiOiJodHRwczovL3d3dy55b3V0dWJlLmNvbS93YXRjaD92PUlJVGZWY2dXWVBVIn0.1539ea562d16fa94211c2858ac950a4e831c70463ef0613be9c32aba32db6b41 y responde este mensaje con la palabra DUDAS o OK para validar captura.\",\"provider\":\"cloud\",\"send_status\":\"sent_by_cloud_api\",\"cloud_message_id\":\"wamid.HBgLNTY5MzUyODEzNTQVAgARGBJGQTA4Q0Y3QjcxQjE5RjdGRDgA\",\"cloud_response\":{\"messaging_product\":\"whatsapp\",\"contacts\":[{\"input\":\"56935281354\",\"wa_id\":\"56935281354\"}],\"messages\":[{\"id\":\"wamid.HBgLNTY5MzUyODEzNTQVAgARGBJGQTA4Q0Y3QjcxQjE5RjdGRDgA\"}]}}"}, {"id": 127, "created_at_utc": "2026-02-19T13:41:29.033607+00:00", "created_at_local": "2026-02-19 10:41", "user_id": "56935281354", "event_name": "whatsapp_outbound_cloud", "direction": "outbound", "message_text": "Hola 56935281354, te comparto el video de induccion de la plataforma: https://aug-freebsd-rip-examining.trycloudflare.com/c/eyJleHAiOjE3NzQxMDA0ODgsInUiOiI1NjkzNTI4MTM1NCIsInYiOiJodHRwczovL3d3dy55b3V0dWJlLmNvbS93YXRjaD92PUlJVGZWY2dXWVBVIn0.8cfd5648b521350205b5a0f9853587a8fb58d79eb638c4ff0c6e39e2b99fa6cd Cuando abras el enlace se registrara tu acceso para confirmar tu capacitacion.", "profile_name": "Javi Parada", "message_id": "wamid.HBgLNTY5MzUyODEzNTQVAgARGBI1RjlDRjI0ODY1QTczM0Y1MTUA", "phone": "+56935281354", "ip_address": "local_sender", "status": "", "details_json": "{\"phone\":\"+56935281354\",\"video_url\":\"https://www.youtube.com/watch?v=IITfVcgWYPU\",\"tracking_url\":\"https://aug-freebsd-rip-examining.trycloudflare.com/c/eyJleHAiOjE3NzQxMDA0ODgsInUiOiI1NjkzNTI4MTM1NCIsInYiOiJodHRwczovL3d3dy55b3V0dWJlLmNvbS93YXRjaD92PUlJVGZWY2dXWVBVIn0.8cfd5648b521350205b5a0f9853587a8fb58d79eb638c4ff0c6e39e2b99fa6cd\",\"click_only\":true,\"message_text\":\"Hola 56935281354, te comparto el video de induccion de la plataforma: https://aug-freebsd-rip-examining.trycloudflare.com/c/eyJleHAiOjE3NzQxMDA0ODgsInUiOiI1NjkzNTI4MTM1NCIsInYiOiJodHRwczovL3d3dy55b3V0dWJlLmNvbS93YXRjaD92PUlJVGZWY2dXWVBVIn0.8cfd5648b521350205b5a0f9853587a8fb58d79eb638c4ff0c6e39e2b99fa6cd Cuando abras el enlace se registrara tu acceso para confirmar tu capacitacion.\",\"provider\":\"cloud\",\"send_status\":\"sent_by_cloud_api\",\"cloud_message_id\":\"wamid.HBgLNTY5MzUyODEzNTQVAgARGBI1RjlDRjI0ODY1QTczM0Y1MTUA\",\"cloud_response\":{\"messaging_product\":\"whatsapp\",\"contacts\":[{\"input\":\"56935281354\",\"wa_id\":\"56935281354\"}],\"messages\":[{\"id\":\"wamid.HBgLNTY5MzUyODEzNTQVAgARGBI1RjlDRjI0ODY1QTczM0Y1MTUA\"}]}}"}, {"id": 124, "created_at_utc": "2026-02-19T13:40:10.879686+00:00", "created_at_local": "2026-02-19 10:40", "user_id": "56935281354", "event_name": "whatsapp_outbound_cloud", "direction": "outbound", "message_text": "Hola 56935281354, te comparto el video de induccion de la plataforma: https://aug-freebsd-rip-examining.trycloudflare.com/c/eyJleHAiOjE3NzQxMDA0MDksInUiOiI1NjkzNTI4MTM1NCIsInYiOiJodHRwczovL3d3dy55b3V0dWJlLmNvbS93YXRjaD92PUlJVGZWY2dXWVBVIn0.980126bbb6a5162c036ffdf175f8449fb606f457330dc0af70220a19ee9f4813 Cuando abras el enlace se registrara tu acceso para confirmar tu capacitacion.", "profile_name": "Javi Parada", "message_id": "wamid.HBgLNTY5MzUyODEzNTQVAgARGBI4NUM1NTY5NUU0QzMxM0ExQTYA", "phone": "+56935281354", "ip_address": "local_sender", "status": "", "details_json": "{\"phone\":\"+56935281354\",\"video_url\":\"https://www.youtube.com/watch?v=IITfVcgWYPU\",\"tracking_url\":\"https://aug-freebsd-rip-examining.trycloudflare.com/c/eyJleHAiOjE3NzQxMDA0MDksInUiOiI1NjkzNTI4MTM1NCIsInYiOiJodHRwczovL3d3dy55b3V0dWJlLmNvbS93YXRjaD92PUlJVGZWY2dXWVBVIn0.980126bbb6a5162c036ffdf175f8449fb606f457330dc0af70220a19ee9f4813\",\"click_only\":true,\"message_text\":\"Hola 56935281354, te comparto el video de induccion de la plataforma: https://aug-freebsd-rip-examining.trycloudflare.com/c/eyJleHAiOjE3NzQxMDA0MDksInUiOiI1NjkzNTI4MTM1NCIsInYiOiJodHRwczovL3d3dy55b3V0dWJlLmNvbS93YXRjaD92PUlJVGZWY2dXWVBVIn0.980126bbb6a5162c036ffdf175f8449fb606f457330dc0af70220a19ee9f4813 Cuando abras el enlace se registrara tu acceso para confirmar tu capacitacion.\",\"provider\":\"cloud\",\"send_status\":\"sent_by_cloud_api\",\"cloud_message_id\":\"wamid.HBgLNTY5MzUyODEzNTQVAgARGBI4NUM1NTY5NUU0QzMxM0ExQTYA\",\"cloud_response\":{\"messaging_product\":\"whatsapp\",\"contacts\":[{\"input\":\"56935281354\",\"wa_id\":\"56935281354\"}],\"messages\":[{\"id\":\"wamid.HBgLNTY5MzUyODEzNTQVAgARGBI4NUM1NTY5NUU0QzMxM0ExQTYA\"}]}}"}, {"id": 122, "created_at_utc": "2026-02-19T12:05:39.877573+00:00", "created_at_local": "2026-02-19 09:05", "user_id": "56935281354", "event_name": "whatsapp_outbound_local", "direction": "outbound", "message_text": "Hola 56935281354, te comparto el video de induccion de la plataforma: https://aug-freebsd-rip-examining.trycloudflare.com/c/eyJleHAiOjE3NzQwOTQ3MTksInUiOiI1NjkzNTI4MTM1NCIsInYiOiJodHRwczovL3d3dy55b3V0dWJlLmNvbS93YXRjaD92PUlJVGZWY2dXWVBVIn0.cd3afcd90e7f0c9933206a6df0e7c9ecff994191a9cddddbc927e0b5b670fd60 Cuando abras el enlace se registrara tu acceso para confirmar tu capacitacion.", "profile_name": "Javi Parada", "message_id": "", "phone": "+56935281354", "ip_address": "local_sender", "status": "", "details_json": "{\"phone\":\"+56935281354\",\"video_url\":\"https://www.youtube.com/watch?v=IITfVcgWYPU\",\"tracking_url\":\"https://aug-freebsd-rip-examining.trycloudflare.com/c/eyJleHAiOjE3NzQwOTQ3MTksInUiOiI1NjkzNTI4MTM1NCIsInYiOiJodHRwczovL3d3dy55b3V0dWJlLmNvbS93YXRjaD92PUlJVGZWY2dXWVBVIn0.cd3afcd90e7f0c9933206a6df0e7c9ecff994191a9cddddbc927e0b5b670fd60\",\"click_only\":true,\"message_text\":\"Hola 56935281354, te comparto el video de induccion de la plataforma: https://aug-freebsd-rip-examining.trycloudflare.com/c/eyJleHAiOjE3NzQwOTQ3MTksInUiOiI1NjkzNTI4MTM1NCIsInYiOiJodHRwczovL3d3dy55b3V0dWJlLmNvbS93YXRjaD92PUlJVGZWY2dXWVBVIn0.cd3afcd90e7f0c9933206a6df0e7c9ecff994191a9cddddbc927e0b5b670fd60 Cuando abras el enlace se registrara tu acceso para confirmar tu capacitacion.\",\"send_status\":\"sent_by_pywhatkit\"}"}, {"id": 118, "created_at_utc": "2026-02-19T11:56:37.794487+00:00", "created_at_local": "2026-02-19 08:56", "user_id": "56935281354", "event_name": "whatsapp_outbound_local", "direction": "outbound", "message_text": "Hola 56935281354, te comparto el video de induccion de la plataforma: https://shots-pork-garage-basis.trycloudflare.com/c/eyJleHAiOjE3NzQwOTQxNzcsInUiOiI1NjkzNTI4MTM1NCIsInYiOiJodHRwczovL3d3dy55b3V0dWJlLmNvbS93YXRjaD92PUlJVGZWY2dXWVBVIn0.ab06e2ae401854df219a38826999314e63c8a7e001e7e5685ac36e5ab9817d58 Cuando abras el enlace se registrara tu acceso para confirmar tu capacitacion.", "profile_name": "Javi Parada", "message_id": "", "phone": "+56935281354", "ip_address": "local_sender", "status": "", "details_json": "{\"phone\":\"+56935281354\",\"video_url\":\"https://www.youtube.com/watch?v=IITfVcgWYPU\",\"tracking_url\":\"https://shots-pork-garage-basis.trycloudflare.com/c/eyJleHAiOjE3NzQwOTQxNzcsInUiOiI1NjkzNTI4MTM1NCIsInYiOiJodHRwczovL3d3dy55b3V0dWJlLmNvbS93YXRjaD92PUlJVGZWY2dXWVBVIn0.ab06e2ae401854df219a38826999314e63c8a7e001e7e5685ac36e5ab9817d58\",\"click_only\":true,\"message_text\":\"Hola 56935281354, te comparto el video de induccion de la plataforma: https://shots-pork-garage-basis.trycloudflare.com/c/eyJleHAiOjE3NzQwOTQxNzcsInUiOiI1NjkzNTI4MTM1NCIsInYiOiJodHRwczovL3d3dy55b3V0dWJlLmNvbS93YXRjaD92PUlJVGZWY2dXWVBVIn0.ab06e2ae401854df219a38826999314e63c8a7e001e7e5685ac36e5ab9817d58 Cuando abras el enlace se registrara tu acceso para confirmar tu capacitacion.\",\"send_status\":\"sent_by_pywhatkit\"}"}, {"id": 111, "created_at_utc": "2026-02-19T03:36:19.966688+00:00", "created_at_local": "2026-02-19 00:36", "user_id": "56935281354", "event_name": "whatsapp_outbound_local", "direction": "outbound", "message_text": "Hola 56935281354, te comparto el video de induccion de la plataforma: https://shots-pork-garage-basis.trycloudflare.com/c/eyJleHAiOjE3NzQwNjQxNTksInUiOiI1NjkzNTI4MTM1NCIsInYiOiJodHRwczovL3d3dy55b3V0dWJlLmNvbS93YXRjaD92PUlJVGZWY2dXWVBVIn0.05717e2a7a318493ae0c2f560dda91dedc8b9b1a297ca927f691e0d0d49e4ffa Cuando abras el enlace se registrara tu acceso para confirmar tu capacitacion.", "profile_name": "Javi Parada", "message_id": "", "phone": "+56935281354", "ip_address": "local_sender", "status": "", "details_json": "{\"phone\":\"+56935281354\",\"video_url\":\"https://www.youtube.com/watch?v=IITfVcgWYPU\",\"tracking_url\":\"https://shots-pork-garage-basis.trycloudflare.com/c/eyJleHAiOjE3NzQwNjQxNTksInUiOiI1NjkzNTI4MTM1NCIsInYiOiJodHRwczovL3d3dy55b3V0dWJlLmNvbS93YXRjaD92PUlJVGZWY2dXWVBVIn0.05717e2a7a318493ae0c2f560dda91dedc8b9b1a297ca927f691e0d0d49e4ffa\",\"click_only\":true,\"message_text\":\"Hola 56935281354, te comparto el video de induccion de la plataforma: https://shots-pork-garage-basis.trycloudflare.com/c/eyJleHAiOjE3NzQwNjQxNTksInUiOiI1NjkzNTI4MTM1NCIsInYiOiJodHRwczovL3d3dy55b3V0dWJlLmNvbS93YXRjaD92PUlJVGZWY2dXWVBVIn0.05717e2a7a318493ae0c2f560dda91dedc8b9b1a297ca927f691e0d0d49e4ffa Cuando abras el enlace se registrara tu acceso para confirmar tu capacitacion.\",\"send_status\":\"sent_by_pywhatkit\"}"}, {"id": 110, "created_at_utc": "2026-02-19T03:35:06.030967+00:00", "created_at_local": "2026-02-19 00:35", "user_id": "56935281354", "event_name": "whatsapp_outbound_local", "direction": "outbound", "message_text": "Hola 56935281354, te comparto el video de induccion de la plataforma: https://shots-pork-garage-basis.trycloudflare.com/c/eyJleHAiOjE3NzQwNjQwODUsInUiOiI1NjkzNTI4MTM1NCIsInYiOiJodHRwczovL3d3dy55b3V0dWJlLmNvbS93YXRjaD92PUlJVGZWY2dXWVBVIn0.c2525e376ad9c78695bedbeebf55a171d3521a6da61342a450a361b67c98aeca Cuando abras el enlace se registrara tu acceso para confirmar tu capacitacion.", "profile_name": "Javi Parada", "message_id": "", "phone": "+56935281354", "ip_address": "local_sender", "status": "", "details_json": "{\"phone\":\"+56935281354\",\"video_url\":\"https://www.youtube.com/watch?v=IITfVcgWYPU\",\"tracking_url\":\"https://shots-pork-garage-basis.trycloudflare.com/c/eyJleHAiOjE3NzQwNjQwODUsInUiOiI1NjkzNTI4MTM1NCIsInYiOiJodHRwczovL3d3dy55b3V0dWJlLmNvbS93YXRjaD92PUlJVGZWY2dXWVBVIn0.c2525e376ad9c78695bedbeebf55a171d3521a6da61342a450a361b67c98aeca\",\"click_only\":true,\"message_text\":\"Hola 56935281354, te comparto el video de induccion de la plataforma: https://shots-pork-garage-basis.trycloudflare.com/c/eyJleHAiOjE3NzQwNjQwODUsInUiOiI1NjkzNTI4MTM1NCIsInYiOiJodHRwczovL3d3dy55b3V0dWJlLmNvbS93YXRjaD92PUlJVGZWY2dXWVBVIn0.c2525e376ad9c78695bedbeebf55a171d3521a6da61342a450a361b67c98aeca Cuando abras el enlace se registrara tu acceso para confirmar tu capacitacion.\",\"send_status\":\"sent_by_pywhatkit\"}"}, {"id": 109, "created_at_utc": "2026-02-19T03:34:44.559794+00:00", "created_at_local": "2026-02-19 00:34", "user_id": "56935281354", "event_name": "whatsapp_outbound_local", "direction": "outbound", "message_text": "Hola 56935281354, te comparto el video de induccion de la plataforma: https://shots-pork-garage-basis.trycloudflare.com/c/eyJleHAiOjE3NzQwNjQwNjQsInUiOiI1NjkzNTI4MTM1NCIsInYiOiJodHRwczovL3d3dy55b3V0dWJlLmNvbS93YXRjaD92PUlJVGZWY2dXWVBVIn0.8241822326792a302332f36ea19f25ebb55f88b8cadff085ff45cb7ae09ee12e Cuando abras el enlace se registrara tu acceso para confirmar tu capacitacion.", "profile_name": "Javi Parada", "message_id": "", "phone": "+56935281354", "ip_address": "local_sender", "status": "", "details_json": "{\"phone\":\"+56935281354\",\"video_url\":\"https://www.youtube.com/watch?v=IITfVcgWYPU\",\"tracking_url\":\"https://shots-pork-garage-basis.trycloudflare.com/c/eyJleHAiOjE3NzQwNjQwNjQsInUiOiI1NjkzNTI4MTM1NCIsInYiOiJodHRwczovL3d3dy55b3V0dWJlLmNvbS93YXRjaD92PUlJVGZWY2dXWVBVIn0.8241822326792a302332f36ea19f25ebb55f88b8cadff085ff45cb7ae09ee12e\",\"click_only\":true,\"message_text\":\"Hola 56935281354, te comparto el video de induccion de la plataforma: https://shots-pork-garage-basis.trycloudflare.com/c/eyJleHAiOjE3NzQwNjQwNjQsInUiOiI1NjkzNTI4MTM1NCIsInYiOiJodHRwczovL3d3dy55b3V0dWJlLmNvbS93YXRjaD92PUlJVGZWY2dXWVBVIn0.8241822326792a302332f36ea19f25ebb55f88b8cadff085ff45cb7ae09ee12e Cuando abras el enlace se registrara tu acceso para confirmar tu capacitacion.\",\"send_status\":\"sent_by_pywhatkit\"}"}];
+    let refreshFailures = 0;
+    const pageSize = 30;
+    const autoRefreshSeconds = 15;
+    let page = 1;
+
+    function esc(value) {
+      const text = value === null || value === undefined ? "" : String(value);
+      return text
+        .replaceAll("&", "&amp;")
+        .replaceAll("<", "&lt;")
+        .replaceAll(">", "&gt;")
+        .replaceAll('"', "&quot;")
+        .replaceAll("'", "&#39;");
+    }
+
+    function renderContacts() {
+      const body = document.getElementById("contactsBody");
+      if (!body) return;
+      if (!contactsData.length) {
+        body.innerHTML = '<tr><td colspan="5">Sin contactos para el filtro actual.</td></tr>';
+        return;
+      }
+      body.innerHTML = contactsData.map((row) => (
+        "<tr>"
+        + `<td>${esc(row.user_id || "N/D")}</td>`
+        + `<td>${esc(row.profile_name || "N/D")}</td>`
+        + `<td>${esc(row.messages_count || 0)}</td>`
+        + `<td>${esc(row.last_event_utc || "N/D")}</td>`
+        + `<td class="msg">${esc(row.last_message_preview || "")}</td>`
+        + "</tr>"
+      )).join("");
+    }
+
+    function filteredEvents() {
+      const q = String(document.getElementById("searchInput")?.value || "").trim().toLowerCase();
+      if (!q) return eventsData;
+      return eventsData.filter((row) => {
+        const bag = [
+          row.created_at_local,
+          row.user_id,
+          row.profile_name,
+          row.direction,
+          row.event_name,
+          row.message_text,
+          row.message_id,
+          row.ip_address
+        ].map((v) => String(v || "").toLowerCase()).join(" ");
+        return bag.includes(q);
+      });
+    }
+
+    function totalPages(rows) {
+      if (!rows.length) return 1;
+      return Math.max(1, Math.ceil(rows.length / pageSize));
+    }
+
+    function renderEvents() {
+      const body = document.getElementById("eventsBody");
+      const prevBtn = document.getElementById("prevBtn");
+      const nextBtn = document.getElementById("nextBtn");
+      const pageInfo = document.getElementById("pageInfo");
+      const countInfo = document.getElementById("countInfo");
+      if (!body || !prevBtn || !nextBtn || !pageInfo || !countInfo) return;
+
+      const rows = filteredEvents();
+      const pages = totalPages(rows);
+      if (page < 1) page = 1;
+      if (page > pages) page = pages;
+
+      const start = (page - 1) * pageSize;
+      const slice = rows.slice(start, start + pageSize);
+
+      if (!slice.length) {
+        body.innerHTML = '<tr><td colspan="9">Sin mensajes para el filtro actual.</td></tr>';
+      } else {
+        body.innerHTML = slice.map((row) => (
+          (() => {
+            const direction = String(row.direction || "").toLowerCase();
+            const detailsText = esc(row.details_json || "{}");
+            return (
+              "<tr>"
+              + `<td>${esc(row.created_at_local || "N/D")}</td>`
+              + `<td>${esc(row.user_id || "N/D")}</td>`
+              + `<td>${esc(row.profile_name || "N/D")}</td>`
+              + `<td><span class="chip ${esc(direction || "status")}">${esc(row.direction || "N/D")}</span></td>`
+              + `<td><span class="chip event">${esc(row.event_name || "N/D")}</span></td>`
+              + `<td class="msg">${esc(row.message_text || "N/D")}</td>`
+              + `<td>${esc(row.message_id || "N/D")}</td>`
+              + `<td>${esc(row.ip_address || "N/D")}</td>`
+              + `<td class="det"><details><summary>ver</summary><pre>${detailsText}</pre></details></td>`
+              + "</tr>"
+            );
+          })()
+        )).join("");
+      }
+
+      pageInfo.textContent = `Pagina ${page}/${pages}`;
+      countInfo.textContent = `Registros: ${rows.length}`;
+      prevBtn.disabled = page <= 1;
+      nextBtn.disabled = page >= pages;
+    }
+
+    function setText(id, value) {
+      const node = document.getElementById(id);
+      if (!node) return;
+      node.textContent = String(value ?? "");
+    }
+
+    function renderSummary(summary) {
+      if (!summary || typeof summary !== "object") return;
+      setText("summaryNumero", summary.numero_respaldo || "N/D");
+      setText("summaryContactos", summary.contactos_respaldo || 0);
+      setText("summaryMensajes", summary.mensajes_respaldo || 0);
+      setText("summaryInbound", summary.respuestas_inbound || 0);
+      setText("summaryOutbound", summary.envios_outbound || 0);
+      setText("summaryStatus", summary.estados_status || 0);
+    }
+
+    async function refreshFromApi() {
+      const info = document.getElementById("refreshInfo");
+      if (!endpointUrl) return;
+      try {
+        const response = await fetch(endpointUrl, { cache: "no-store" });
+        if (!response.ok) {
+          throw new Error(`HTTP ${response.status}`);
+        }
+        const payload = await response.json();
+        if (!payload || typeof payload !== "object") {
+          throw new Error("payload invalido");
+        }
+
+        contactsData = Array.isArray(payload.contacts) ? payload.contacts : [];
+        eventsData = Array.isArray(payload.events) ? payload.events : [];
+        renderSummary(payload.summary || {});
+        renderContacts();
+        renderEvents();
+        refreshFailures = 0;
+
+        if (info) {
+          const stamp = String(payload.generated_at_utc || new Date().toISOString());
+          info.textContent = `Auto-refresh: ${autoRefreshSeconds}s | Ultima sync: ${stamp}`;
+        }
+      } catch (error) {
+        refreshFailures += 1;
+        if (info) {
+          info.textContent = `Auto-refresh: ${autoRefreshSeconds}s | Error listener (${refreshFailures})`;
+        }
+        // Si falla varias veces, fuerza recarga para recuperar estado.
+        if (refreshFailures >= 3) {
+          window.location.reload();
+        }
+      }
+    }
+
+    document.getElementById("searchInput")?.addEventListener("input", () => {
+      page = 1;
+      renderEvents();
+    });
+    document.getElementById("prevBtn")?.addEventListener("click", () => {
+      if (page > 1) {
+        page -= 1;
+        renderEvents();
+      }
+    });
+    document.getElementById("nextBtn")?.addEventListener("click", () => {
+      const pages = totalPages(filteredEvents());
+      if (page < pages) {
+        page += 1;
+        renderEvents();
+      }
+    });
+
+    function setupAutoRefresh() {
+      const info = document.getElementById("refreshInfo");
+      if (autoRefreshSeconds <= 0) return;
+      if (info) {
+        info.textContent = `Auto-refresh: ${autoRefreshSeconds}s`;
+      }
+      setInterval(() => {
+        refreshFromApi();
+      }, autoRefreshSeconds * 1000);
+    }
+
+    renderContacts();
+    renderEvents();
+    renderSummary({
+      numero_respaldo: "56935281354",
+      contactos_respaldo: 1,
+      mensajes_respaldo: 48,
+      respuestas_inbound: 33,
+      envios_outbound: 15,
+      estados_status: 0
+    });
+    refreshFromApi();
+    setupAutoRefresh();
+  </script>
+</body>
+</html>

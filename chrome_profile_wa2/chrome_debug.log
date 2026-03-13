@@ -1,0 +1,10 @@
+[37404:38160:0220/001043.297:INFO:components\enterprise\browser\controller\chrome_browser_cloud_management_controller.cc:206] No machine level policy manager exists.
+[36540:37280:0220/001043.502:ERROR:ui\gl\direct_composition_support.cc:616] AMD VideoProcessorGetOutputExtension failed: Error no especificado (0x80004005)
+[37404:38160:0220/001044.523:INFO:CONSOLE:180] "Event handler of 'x-storagemutated-1' event must be added on the initial evaluation of worker script.", source: https://static.whatsapp.net/rsrc.php/v4/yw/r/-ByK8yTrW8N.js (180)
+[37404:38160:0220/001045.257:INFO:CONSOLE:77] "ErrorUtils caught an error:
+
+[uim] multiple roots: existing=App new=App (multiple-uim-roots)
+
+Subsequent non-fatal errors won't be logged; see https://fburl.com/debugjs. [object Object]", source: https://static.whatsapp.net/rsrc.php/v4/y1/r/nNYs_w7IK4e.js (77)
+[21740:40492:0220/001050.994:WARNING:net\extras\sqlite\sqlite_persistent_store_backend_base.cc:176] Failed to post task from FlushAndNotifyInBackground@net\extras\sqlite\sqlite_persistent_store_backend_base.cc:226 to client_task_runner_.
+[21740:40492:0220/001050.995:WARNING:net\extras\sqlite\sqlite_persistent_store_backend_base.cc:176] Failed to post task from FlushAndNotifyInBackground@net\extras\sqlite\sqlite_persistent_store_backend_base.cc:226 to client_task_runner_.

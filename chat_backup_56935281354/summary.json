@@ -1,0 +1,15 @@
+{
+  "generated_at_utc": "2026-02-19T20:55:22.174409+00:00",
+  "db_path": "C:\\Users\\javie\\Desktop\\F\\send_message\\tracking_events.db",
+  "filter_user_id": "56935281354",
+  "events_loaded": 184,
+  "chat_messages": 53,
+  "contacts": 1,
+  "device_fingerprints": 13,
+  "files": {
+    "chat_messages_csv": "C:\\Users\\javie\\Desktop\\F\\send_message\\chat_backup_56935281354\\chat_messages.csv",
+    "contacts_csv": "C:\\Users\\javie\\Desktop\\F\\send_message\\chat_backup_56935281354\\contacts.csv",
+    "devices_csv": "C:\\Users\\javie\\Desktop\\F\\send_message\\chat_backup_56935281354\\devices.csv",
+    "conversations_dir": "C:\\Users\\javie\\Desktop\\F\\send_message\\chat_backup_56935281354\\conversations"
+  }
+}

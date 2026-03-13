@@ -1,0 +1,3423 @@
+{
+  "generated_at": "2026-02-19T15:46:35.979896+00:00",
+  "rows": [
+    {
+      "event_id": 159,
+      "created_at_utc": "2026-02-19T15:38:43+00:00",
+      "created_at_local": "2026-02-19 12:38",
+      "created_at": "2026-02-19T15:38:43+00:00",
+      "user_id": "56935281354",
+      "ip_address": "2a03:2880:21ff:57::",
+      "event_name": "whatsapp_reply",
+      "state": "reply_received",
+      "reply_text": "Te escribo para saber cómo te va",
+      "latitude": null,
+      "longitude": null,
+      "google_address": "",
+      "google_maps_url": "",
+      "location_source": "ip_approx",
+      "details": {
+        "from": "56935281354",
+        "has_text": true,
+        "intent": "otro",
+        "intent_score": 0.667,
+        "message_id": "wamid.HBgLNTY5MzUyODEzNTQVAgASGBQzQTQ0NUMwRDg0ODIzQTAxN0QwOAA=",
+        "message_type": "text",
+        "profile_name": "Javi Parada",
+        "raw_message": {
+          "from": "56935281354",
+          "id": "wamid.HBgLNTY5MzUyODEzNTQVAgASGBQzQTQ0NUMwRDg0ODIzQTAxN0QwOAA=",
+          "text": {
+            "body": "Te escribo para saber cómo te va"
+          },
+          "timestamp": "1771515523",
+          "type": "text"
+        },
+        "text": "Te escribo para saber cómo te va",
+        "text_normalized": "te escribo para saber como te va",
+        "text_source": "text.body"
+      },
+      "details_json": "{\"from\":\"56935281354\",\"has_text\":true,\"intent\":\"otro\",\"intent_score\":0.667,\"message_id\":\"wamid.HBgLNTY5MzUyODEzNTQVAgASGBQzQTQ0NUMwRDg0ODIzQTAxN0QwOAA=\",\"message_type\":\"text\",\"profile_name\":\"Javi Parada\",\"raw_message\":{\"from\":\"56935281354\",\"id\":\"wamid.HBgLNTY5MzUyODEzNTQVAgASGBQzQTQ0NUMwRDg0ODIzQTAxN0QwOAA=\",\"text\":{\"body\":\"Te escribo para saber cómo te va\"},\"timestamp\":\"1771515523\",\"type\":\"text\"},\"text\":\"Te escribo para saber cómo te va\",\"text_normalized\":\"te escribo para saber como te va\",\"text_source\":\"text.body\"}"
+    },
+    {
+      "event_id": 157,
+      "created_at_utc": "2026-02-19T15:37:15+00:00",
+      "created_at_local": "2026-02-19 12:37",
+      "created_at": "2026-02-19T15:37:15+00:00",
+      "user_id": "56935281354",
+      "ip_address": "2a03:2880:22ff:4::",
+      "event_name": "whatsapp_reply",
+      "state": "reply_received",
+      "reply_text": "Hola cómo estás",
+      "latitude": null,
+      "longitude": null,
+      "google_address": "",
+      "google_maps_url": "",
+      "location_source": "ip_approx",
+      "details": {
+        "from": "56935281354",
+        "has_text": true,
+        "intent": "otro",
+        "intent_score": 0.571,
+        "message_id": "wamid.HBgLNTY5MzUyODEzNTQVAgASGBQzQUI0RUVCNzQyNjZDREI4ODk2MAA=",
+        "message_type": "text",
+        "profile_name": "Javi Parada",
+        "raw_message": {
+          "from": "56935281354",
+          "id": "wamid.HBgLNTY5MzUyODEzNTQVAgASGBQzQUI0RUVCNzQyNjZDREI4ODk2MAA=",
+          "text": {
+            "body": "Hola cómo estás"
+          },
+          "timestamp": "1771515435",
+          "type": "text"
+        },
+        "text": "Hola cómo estás",
+        "text_normalized": "hola como estas",
+        "text_source": "text.body"
+      },
+      "details_json": "{\"from\":\"56935281354\",\"has_text\":true,\"intent\":\"otro\",\"intent_score\":0.571,\"message_id\":\"wamid.HBgLNTY5MzUyODEzNTQVAgASGBQzQUI0RUVCNzQyNjZDREI4ODk2MAA=\",\"message_type\":\"text\",\"profile_name\":\"Javi Parada\",\"raw_message\":{\"from\":\"56935281354\",\"id\":\"wamid.HBgLNTY5MzUyODEzNTQVAgASGBQzQUI0RUVCNzQyNjZDREI4ODk2MAA=\",\"text\":{\"body\":\"Hola cómo estás\"},\"timestamp\":\"1771515435\",\"type\":\"text\"},\"text\":\"Hola cómo estás\",\"text_normalized\":\"hola como estas\",\"text_source\":\"text.body\"}"
+    },
+    {
+      "event_id": 155,
+      "created_at_utc": "2026-02-19T15:37:11+00:00",
+      "created_at_local": "2026-02-19 12:37",
+      "created_at": "2026-02-19T15:37:11+00:00",
+      "user_id": "56935281354",
+      "ip_address": "2a03:2880:12ff:72::",
+      "event_name": "whatsapp_status",
+      "state": "N/D",
+      "reply_text": "status: read",
+      "latitude": null,
+      "longitude": null,
+      "google_address": "",
+      "google_maps_url": "",
+      "location_source": "ip_approx",
+      "details": {
+        "conversation_id": "",
+        "message_id": "wamid.HBgLNTY5MzUyODEzNTQVAgARGBI4NThGMUI5NUY2MUJCQjQyQjIA",
+        "pricing_category": "service",
+        "status": "read"
+      },
+      "details_json": "{\"conversation_id\":\"\",\"message_id\":\"wamid.HBgLNTY5MzUyODEzNTQVAgARGBI4NThGMUI5NUY2MUJCQjQyQjIA\",\"pricing_category\":\"service\",\"status\":\"read\"}"
+    },
+    {
+      "event_id": 153,
+      "created_at_utc": "2026-02-19T15:37:10+00:00",
+      "created_at_local": "2026-02-19 12:37",
+      "created_at": "2026-02-19T15:37:10+00:00",
+      "user_id": "56935281354",
+      "ip_address": "2a03:2880:22ff:7::",
+      "event_name": "whatsapp_status",
+      "state": "N/D",
+      "reply_text": "status: delivered",
+      "latitude": null,
+      "longitude": null,
+      "google_address": "",
+      "google_maps_url": "",
+      "location_source": "ip_approx",
+      "details": {
+        "conversation_id": "",
+        "message_id": "wamid.HBgLNTY5MzUyODEzNTQVAgARGBI4NThGMUI5NUY2MUJCQjQyQjIA",
+        "pricing_category": "service",
+        "status": "delivered"
+      },
+      "details_json": "{\"conversation_id\":\"\",\"message_id\":\"wamid.HBgLNTY5MzUyODEzNTQVAgARGBI4NThGMUI5NUY2MUJCQjQyQjIA\",\"pricing_category\":\"service\",\"status\":\"delivered\"}"
+    },
+    {
+      "event_id": 151,
+      "created_at_utc": "2026-02-19T15:37:09+00:00",
+      "created_at_local": "2026-02-19 12:37",
+      "created_at": "2026-02-19T15:37:09+00:00",
+      "user_id": "56935281354",
+      "ip_address": "2a03:2880:21ff:56::",
+      "event_name": "whatsapp_status",
+      "state": "N/D",
+      "reply_text": "status: sent",
+      "latitude": null,
+      "longitude": null,
+      "google_address": "",
+      "google_maps_url": "",
+      "location_source": "ip_approx",
+      "details": {
+        "conversation_id": "",
+        "message_id": "wamid.HBgLNTY5MzUyODEzNTQVAgARGBI4NThGMUI5NUY2MUJCQjQyQjIA",
+        "pricing_category": "service",
+        "status": "sent"
+      },
+      "details_json": "{\"conversation_id\":\"\",\"message_id\":\"wamid.HBgLNTY5MzUyODEzNTQVAgARGBI4NThGMUI5NUY2MUJCQjQyQjIA\",\"pricing_category\":\"service\",\"status\":\"sent\"}"
+    },
+    {
+      "event_id": 149,
+      "created_at_utc": "2026-02-19T15:37:05.996667+00:00",
+      "created_at_local": "2026-02-19 12:37",
+      "created_at": "2026-02-19T15:37:05.996667+00:00",
+      "user_id": "56935281354",
+      "ip_address": "2a03:2880:21ff:54::",
+      "event_name": "link_click",
+      "state": "clicked",
+      "reply_text": "",
+      "latitude": null,
+      "longitude": null,
+      "google_address": "",
+      "google_maps_url": "",
+      "location_source": "ip_approx",
+      "details": {
+        "redirect_mode": "direct_302",
+        "redirect_target": "https://www.youtube.com/watch?v=IITfVcgWYPU",
+        "video_url": "https://www.youtube.com/watch?v=IITfVcgWYPU"
+      },
+      "details_json": "{\"redirect_mode\":\"direct_302\",\"redirect_target\":\"https://www.youtube.com/watch?v=IITfVcgWYPU\",\"video_url\":\"https://www.youtube.com/watch?v=IITfVcgWYPU\"}"
+    },
+    {
+      "event_id": 148,
+      "created_at_utc": "2026-02-19T15:37:05.611319+00:00",
+      "created_at_local": "2026-02-19 12:37",
+      "created_at": "2026-02-19T15:37:05.611319+00:00",
+      "user_id": "56935281354",
+      "ip_address": "local_sender",
+      "event_name": "whatsapp_outbound_cloud",
+      "state": "N/D",
+      "reply_text": "Prueba post-suscripcion: abre https://aug-freebsd-rip-examining.trycloudflare.com/c/eyJleHAiOjE3NzQxMDc0MjQsInUiOiI1NjkzNTI4MTM1NCIsInYiOiJodHRwczovL3d3dy55b3V0dWJlLmNvbS93YXRjaD92PUlJVGZWY2dXWVBVIn0.1b300502c33f94306ed709ca3396744e024831b898cf25f6722cde07ba1efc3d y responde cualquier texto para validar webhook real.",
+      "latitude": null,
+      "longitude": null,
+      "google_address": "IP privada/local/no valida",
+      "google_maps_url": "",
+      "location_source": "ip_private",
+      "details": {
+        "click_only": true,
+        "cloud_message_id": "wamid.HBgLNTY5MzUyODEzNTQVAgARGBI4NThGMUI5NUY2MUJCQjQyQjIA",
+        "cloud_response": {
+          "contacts": [
+            {
+              "input": "56935281354",
+              "wa_id": "56935281354"
+            }
+          ],
+          "messages": [
+            {
+              "id": "wamid.HBgLNTY5MzUyODEzNTQVAgARGBI4NThGMUI5NUY2MUJCQjQyQjIA"
+            }
+          ],
+          "messaging_product": "whatsapp"
+        },
+        "message_text": "Prueba post-suscripcion: abre https://aug-freebsd-rip-examining.trycloudflare.com/c/eyJleHAiOjE3NzQxMDc0MjQsInUiOiI1NjkzNTI4MTM1NCIsInYiOiJodHRwczovL3d3dy55b3V0dWJlLmNvbS93YXRjaD92PUlJVGZWY2dXWVBVIn0.1b300502c33f94306ed709ca3396744e024831b898cf25f6722cde07ba1efc3d y responde cualquier texto para validar webhook real.",
+        "phone": "+56935281354",
+        "provider": "cloud",
+        "send_status": "sent_by_cloud_api",
+        "tracking_url": "https://aug-freebsd-rip-examining.trycloudflare.com/c/eyJleHAiOjE3NzQxMDc0MjQsInUiOiI1NjkzNTI4MTM1NCIsInYiOiJodHRwczovL3d3dy55b3V0dWJlLmNvbS93YXRjaD92PUlJVGZWY2dXWVBVIn0.1b300502c33f94306ed709ca3396744e024831b898cf25f6722cde07ba1efc3d",
+        "video_url": "https://www.youtube.com/watch?v=IITfVcgWYPU"
+      },
+      "details_json": "{\"click_only\":true,\"cloud_message_id\":\"wamid.HBgLNTY5MzUyODEzNTQVAgARGBI4NThGMUI5NUY2MUJCQjQyQjIA\",\"cloud_response\":{\"contacts\":[{\"input\":\"56935281354\",\"wa_id\":\"56935281354\"}],\"messages\":[{\"id\":\"wamid.HBgLNTY5MzUyODEzNTQVAgARGBI4NThGMUI5NUY2MUJCQjQyQjIA\"}],\"messaging_product\":\"whatsapp\"},\"message_text\":\"Prueba post-suscripcion: abre https://aug-freebsd-rip-examining.trycloudflare.com/c/eyJleHAiOjE3NzQxMDc0MjQsInUiOiI1NjkzNTI4MTM1NCIsInYiOiJodHRwczovL3d3dy55b3V0dWJlLmNvbS93YXRjaD92PUlJVGZWY2dXWVBVIn0.1b300502c33f94306ed709ca3396744e024831b898cf25f6722cde07ba1efc3d y responde cualquier texto para validar webhook real.\",\"phone\":\"+56935281354\",\"provider\":\"cloud\",\"send_status\":\"sent_by_cloud_api\",\"tracking_url\":\"https://aug-freebsd-rip-examining.trycloudflare.com/c/eyJleHAiOjE3NzQxMDc0MjQsInUiOiI1NjkzNTI4MTM1NCIsInYiOiJodHRwczovL3d3dy55b3V0dWJlLmNvbS93YXRjaD92PUlJVGZWY2dXWVBVIn0.1b300502c33f94306ed709ca3396744e024831b898cf25f6722cde07ba1efc3d\",\"video_url\":\"https://www.youtube.com/watch?v=IITfVcgWYPU\"}"
+    },
+    {
+      "event_id": 147,
+      "created_at_utc": "2026-02-19T15:33:43.374003+00:00",
+      "created_at_local": "2026-02-19 12:33",
+      "created_at": "2026-02-19T15:33:43.374003+00:00",
+      "user_id": "56935281354",
+      "ip_address": "2a03:2880:21ff:4e::",
+      "event_name": "link_click",
+      "state": "clicked",
+      "reply_text": "",
+      "latitude": null,
+      "longitude": null,
+      "google_address": "",
+      "google_maps_url": "",
+      "location_source": "ip_approx",
+      "details": {
+        "redirect_mode": "direct_302",
+        "redirect_target": "https://www.youtube.com/watch?v=IITfVcgWYPU",
+        "video_url": "https://www.youtube.com/watch?v=IITfVcgWYPU"
+      },
+      "details_json": "{\"redirect_mode\":\"direct_302\",\"redirect_target\":\"https://www.youtube.com/watch?v=IITfVcgWYPU\",\"video_url\":\"https://www.youtube.com/watch?v=IITfVcgWYPU\"}"
+    },
+    {
+      "event_id": 146,
+      "created_at_utc": "2026-02-19T15:33:43.134051+00:00",
+      "created_at_local": "2026-02-19 12:33",
+      "created_at": "2026-02-19T15:33:43.134051+00:00",
+      "user_id": "56935281354",
+      "ip_address": "local_sender",
+      "event_name": "whatsapp_outbound_cloud",
+      "state": "N/D",
+      "reply_text": "Prueba webhook corregido: abre https://aug-freebsd-rip-examining.trycloudflare.com/c/eyJleHAiOjE3NzQxMDcyMjIsInUiOiI1NjkzNTI4MTM1NCIsInYiOiJodHRwczovL3d3dy55b3V0dWJlLmNvbS93YXRjaD92PUlJVGZWY2dXWVBVIn0.f47d6a401819965062e9857be01f50c68bb6340aca9203faf69c9f34810e3478 y responde este mismo mensaje con cualquier texto.",
+      "latitude": null,
+      "longitude": null,
+      "google_address": "IP privada/local/no valida",
+      "google_maps_url": "",
+      "location_source": "ip_private",
+      "details": {
+        "click_only": true,
+        "cloud_message_id": "wamid.HBgLNTY5MzUyODEzNTQVAgARGBI1REY5REY3MzBBQTlGRTcwOTAA",
+        "cloud_response": {
+          "contacts": [
+            {
+              "input": "56935281354",
+              "wa_id": "56935281354"
+            }
+          ],
+          "messages": [
+            {
+              "id": "wamid.HBgLNTY5MzUyODEzNTQVAgARGBI1REY5REY3MzBBQTlGRTcwOTAA"
+            }
+          ],
+          "messaging_product": "whatsapp"
+        },
+        "message_text": "Prueba webhook corregido: abre https://aug-freebsd-rip-examining.trycloudflare.com/c/eyJleHAiOjE3NzQxMDcyMjIsInUiOiI1NjkzNTI4MTM1NCIsInYiOiJodHRwczovL3d3dy55b3V0dWJlLmNvbS93YXRjaD92PUlJVGZWY2dXWVBVIn0.f47d6a401819965062e9857be01f50c68bb6340aca9203faf69c9f34810e3478 y responde este mismo mensaje con cualquier texto.",
+        "phone": "+56935281354",
+        "provider": "cloud",
+        "send_status": "sent_by_cloud_api",
+        "tracking_url": "https://aug-freebsd-rip-examining.trycloudflare.com/c/eyJleHAiOjE3NzQxMDcyMjIsInUiOiI1NjkzNTI4MTM1NCIsInYiOiJodHRwczovL3d3dy55b3V0dWJlLmNvbS93YXRjaD92PUlJVGZWY2dXWVBVIn0.f47d6a401819965062e9857be01f50c68bb6340aca9203faf69c9f34810e3478",
+        "video_url": "https://www.youtube.com/watch?v=IITfVcgWYPU"
+      },
+      "details_json": "{\"click_only\":true,\"cloud_message_id\":\"wamid.HBgLNTY5MzUyODEzNTQVAgARGBI1REY5REY3MzBBQTlGRTcwOTAA\",\"cloud_response\":{\"contacts\":[{\"input\":\"56935281354\",\"wa_id\":\"56935281354\"}],\"messages\":[{\"id\":\"wamid.HBgLNTY5MzUyODEzNTQVAgARGBI1REY5REY3MzBBQTlGRTcwOTAA\"}],\"messaging_product\":\"whatsapp\"},\"message_text\":\"Prueba webhook corregido: abre https://aug-freebsd-rip-examining.trycloudflare.com/c/eyJleHAiOjE3NzQxMDcyMjIsInUiOiI1NjkzNTI4MTM1NCIsInYiOiJodHRwczovL3d3dy55b3V0dWJlLmNvbS93YXRjaD92PUlJVGZWY2dXWVBVIn0.f47d6a401819965062e9857be01f50c68bb6340aca9203faf69c9f34810e3478 y responde este mismo mensaje con cualquier texto.\",\"phone\":\"+56935281354\",\"provider\":\"cloud\",\"send_status\":\"sent_by_cloud_api\",\"tracking_url\":\"https://aug-freebsd-rip-examining.trycloudflare.com/c/eyJleHAiOjE3NzQxMDcyMjIsInUiOiI1NjkzNTI4MTM1NCIsInYiOiJodHRwczovL3d3dy55b3V0dWJlLmNvbS93YXRjaD92PUlJVGZWY2dXWVBVIn0.f47d6a401819965062e9857be01f50c68bb6340aca9203faf69c9f34810e3478\",\"video_url\":\"https://www.youtube.com/watch?v=IITfVcgWYPU\"}"
+    },
+    {
+      "event_id": 145,
+      "created_at_utc": "2026-02-19T15:30:16.254394+00:00",
+      "created_at_local": "2026-02-19 12:30",
+      "created_at": "2026-02-19T15:30:16.254394+00:00",
+      "user_id": "56935281354",
+      "ip_address": "200.73.209.14",
+      "event_name": "link_click",
+      "state": "clicked",
+      "reply_text": "",
+      "latitude": null,
+      "longitude": null,
+      "google_address": "",
+      "google_maps_url": "",
+      "location_source": "ip_approx",
+      "details": {
+        "redirect_mode": "direct_302",
+        "redirect_target": "https://www.youtube.com/watch?v=IITfVcgWYPU",
+        "video_url": "https://www.youtube.com/watch?v=IITfVcgWYPU"
+      },
+      "details_json": "{\"redirect_mode\":\"direct_302\",\"redirect_target\":\"https://www.youtube.com/watch?v=IITfVcgWYPU\",\"video_url\":\"https://www.youtube.com/watch?v=IITfVcgWYPU\"}"
+    },
+    {
+      "event_id": 144,
+      "created_at_utc": "2026-02-19T15:29:58.414585+00:00",
+      "created_at_local": "2026-02-19 12:29",
+      "created_at": "2026-02-19T15:29:58.414585+00:00",
+      "user_id": "56935281354",
+      "ip_address": "2a03:2880:21ff:44::",
+      "event_name": "link_click",
+      "state": "clicked",
+      "reply_text": "",
+      "latitude": null,
+      "longitude": null,
+      "google_address": "",
+      "google_maps_url": "",
+      "location_source": "ip_approx",
+      "details": {
+        "redirect_mode": "direct_302",
+        "redirect_target": "https://www.youtube.com/watch?v=IITfVcgWYPU",
+        "video_url": "https://www.youtube.com/watch?v=IITfVcgWYPU"
+      },
+      "details_json": "{\"redirect_mode\":\"direct_302\",\"redirect_target\":\"https://www.youtube.com/watch?v=IITfVcgWYPU\",\"video_url\":\"https://www.youtube.com/watch?v=IITfVcgWYPU\"}"
+    },
+    {
+      "event_id": 143,
+      "created_at_utc": "2026-02-19T15:29:57.983184+00:00",
+      "created_at_local": "2026-02-19 12:29",
+      "created_at": "2026-02-19T15:29:57.983184+00:00",
+      "user_id": "56935281354",
+      "ip_address": "local_sender",
+      "event_name": "whatsapp_outbound_cloud",
+      "state": "N/D",
+      "reply_text": "Prueba final webhook: abre https://aug-freebsd-rip-examining.trycloudflare.com/c/eyJleHAiOjE3NzQxMDY5OTYsInUiOiI1NjkzNTI4MTM1NCIsInYiOiJodHRwczovL3d3dy55b3V0dWJlLmNvbS93YXRjaD92PUlJVGZWY2dXWVBVIn0.23f4c0bc040aab8cef44819ee69220439079be438cb2047bfde5db0ddeabe8d5 y responde cualquier cosa (ej: okk, no entnd, tengo dudas)",
+      "latitude": null,
+      "longitude": null,
+      "google_address": "IP privada/local/no valida",
+      "google_maps_url": "",
+      "location_source": "ip_private",
+      "details": {
+        "click_only": true,
+        "cloud_message_id": "wamid.HBgLNTY5MzUyODEzNTQVAgARGBI1NjlFNjMzNDdGNUI2OTk5N0MA",
+        "cloud_response": {
+          "contacts": [
+            {
+              "input": "56935281354",
+              "wa_id": "56935281354"
+            }
+          ],
+          "messages": [
+            {
+              "id": "wamid.HBgLNTY5MzUyODEzNTQVAgARGBI1NjlFNjMzNDdGNUI2OTk5N0MA"
+            }
+          ],
+          "messaging_product": "whatsapp"
+        },
+        "message_text": "Prueba final webhook: abre https://aug-freebsd-rip-examining.trycloudflare.com/c/eyJleHAiOjE3NzQxMDY5OTYsInUiOiI1NjkzNTI4MTM1NCIsInYiOiJodHRwczovL3d3dy55b3V0dWJlLmNvbS93YXRjaD92PUlJVGZWY2dXWVBVIn0.23f4c0bc040aab8cef44819ee69220439079be438cb2047bfde5db0ddeabe8d5 y responde cualquier cosa (ej: okk, no entnd, tengo dudas)",
+        "phone": "+56935281354",
+        "provider": "cloud",
+        "send_status": "sent_by_cloud_api",
+        "tracking_url": "https://aug-freebsd-rip-examining.trycloudflare.com/c/eyJleHAiOjE3NzQxMDY5OTYsInUiOiI1NjkzNTI4MTM1NCIsInYiOiJodHRwczovL3d3dy55b3V0dWJlLmNvbS93YXRjaD92PUlJVGZWY2dXWVBVIn0.23f4c0bc040aab8cef44819ee69220439079be438cb2047bfde5db0ddeabe8d5",
+        "video_url": "https://www.youtube.com/watch?v=IITfVcgWYPU"
+      },
+      "details_json": "{\"click_only\":true,\"cloud_message_id\":\"wamid.HBgLNTY5MzUyODEzNTQVAgARGBI1NjlFNjMzNDdGNUI2OTk5N0MA\",\"cloud_response\":{\"contacts\":[{\"input\":\"56935281354\",\"wa_id\":\"56935281354\"}],\"messages\":[{\"id\":\"wamid.HBgLNTY5MzUyODEzNTQVAgARGBI1NjlFNjMzNDdGNUI2OTk5N0MA\"}],\"messaging_product\":\"whatsapp\"},\"message_text\":\"Prueba final webhook: abre https://aug-freebsd-rip-examining.trycloudflare.com/c/eyJleHAiOjE3NzQxMDY5OTYsInUiOiI1NjkzNTI4MTM1NCIsInYiOiJodHRwczovL3d3dy55b3V0dWJlLmNvbS93YXRjaD92PUlJVGZWY2dXWVBVIn0.23f4c0bc040aab8cef44819ee69220439079be438cb2047bfde5db0ddeabe8d5 y responde cualquier cosa (ej: okk, no entnd, tengo dudas)\",\"phone\":\"+56935281354\",\"provider\":\"cloud\",\"send_status\":\"sent_by_cloud_api\",\"tracking_url\":\"https://aug-freebsd-rip-examining.trycloudflare.com/c/eyJleHAiOjE3NzQxMDY5OTYsInUiOiI1NjkzNTI4MTM1NCIsInYiOiJodHRwczovL3d3dy55b3V0dWJlLmNvbS93YXRjaD92PUlJVGZWY2dXWVBVIn0.23f4c0bc040aab8cef44819ee69220439079be438cb2047bfde5db0ddeabe8d5\",\"video_url\":\"https://www.youtube.com/watch?v=IITfVcgWYPU\"}"
+    },
+    {
+      "event_id": 142,
+      "created_at_utc": "2026-02-19T15:18:14.807737+00:00",
+      "created_at_local": "2026-02-19 12:18",
+      "created_at": "2026-02-19T15:18:14.807737+00:00",
+      "user_id": "56935281354",
+      "ip_address": "200.73.209.14",
+      "event_name": "link_click",
+      "state": "clicked",
+      "reply_text": "",
+      "latitude": null,
+      "longitude": null,
+      "google_address": "",
+      "google_maps_url": "",
+      "location_source": "ip_approx",
+      "details": {
+        "redirect_mode": "direct_302",
+        "redirect_target": "https://www.youtube.com/watch?v=IITfVcgWYPU",
+        "video_url": "https://www.youtube.com/watch?v=IITfVcgWYPU"
+      },
+      "details_json": "{\"redirect_mode\":\"direct_302\",\"redirect_target\":\"https://www.youtube.com/watch?v=IITfVcgWYPU\",\"video_url\":\"https://www.youtube.com/watch?v=IITfVcgWYPU\"}"
+    },
+    {
+      "event_id": 141,
+      "created_at_utc": "2026-02-19T15:18:08.745810+00:00",
+      "created_at_local": "2026-02-19 12:18",
+      "created_at": "2026-02-19T15:18:08.745810+00:00",
+      "user_id": "56935281354",
+      "ip_address": "2a03:2880:21ff:6::",
+      "event_name": "link_click",
+      "state": "clicked",
+      "reply_text": "",
+      "latitude": null,
+      "longitude": null,
+      "google_address": "",
+      "google_maps_url": "",
+      "location_source": "ip_approx",
+      "details": {
+        "redirect_mode": "direct_302",
+        "redirect_target": "https://www.youtube.com/watch?v=IITfVcgWYPU",
+        "video_url": "https://www.youtube.com/watch?v=IITfVcgWYPU"
+      },
+      "details_json": "{\"redirect_mode\":\"direct_302\",\"redirect_target\":\"https://www.youtube.com/watch?v=IITfVcgWYPU\",\"video_url\":\"https://www.youtube.com/watch?v=IITfVcgWYPU\"}"
+    },
+    {
+      "event_id": 140,
+      "created_at_utc": "2026-02-19T15:18:08.332909+00:00",
+      "created_at_local": "2026-02-19 12:18",
+      "created_at": "2026-02-19T15:18:08.332909+00:00",
+      "user_id": "56935281354",
+      "ip_address": "local_sender",
+      "event_name": "whatsapp_outbound_cloud",
+      "state": "N/D",
+      "reply_text": "Prueba final: abre el enlace https://aug-freebsd-rip-examining.trycloudflare.com/c/eyJleHAiOjE3NzQxMDYyODcsInUiOiI1NjkzNTI4MTM1NCIsInYiOiJodHRwczovL3d3dy55b3V0dWJlLmNvbS93YXRjaD92PUlJVGZWY2dXWVBVIn0.7a57f9c72bae9ea9841b091268235c92e9076b64dd9a7a48938b4e4f0c3b39d8 y responde cualquier texto (con o sin faltas) para validar captura total.",
+      "latitude": null,
+      "longitude": null,
+      "google_address": "IP privada/local/no valida",
+      "google_maps_url": "",
+      "location_source": "ip_private",
+      "details": {
+        "click_only": true,
+        "cloud_message_id": "wamid.HBgLNTY5MzUyODEzNTQVAgARGBI0RjdDMTlGRjhGRTQ3NzA4NDUA",
+        "cloud_response": {
+          "contacts": [
+            {
+              "input": "56935281354",
+              "wa_id": "56935281354"
+            }
+          ],
+          "messages": [
+            {
+              "id": "wamid.HBgLNTY5MzUyODEzNTQVAgARGBI0RjdDMTlGRjhGRTQ3NzA4NDUA"
+            }
+          ],
+          "messaging_product": "whatsapp"
+        },
+        "message_text": "Prueba final: abre el enlace https://aug-freebsd-rip-examining.trycloudflare.com/c/eyJleHAiOjE3NzQxMDYyODcsInUiOiI1NjkzNTI4MTM1NCIsInYiOiJodHRwczovL3d3dy55b3V0dWJlLmNvbS93YXRjaD92PUlJVGZWY2dXWVBVIn0.7a57f9c72bae9ea9841b091268235c92e9076b64dd9a7a48938b4e4f0c3b39d8 y responde cualquier texto (con o sin faltas) para validar captura total.",
+        "phone": "+56935281354",
+        "provider": "cloud",
+        "send_status": "sent_by_cloud_api",
+        "tracking_url": "https://aug-freebsd-rip-examining.trycloudflare.com/c/eyJleHAiOjE3NzQxMDYyODcsInUiOiI1NjkzNTI4MTM1NCIsInYiOiJodHRwczovL3d3dy55b3V0dWJlLmNvbS93YXRjaD92PUlJVGZWY2dXWVBVIn0.7a57f9c72bae9ea9841b091268235c92e9076b64dd9a7a48938b4e4f0c3b39d8",
+        "video_url": "https://www.youtube.com/watch?v=IITfVcgWYPU"
+      },
+      "details_json": "{\"click_only\":true,\"cloud_message_id\":\"wamid.HBgLNTY5MzUyODEzNTQVAgARGBI0RjdDMTlGRjhGRTQ3NzA4NDUA\",\"cloud_response\":{\"contacts\":[{\"input\":\"56935281354\",\"wa_id\":\"56935281354\"}],\"messages\":[{\"id\":\"wamid.HBgLNTY5MzUyODEzNTQVAgARGBI0RjdDMTlGRjhGRTQ3NzA4NDUA\"}],\"messaging_product\":\"whatsapp\"},\"message_text\":\"Prueba final: abre el enlace https://aug-freebsd-rip-examining.trycloudflare.com/c/eyJleHAiOjE3NzQxMDYyODcsInUiOiI1NjkzNTI4MTM1NCIsInYiOiJodHRwczovL3d3dy55b3V0dWJlLmNvbS93YXRjaD92PUlJVGZWY2dXWVBVIn0.7a57f9c72bae9ea9841b091268235c92e9076b64dd9a7a48938b4e4f0c3b39d8 y responde cualquier texto (con o sin faltas) para validar captura total.\",\"phone\":\"+56935281354\",\"provider\":\"cloud\",\"send_status\":\"sent_by_cloud_api\",\"tracking_url\":\"https://aug-freebsd-rip-examining.trycloudflare.com/c/eyJleHAiOjE3NzQxMDYyODcsInUiOiI1NjkzNTI4MTM1NCIsInYiOiJodHRwczovL3d3dy55b3V0dWJlLmNvbS93YXRjaD92PUlJVGZWY2dXWVBVIn0.7a57f9c72bae9ea9841b091268235c92e9076b64dd9a7a48938b4e4f0c3b39d8\",\"video_url\":\"https://www.youtube.com/watch?v=IITfVcgWYPU\"}"
+    },
+    {
+      "event_id": 137,
+      "created_at_utc": "2026-02-19T14:03:08.775588+00:00",
+      "created_at_local": "2026-02-19 11:03",
+      "created_at": "2026-02-19T14:03:08.775588+00:00",
+      "user_id": "56935281354",
+      "ip_address": "local_sender",
+      "event_name": "whatsapp_outbound_cloud",
+      "state": "N/D",
+      "reply_text": "Prueba: abre el enlace y responde OK si quedo claro, o DUDAS si necesitas ayuda.",
+      "latitude": null,
+      "longitude": null,
+      "google_address": "IP privada/local/no valida",
+      "google_maps_url": "",
+      "location_source": "ip_private",
+      "details": {
+        "click_only": true,
+        "cloud_message_id": "wamid.HBgLNTY5MzUyODEzNTQVAgARGBJEMEYyRjBFOTU4N0E2QjJGNTAA",
+        "cloud_response": {
+          "contacts": [
+            {
+              "input": "56935281354",
+              "wa_id": "56935281354"
+            }
+          ],
+          "messages": [
+            {
+              "id": "wamid.HBgLNTY5MzUyODEzNTQVAgARGBJEMEYyRjBFOTU4N0E2QjJGNTAA"
+            }
+          ],
+          "messaging_product": "whatsapp"
+        },
+        "message_text": "Prueba: abre el enlace y responde OK si quedo claro, o DUDAS si necesitas ayuda.",
+        "phone": "+56935281354",
+        "provider": "cloud",
+        "send_status": "sent_by_cloud_api",
+        "tracking_url": "https://aug-freebsd-rip-examining.trycloudflare.com/c/eyJleHAiOjE3NzQxMDE3ODcsInUiOiI1NjkzNTI4MTM1NCIsInYiOiJodHRwczovL3d3dy55b3V0dWJlLmNvbS93YXRjaD92PUlJVGZWY2dXWVBVIn0.213f328fe0370ca54fdc20f919d549005e5e8d36bf0c16760a419ab0b309d4bc",
+        "video_url": "https://www.youtube.com/watch?v=IITfVcgWYPU"
+      },
+      "details_json": "{\"click_only\":true,\"cloud_message_id\":\"wamid.HBgLNTY5MzUyODEzNTQVAgARGBJEMEYyRjBFOTU4N0E2QjJGNTAA\",\"cloud_response\":{\"contacts\":[{\"input\":\"56935281354\",\"wa_id\":\"56935281354\"}],\"messages\":[{\"id\":\"wamid.HBgLNTY5MzUyODEzNTQVAgARGBJEMEYyRjBFOTU4N0E2QjJGNTAA\"}],\"messaging_product\":\"whatsapp\"},\"message_text\":\"Prueba: abre el enlace y responde OK si quedo claro, o DUDAS si necesitas ayuda.\",\"phone\":\"+56935281354\",\"provider\":\"cloud\",\"send_status\":\"sent_by_cloud_api\",\"tracking_url\":\"https://aug-freebsd-rip-examining.trycloudflare.com/c/eyJleHAiOjE3NzQxMDE3ODcsInUiOiI1NjkzNTI4MTM1NCIsInYiOiJodHRwczovL3d3dy55b3V0dWJlLmNvbS93YXRjaD92PUlJVGZWY2dXWVBVIn0.213f328fe0370ca54fdc20f919d549005e5e8d36bf0c16760a419ab0b309d4bc\",\"video_url\":\"https://www.youtube.com/watch?v=IITfVcgWYPU\"}"
+    },
+    {
+      "event_id": 136,
+      "created_at_utc": "2026-02-19T13:53:58.017716+00:00",
+      "created_at_local": "2026-02-19 10:53",
+      "created_at": "2026-02-19T13:53:58.017716+00:00",
+      "user_id": "56935281354",
+      "ip_address": "local_sender",
+      "event_name": "whatsapp_outbound_cloud",
+      "state": "N/D",
+      "reply_text": "Prueba final: responde este mensaje con OK para confirmar captura webhook.",
+      "latitude": null,
+      "longitude": null,
+      "google_address": "IP privada/local/no valida",
+      "google_maps_url": "",
+      "location_source": "ip_private",
+      "details": {
+        "click_only": true,
+        "cloud_message_id": "wamid.HBgLNTY5MzUyODEzNTQVAgARGBIxNTc3RDQwQzVFNzUwQjI1MDQA",
+        "cloud_response": {
+          "contacts": [
+            {
+              "input": "56935281354",
+              "wa_id": "56935281354"
+            }
+          ],
+          "messages": [
+            {
+              "id": "wamid.HBgLNTY5MzUyODEzNTQVAgARGBIxNTc3RDQwQzVFNzUwQjI1MDQA"
+            }
+          ],
+          "messaging_product": "whatsapp"
+        },
+        "message_text": "Prueba final: responde este mensaje con OK para confirmar captura webhook.",
+        "phone": "+56935281354",
+        "provider": "cloud",
+        "send_status": "sent_by_cloud_api",
+        "tracking_url": "https://aug-freebsd-rip-examining.trycloudflare.com/c/eyJleHAiOjE3NzQxMDEyMzcsInUiOiI1NjkzNTI4MTM1NCIsInYiOiJodHRwczovL3d3dy55b3V0dWJlLmNvbS93YXRjaD92PUlJVGZWY2dXWVBVIn0.78bece6ab0b8016c0a11471c84bd9008e6afb22ba38e83a3b83e27a58961d54f",
+        "video_url": "https://www.youtube.com/watch?v=IITfVcgWYPU"
+      },
+      "details_json": "{\"click_only\":true,\"cloud_message_id\":\"wamid.HBgLNTY5MzUyODEzNTQVAgARGBIxNTc3RDQwQzVFNzUwQjI1MDQA\",\"cloud_response\":{\"contacts\":[{\"input\":\"56935281354\",\"wa_id\":\"56935281354\"}],\"messages\":[{\"id\":\"wamid.HBgLNTY5MzUyODEzNTQVAgARGBIxNTc3RDQwQzVFNzUwQjI1MDQA\"}],\"messaging_product\":\"whatsapp\"},\"message_text\":\"Prueba final: responde este mensaje con OK para confirmar captura webhook.\",\"phone\":\"+56935281354\",\"provider\":\"cloud\",\"send_status\":\"sent_by_cloud_api\",\"tracking_url\":\"https://aug-freebsd-rip-examining.trycloudflare.com/c/eyJleHAiOjE3NzQxMDEyMzcsInUiOiI1NjkzNTI4MTM1NCIsInYiOiJodHRwczovL3d3dy55b3V0dWJlLmNvbS93YXRjaD92PUlJVGZWY2dXWVBVIn0.78bece6ab0b8016c0a11471c84bd9008e6afb22ba38e83a3b83e27a58961d54f\",\"video_url\":\"https://www.youtube.com/watch?v=IITfVcgWYPU\"}"
+    },
+    {
+      "event_id": 135,
+      "created_at_utc": "2026-02-19T13:52:41.284395+00:00",
+      "created_at_local": "2026-02-19 10:52",
+      "created_at": "2026-02-19T13:52:41.284395+00:00",
+      "user_id": "56935281354",
+      "ip_address": "200.73.209.14",
+      "event_name": "link_click",
+      "state": "clicked",
+      "reply_text": "",
+      "latitude": null,
+      "longitude": null,
+      "google_address": "",
+      "google_maps_url": "",
+      "location_source": "ip_approx",
+      "details": {
+        "redirect_mode": "direct_302",
+        "redirect_target": "https://www.youtube.com/watch?v=IITfVcgWYPU",
+        "video_url": "https://www.youtube.com/watch?v=IITfVcgWYPU"
+      },
+      "details_json": "{\"redirect_mode\":\"direct_302\",\"redirect_target\":\"https://www.youtube.com/watch?v=IITfVcgWYPU\",\"video_url\":\"https://www.youtube.com/watch?v=IITfVcgWYPU\"}"
+    },
+    {
+      "event_id": 134,
+      "created_at_utc": "2026-02-19T13:51:29.603534+00:00",
+      "created_at_local": "2026-02-19 10:51",
+      "created_at": "2026-02-19T13:51:29.603534+00:00",
+      "user_id": "56935281354",
+      "ip_address": "2a03:2880:21ff:5::",
+      "event_name": "link_click",
+      "state": "clicked",
+      "reply_text": "",
+      "latitude": null,
+      "longitude": null,
+      "google_address": "",
+      "google_maps_url": "",
+      "location_source": "ip_approx",
+      "details": {
+        "redirect_mode": "direct_302",
+        "redirect_target": "https://www.youtube.com/watch?v=IITfVcgWYPU",
+        "video_url": "https://www.youtube.com/watch?v=IITfVcgWYPU"
+      },
+      "details_json": "{\"redirect_mode\":\"direct_302\",\"redirect_target\":\"https://www.youtube.com/watch?v=IITfVcgWYPU\",\"video_url\":\"https://www.youtube.com/watch?v=IITfVcgWYPU\"}"
+    },
+    {
+      "event_id": 133,
+      "created_at_utc": "2026-02-19T13:51:29.271461+00:00",
+      "created_at_local": "2026-02-19 10:51",
+      "created_at": "2026-02-19T13:51:29.271461+00:00",
+      "user_id": "56935281354",
+      "ip_address": "local_sender",
+      "event_name": "whatsapp_outbound_cloud",
+      "state": "N/D",
+      "reply_text": "Hola 56935281354, por favor abre este enlace https://aug-freebsd-rip-examining.trycloudflare.com/c/eyJleHAiOjE3NzQxMDEwODgsInUiOiI1NjkzNTI4MTM1NCIsInYiOiJodHRwczovL3d3dy55b3V0dWJlLmNvbS93YXRjaD92PUlJVGZWY2dXWVBVIn0.1539ea562d16fa94211c2858ac950a4e831c70463ef0613be9c32aba32db6b41 y responde este mensaje con la palabra DUDAS o OK para validar captura.",
+      "latitude": null,
+      "longitude": null,
+      "google_address": "IP privada/local/no valida",
+      "google_maps_url": "",
+      "location_source": "ip_private",
+      "details": {
+        "click_only": true,
+        "cloud_message_id": "wamid.HBgLNTY5MzUyODEzNTQVAgARGBJGQTA4Q0Y3QjcxQjE5RjdGRDgA",
+        "cloud_response": {
+          "contacts": [
+            {
+              "input": "56935281354",
+              "wa_id": "56935281354"
+            }
+          ],
+          "messages": [
+            {
+              "id": "wamid.HBgLNTY5MzUyODEzNTQVAgARGBJGQTA4Q0Y3QjcxQjE5RjdGRDgA"
+            }
+          ],
+          "messaging_product": "whatsapp"
+        },
+        "message_text": "Hola 56935281354, por favor abre este enlace https://aug-freebsd-rip-examining.trycloudflare.com/c/eyJleHAiOjE3NzQxMDEwODgsInUiOiI1NjkzNTI4MTM1NCIsInYiOiJodHRwczovL3d3dy55b3V0dWJlLmNvbS93YXRjaD92PUlJVGZWY2dXWVBVIn0.1539ea562d16fa94211c2858ac950a4e831c70463ef0613be9c32aba32db6b41 y responde este mensaje con la palabra DUDAS o OK para validar captura.",
+        "phone": "+56935281354",
+        "provider": "cloud",
+        "send_status": "sent_by_cloud_api",
+        "tracking_url": "https://aug-freebsd-rip-examining.trycloudflare.com/c/eyJleHAiOjE3NzQxMDEwODgsInUiOiI1NjkzNTI4MTM1NCIsInYiOiJodHRwczovL3d3dy55b3V0dWJlLmNvbS93YXRjaD92PUlJVGZWY2dXWVBVIn0.1539ea562d16fa94211c2858ac950a4e831c70463ef0613be9c32aba32db6b41",
+        "video_url": "https://www.youtube.com/watch?v=IITfVcgWYPU"
+      },
+      "details_json": "{\"click_only\":true,\"cloud_message_id\":\"wamid.HBgLNTY5MzUyODEzNTQVAgARGBJGQTA4Q0Y3QjcxQjE5RjdGRDgA\",\"cloud_response\":{\"contacts\":[{\"input\":\"56935281354\",\"wa_id\":\"56935281354\"}],\"messages\":[{\"id\":\"wamid.HBgLNTY5MzUyODEzNTQVAgARGBJGQTA4Q0Y3QjcxQjE5RjdGRDgA\"}],\"messaging_product\":\"whatsapp\"},\"message_text\":\"Hola 56935281354, por favor abre este enlace https://aug-freebsd-rip-examining.trycloudflare.com/c/eyJleHAiOjE3NzQxMDEwODgsInUiOiI1NjkzNTI4MTM1NCIsInYiOiJodHRwczovL3d3dy55b3V0dWJlLmNvbS93YXRjaD92PUlJVGZWY2dXWVBVIn0.1539ea562d16fa94211c2858ac950a4e831c70463ef0613be9c32aba32db6b41 y responde este mensaje con la palabra DUDAS o OK para validar captura.\",\"phone\":\"+56935281354\",\"provider\":\"cloud\",\"send_status\":\"sent_by_cloud_api\",\"tracking_url\":\"https://aug-freebsd-rip-examining.trycloudflare.com/c/eyJleHAiOjE3NzQxMDEwODgsInUiOiI1NjkzNTI4MTM1NCIsInYiOiJodHRwczovL3d3dy55b3V0dWJlLmNvbS93YXRjaD92PUlJVGZWY2dXWVBVIn0.1539ea562d16fa94211c2858ac950a4e831c70463ef0613be9c32aba32db6b41\",\"video_url\":\"https://www.youtube.com/watch?v=IITfVcgWYPU\"}"
+    },
+    {
+      "event_id": 129,
+      "created_at_utc": "2026-02-19T13:41:45.909470+00:00",
+      "created_at_local": "2026-02-19 10:41",
+      "created_at": "2026-02-19T13:41:45.909470+00:00",
+      "user_id": "56935281354",
+      "ip_address": "200.73.209.14",
+      "event_name": "link_click",
+      "state": "clicked",
+      "reply_text": "",
+      "latitude": null,
+      "longitude": null,
+      "google_address": "",
+      "google_maps_url": "",
+      "location_source": "ip_approx",
+      "details": {
+        "redirect_mode": "direct_302",
+        "redirect_target": "https://www.youtube.com/watch?v=IITfVcgWYPU",
+        "video_url": "https://www.youtube.com/watch?v=IITfVcgWYPU"
+      },
+      "details_json": "{\"redirect_mode\":\"direct_302\",\"redirect_target\":\"https://www.youtube.com/watch?v=IITfVcgWYPU\",\"video_url\":\"https://www.youtube.com/watch?v=IITfVcgWYPU\"}"
+    },
+    {
+      "event_id": 128,
+      "created_at_utc": "2026-02-19T13:41:29.456388+00:00",
+      "created_at_local": "2026-02-19 10:41",
+      "created_at": "2026-02-19T13:41:29.456388+00:00",
+      "user_id": "56935281354",
+      "ip_address": "2a03:2880:21ff:45::",
+      "event_name": "link_click",
+      "state": "clicked",
+      "reply_text": "",
+      "latitude": null,
+      "longitude": null,
+      "google_address": "",
+      "google_maps_url": "",
+      "location_source": "ip_approx",
+      "details": {
+        "redirect_mode": "direct_302",
+        "redirect_target": "https://www.youtube.com/watch?v=IITfVcgWYPU",
+        "video_url": "https://www.youtube.com/watch?v=IITfVcgWYPU"
+      },
+      "details_json": "{\"redirect_mode\":\"direct_302\",\"redirect_target\":\"https://www.youtube.com/watch?v=IITfVcgWYPU\",\"video_url\":\"https://www.youtube.com/watch?v=IITfVcgWYPU\"}"
+    },
+    {
+      "event_id": 127,
+      "created_at_utc": "2026-02-19T13:41:29.033607+00:00",
+      "created_at_local": "2026-02-19 10:41",
+      "created_at": "2026-02-19T13:41:29.033607+00:00",
+      "user_id": "56935281354",
+      "ip_address": "local_sender",
+      "event_name": "whatsapp_outbound_cloud",
+      "state": "N/D",
+      "reply_text": "Hola 56935281354, te comparto el video de induccion de la plataforma: https://aug-freebsd-rip-examining.trycloudflare.com/c/eyJleHAiOjE3NzQxMDA0ODgsInUiOiI1NjkzNTI4MTM1NCIsInYiOiJodHRwczovL3d3dy55b3V0dWJlLmNvbS93YXRjaD92PUlJVGZWY2dXWVBVIn0.8cfd5648b521350205b5a0f9853587a8fb58d79eb638c4ff0c6e39e2b99fa6cd Cuando abras el enlace se registrara tu acceso para confirmar tu capacitacion.",
+      "latitude": null,
+      "longitude": null,
+      "google_address": "IP privada/local/no valida",
+      "google_maps_url": "",
+      "location_source": "ip_private",
+      "details": {
+        "click_only": true,
+        "cloud_message_id": "wamid.HBgLNTY5MzUyODEzNTQVAgARGBI1RjlDRjI0ODY1QTczM0Y1MTUA",
+        "cloud_response": {
+          "contacts": [
+            {
+              "input": "56935281354",
+              "wa_id": "56935281354"
+            }
+          ],
+          "messages": [
+            {
+              "id": "wamid.HBgLNTY5MzUyODEzNTQVAgARGBI1RjlDRjI0ODY1QTczM0Y1MTUA"
+            }
+          ],
+          "messaging_product": "whatsapp"
+        },
+        "message_text": "Hola 56935281354, te comparto el video de induccion de la plataforma: https://aug-freebsd-rip-examining.trycloudflare.com/c/eyJleHAiOjE3NzQxMDA0ODgsInUiOiI1NjkzNTI4MTM1NCIsInYiOiJodHRwczovL3d3dy55b3V0dWJlLmNvbS93YXRjaD92PUlJVGZWY2dXWVBVIn0.8cfd5648b521350205b5a0f9853587a8fb58d79eb638c4ff0c6e39e2b99fa6cd Cuando abras el enlace se registrara tu acceso para confirmar tu capacitacion.",
+        "phone": "+56935281354",
+        "provider": "cloud",
+        "send_status": "sent_by_cloud_api",
+        "tracking_url": "https://aug-freebsd-rip-examining.trycloudflare.com/c/eyJleHAiOjE3NzQxMDA0ODgsInUiOiI1NjkzNTI4MTM1NCIsInYiOiJodHRwczovL3d3dy55b3V0dWJlLmNvbS93YXRjaD92PUlJVGZWY2dXWVBVIn0.8cfd5648b521350205b5a0f9853587a8fb58d79eb638c4ff0c6e39e2b99fa6cd",
+        "video_url": "https://www.youtube.com/watch?v=IITfVcgWYPU"
+      },
+      "details_json": "{\"click_only\":true,\"cloud_message_id\":\"wamid.HBgLNTY5MzUyODEzNTQVAgARGBI1RjlDRjI0ODY1QTczM0Y1MTUA\",\"cloud_response\":{\"contacts\":[{\"input\":\"56935281354\",\"wa_id\":\"56935281354\"}],\"messages\":[{\"id\":\"wamid.HBgLNTY5MzUyODEzNTQVAgARGBI1RjlDRjI0ODY1QTczM0Y1MTUA\"}],\"messaging_product\":\"whatsapp\"},\"message_text\":\"Hola 56935281354, te comparto el video de induccion de la plataforma: https://aug-freebsd-rip-examining.trycloudflare.com/c/eyJleHAiOjE3NzQxMDA0ODgsInUiOiI1NjkzNTI4MTM1NCIsInYiOiJodHRwczovL3d3dy55b3V0dWJlLmNvbS93YXRjaD92PUlJVGZWY2dXWVBVIn0.8cfd5648b521350205b5a0f9853587a8fb58d79eb638c4ff0c6e39e2b99fa6cd Cuando abras el enlace se registrara tu acceso para confirmar tu capacitacion.\",\"phone\":\"+56935281354\",\"provider\":\"cloud\",\"send_status\":\"sent_by_cloud_api\",\"tracking_url\":\"https://aug-freebsd-rip-examining.trycloudflare.com/c/eyJleHAiOjE3NzQxMDA0ODgsInUiOiI1NjkzNTI4MTM1NCIsInYiOiJodHRwczovL3d3dy55b3V0dWJlLmNvbS93YXRjaD92PUlJVGZWY2dXWVBVIn0.8cfd5648b521350205b5a0f9853587a8fb58d79eb638c4ff0c6e39e2b99fa6cd\",\"video_url\":\"https://www.youtube.com/watch?v=IITfVcgWYPU\"}"
+    },
+    {
+      "event_id": 126,
+      "created_at_utc": "2026-02-19T13:40:34.845196+00:00",
+      "created_at_local": "2026-02-19 10:40",
+      "created_at": "2026-02-19T13:40:34.845196+00:00",
+      "user_id": "56935281354",
+      "ip_address": "200.73.209.14",
+      "event_name": "link_click",
+      "state": "clicked",
+      "reply_text": "",
+      "latitude": null,
+      "longitude": null,
+      "google_address": "",
+      "google_maps_url": "",
+      "location_source": "ip_approx",
+      "details": {
+        "redirect_mode": "direct_302",
+        "redirect_target": "https://www.youtube.com/watch?v=IITfVcgWYPU",
+        "video_url": "https://www.youtube.com/watch?v=IITfVcgWYPU"
+      },
+      "details_json": "{\"redirect_mode\":\"direct_302\",\"redirect_target\":\"https://www.youtube.com/watch?v=IITfVcgWYPU\",\"video_url\":\"https://www.youtube.com/watch?v=IITfVcgWYPU\"}"
+    },
+    {
+      "event_id": 125,
+      "created_at_utc": "2026-02-19T13:40:11.688124+00:00",
+      "created_at_local": "2026-02-19 10:40",
+      "created_at": "2026-02-19T13:40:11.688124+00:00",
+      "user_id": "56935281354",
+      "ip_address": "2a03:2880:21ff:49::",
+      "event_name": "link_click",
+      "state": "clicked",
+      "reply_text": "",
+      "latitude": null,
+      "longitude": null,
+      "google_address": "",
+      "google_maps_url": "",
+      "location_source": "ip_approx",
+      "details": {
+        "redirect_mode": "direct_302",
+        "redirect_target": "https://www.youtube.com/watch?v=IITfVcgWYPU",
+        "video_url": "https://www.youtube.com/watch?v=IITfVcgWYPU"
+      },
+      "details_json": "{\"redirect_mode\":\"direct_302\",\"redirect_target\":\"https://www.youtube.com/watch?v=IITfVcgWYPU\",\"video_url\":\"https://www.youtube.com/watch?v=IITfVcgWYPU\"}"
+    },
+    {
+      "event_id": 124,
+      "created_at_utc": "2026-02-19T13:40:10.879686+00:00",
+      "created_at_local": "2026-02-19 10:40",
+      "created_at": "2026-02-19T13:40:10.879686+00:00",
+      "user_id": "56935281354",
+      "ip_address": "local_sender",
+      "event_name": "whatsapp_outbound_cloud",
+      "state": "N/D",
+      "reply_text": "Hola 56935281354, te comparto el video de induccion de la plataforma: https://aug-freebsd-rip-examining.trycloudflare.com/c/eyJleHAiOjE3NzQxMDA0MDksInUiOiI1NjkzNTI4MTM1NCIsInYiOiJodHRwczovL3d3dy55b3V0dWJlLmNvbS93YXRjaD92PUlJVGZWY2dXWVBVIn0.980126bbb6a5162c036ffdf175f8449fb606f457330dc0af70220a19ee9f4813 Cuando abras el enlace se registrara tu acceso para confirmar tu capacitacion.",
+      "latitude": null,
+      "longitude": null,
+      "google_address": "IP privada/local/no valida",
+      "google_maps_url": "",
+      "location_source": "ip_private",
+      "details": {
+        "click_only": true,
+        "cloud_message_id": "wamid.HBgLNTY5MzUyODEzNTQVAgARGBI4NUM1NTY5NUU0QzMxM0ExQTYA",
+        "cloud_response": {
+          "contacts": [
+            {
+              "input": "56935281354",
+              "wa_id": "56935281354"
+            }
+          ],
+          "messages": [
+            {
+              "id": "wamid.HBgLNTY5MzUyODEzNTQVAgARGBI4NUM1NTY5NUU0QzMxM0ExQTYA"
+            }
+          ],
+          "messaging_product": "whatsapp"
+        },
+        "message_text": "Hola 56935281354, te comparto el video de induccion de la plataforma: https://aug-freebsd-rip-examining.trycloudflare.com/c/eyJleHAiOjE3NzQxMDA0MDksInUiOiI1NjkzNTI4MTM1NCIsInYiOiJodHRwczovL3d3dy55b3V0dWJlLmNvbS93YXRjaD92PUlJVGZWY2dXWVBVIn0.980126bbb6a5162c036ffdf175f8449fb606f457330dc0af70220a19ee9f4813 Cuando abras el enlace se registrara tu acceso para confirmar tu capacitacion.",
+        "phone": "+56935281354",
+        "provider": "cloud",
+        "send_status": "sent_by_cloud_api",
+        "tracking_url": "https://aug-freebsd-rip-examining.trycloudflare.com/c/eyJleHAiOjE3NzQxMDA0MDksInUiOiI1NjkzNTI4MTM1NCIsInYiOiJodHRwczovL3d3dy55b3V0dWJlLmNvbS93YXRjaD92PUlJVGZWY2dXWVBVIn0.980126bbb6a5162c036ffdf175f8449fb606f457330dc0af70220a19ee9f4813",
+        "video_url": "https://www.youtube.com/watch?v=IITfVcgWYPU"
+      },
+      "details_json": "{\"click_only\":true,\"cloud_message_id\":\"wamid.HBgLNTY5MzUyODEzNTQVAgARGBI4NUM1NTY5NUU0QzMxM0ExQTYA\",\"cloud_response\":{\"contacts\":[{\"input\":\"56935281354\",\"wa_id\":\"56935281354\"}],\"messages\":[{\"id\":\"wamid.HBgLNTY5MzUyODEzNTQVAgARGBI4NUM1NTY5NUU0QzMxM0ExQTYA\"}],\"messaging_product\":\"whatsapp\"},\"message_text\":\"Hola 56935281354, te comparto el video de induccion de la plataforma: https://aug-freebsd-rip-examining.trycloudflare.com/c/eyJleHAiOjE3NzQxMDA0MDksInUiOiI1NjkzNTI4MTM1NCIsInYiOiJodHRwczovL3d3dy55b3V0dWJlLmNvbS93YXRjaD92PUlJVGZWY2dXWVBVIn0.980126bbb6a5162c036ffdf175f8449fb606f457330dc0af70220a19ee9f4813 Cuando abras el enlace se registrara tu acceso para confirmar tu capacitacion.\",\"phone\":\"+56935281354\",\"provider\":\"cloud\",\"send_status\":\"sent_by_cloud_api\",\"tracking_url\":\"https://aug-freebsd-rip-examining.trycloudflare.com/c/eyJleHAiOjE3NzQxMDA0MDksInUiOiI1NjkzNTI4MTM1NCIsInYiOiJodHRwczovL3d3dy55b3V0dWJlLmNvbS93YXRjaD92PUlJVGZWY2dXWVBVIn0.980126bbb6a5162c036ffdf175f8449fb606f457330dc0af70220a19ee9f4813\",\"video_url\":\"https://www.youtube.com/watch?v=IITfVcgWYPU\"}"
+    },
+    {
+      "event_id": 123,
+      "created_at_utc": "2026-02-19T12:05:41.684552+00:00",
+      "created_at_local": "2026-02-19 09:05",
+      "created_at": "2026-02-19T12:05:41.684552+00:00",
+      "user_id": "56935281354",
+      "ip_address": "200.73.209.14",
+      "event_name": "link_click",
+      "state": "clicked",
+      "reply_text": "",
+      "latitude": null,
+      "longitude": null,
+      "google_address": "",
+      "google_maps_url": "",
+      "location_source": "ip_approx",
+      "details": {
+        "redirect_mode": "direct_302",
+        "redirect_target": "https://www.youtube.com/watch?v=IITfVcgWYPU",
+        "video_url": "https://www.youtube.com/watch?v=IITfVcgWYPU"
+      },
+      "details_json": "{\"redirect_mode\":\"direct_302\",\"redirect_target\":\"https://www.youtube.com/watch?v=IITfVcgWYPU\",\"video_url\":\"https://www.youtube.com/watch?v=IITfVcgWYPU\"}"
+    },
+    {
+      "event_id": 122,
+      "created_at_utc": "2026-02-19T12:05:39.877573+00:00",
+      "created_at_local": "2026-02-19 09:05",
+      "created_at": "2026-02-19T12:05:39.877573+00:00",
+      "user_id": "56935281354",
+      "ip_address": "local_sender",
+      "event_name": "whatsapp_outbound_local",
+      "state": "N/D",
+      "reply_text": "Hola 56935281354, te comparto el video de induccion de la plataforma: https://aug-freebsd-rip-examining.trycloudflare.com/c/eyJleHAiOjE3NzQwOTQ3MTksInUiOiI1NjkzNTI4MTM1NCIsInYiOiJodHRwczovL3d3dy55b3V0dWJlLmNvbS93YXRjaD92PUlJVGZWY2dXWVBVIn0.cd3afcd90e7f0c9933206a6df0e7c9ecff994191a9cddddbc927e0b5b670fd60 Cuando abras el enlace se registrara tu acceso para confirmar tu capacitacion.",
+      "latitude": null,
+      "longitude": null,
+      "google_address": "IP privada/local/no valida",
+      "google_maps_url": "",
+      "location_source": "ip_private",
+      "details": {
+        "click_only": true,
+        "message_text": "Hola 56935281354, te comparto el video de induccion de la plataforma: https://aug-freebsd-rip-examining.trycloudflare.com/c/eyJleHAiOjE3NzQwOTQ3MTksInUiOiI1NjkzNTI4MTM1NCIsInYiOiJodHRwczovL3d3dy55b3V0dWJlLmNvbS93YXRjaD92PUlJVGZWY2dXWVBVIn0.cd3afcd90e7f0c9933206a6df0e7c9ecff994191a9cddddbc927e0b5b670fd60 Cuando abras el enlace se registrara tu acceso para confirmar tu capacitacion.",
+        "phone": "+56935281354",
+        "send_status": "sent_by_pywhatkit",
+        "tracking_url": "https://aug-freebsd-rip-examining.trycloudflare.com/c/eyJleHAiOjE3NzQwOTQ3MTksInUiOiI1NjkzNTI4MTM1NCIsInYiOiJodHRwczovL3d3dy55b3V0dWJlLmNvbS93YXRjaD92PUlJVGZWY2dXWVBVIn0.cd3afcd90e7f0c9933206a6df0e7c9ecff994191a9cddddbc927e0b5b670fd60",
+        "video_url": "https://www.youtube.com/watch?v=IITfVcgWYPU"
+      },
+      "details_json": "{\"click_only\":true,\"message_text\":\"Hola 56935281354, te comparto el video de induccion de la plataforma: https://aug-freebsd-rip-examining.trycloudflare.com/c/eyJleHAiOjE3NzQwOTQ3MTksInUiOiI1NjkzNTI4MTM1NCIsInYiOiJodHRwczovL3d3dy55b3V0dWJlLmNvbS93YXRjaD92PUlJVGZWY2dXWVBVIn0.cd3afcd90e7f0c9933206a6df0e7c9ecff994191a9cddddbc927e0b5b670fd60 Cuando abras el enlace se registrara tu acceso para confirmar tu capacitacion.\",\"phone\":\"+56935281354\",\"send_status\":\"sent_by_pywhatkit\",\"tracking_url\":\"https://aug-freebsd-rip-examining.trycloudflare.com/c/eyJleHAiOjE3NzQwOTQ3MTksInUiOiI1NjkzNTI4MTM1NCIsInYiOiJodHRwczovL3d3dy55b3V0dWJlLmNvbS93YXRjaD92PUlJVGZWY2dXWVBVIn0.cd3afcd90e7f0c9933206a6df0e7c9ecff994191a9cddddbc927e0b5b670fd60\",\"video_url\":\"https://www.youtube.com/watch?v=IITfVcgWYPU\"}"
+    },
+    {
+      "event_id": 121,
+      "created_at_utc": "2026-02-19T12:05:33.488134+00:00",
+      "created_at_local": "2026-02-19 09:05",
+      "created_at": "2026-02-19T12:05:33.488134+00:00",
+      "user_id": "56935281354",
+      "ip_address": "200.73.209.14",
+      "event_name": "link_click",
+      "state": "clicked",
+      "reply_text": "",
+      "latitude": null,
+      "longitude": null,
+      "google_address": "",
+      "google_maps_url": "",
+      "location_source": "ip_approx",
+      "details": {
+        "redirect_mode": "direct_302",
+        "redirect_target": "https://www.youtube.com/watch?v=IITfVcgWYPU",
+        "video_url": "https://www.youtube.com/watch?v=IITfVcgWYPU"
+      },
+      "details_json": "{\"redirect_mode\":\"direct_302\",\"redirect_target\":\"https://www.youtube.com/watch?v=IITfVcgWYPU\",\"video_url\":\"https://www.youtube.com/watch?v=IITfVcgWYPU\"}"
+    },
+    {
+      "event_id": 120,
+      "created_at_utc": "2026-02-19T12:05:04.997570+00:00",
+      "created_at_local": "2026-02-19 09:05",
+      "created_at": "2026-02-19T12:05:04.997570+00:00",
+      "user_id": "56935281354",
+      "ip_address": "200.73.209.14",
+      "event_name": "link_click",
+      "state": "clicked",
+      "reply_text": "",
+      "latitude": null,
+      "longitude": null,
+      "google_address": "",
+      "google_maps_url": "",
+      "location_source": "ip_approx",
+      "details": {
+        "redirect_mode": "direct_302",
+        "redirect_target": "https://www.youtube.com/watch?v=IITfVcgWYPU",
+        "video_url": "https://www.youtube.com/watch?v=IITfVcgWYPU"
+      },
+      "details_json": "{\"redirect_mode\":\"direct_302\",\"redirect_target\":\"https://www.youtube.com/watch?v=IITfVcgWYPU\",\"video_url\":\"https://www.youtube.com/watch?v=IITfVcgWYPU\"}"
+    },
+    {
+      "event_id": 119,
+      "created_at_utc": "2026-02-19T12:04:52.700530+00:00",
+      "created_at_local": "2026-02-19 09:04",
+      "created_at": "2026-02-19T12:04:52.700530+00:00",
+      "user_id": "56935281354",
+      "ip_address": "200.73.209.14",
+      "event_name": "link_click",
+      "state": "clicked",
+      "reply_text": "",
+      "latitude": null,
+      "longitude": null,
+      "google_address": "",
+      "google_maps_url": "",
+      "location_source": "ip_approx",
+      "details": {
+        "redirect_mode": "direct_302",
+        "redirect_target": "https://www.youtube.com/watch?v=IITfVcgWYPU",
+        "video_url": "https://www.youtube.com/watch?v=IITfVcgWYPU"
+      },
+      "details_json": "{\"redirect_mode\":\"direct_302\",\"redirect_target\":\"https://www.youtube.com/watch?v=IITfVcgWYPU\",\"video_url\":\"https://www.youtube.com/watch?v=IITfVcgWYPU\"}"
+    },
+    {
+      "event_id": 118,
+      "created_at_utc": "2026-02-19T11:56:37.794487+00:00",
+      "created_at_local": "2026-02-19 08:56",
+      "created_at": "2026-02-19T11:56:37.794487+00:00",
+      "user_id": "56935281354",
+      "ip_address": "local_sender",
+      "event_name": "whatsapp_outbound_local",
+      "state": "N/D",
+      "reply_text": "Hola 56935281354, te comparto el video de induccion de la plataforma: https://shots-pork-garage-basis.trycloudflare.com/c/eyJleHAiOjE3NzQwOTQxNzcsInUiOiI1NjkzNTI4MTM1NCIsInYiOiJodHRwczovL3d3dy55b3V0dWJlLmNvbS93YXRjaD92PUlJVGZWY2dXWVBVIn0.ab06e2ae401854df219a38826999314e63c8a7e001e7e5685ac36e5ab9817d58 Cuando abras el enlace se registrara tu acceso para confirmar tu capacitacion.",
+      "latitude": null,
+      "longitude": null,
+      "google_address": "IP privada/local/no valida",
+      "google_maps_url": "",
+      "location_source": "ip_private",
+      "details": {
+        "click_only": true,
+        "message_text": "Hola 56935281354, te comparto el video de induccion de la plataforma: https://shots-pork-garage-basis.trycloudflare.com/c/eyJleHAiOjE3NzQwOTQxNzcsInUiOiI1NjkzNTI4MTM1NCIsInYiOiJodHRwczovL3d3dy55b3V0dWJlLmNvbS93YXRjaD92PUlJVGZWY2dXWVBVIn0.ab06e2ae401854df219a38826999314e63c8a7e001e7e5685ac36e5ab9817d58 Cuando abras el enlace se registrara tu acceso para confirmar tu capacitacion.",
+        "phone": "+56935281354",
+        "send_status": "sent_by_pywhatkit",
+        "tracking_url": "https://shots-pork-garage-basis.trycloudflare.com/c/eyJleHAiOjE3NzQwOTQxNzcsInUiOiI1NjkzNTI4MTM1NCIsInYiOiJodHRwczovL3d3dy55b3V0dWJlLmNvbS93YXRjaD92PUlJVGZWY2dXWVBVIn0.ab06e2ae401854df219a38826999314e63c8a7e001e7e5685ac36e5ab9817d58",
+        "video_url": "https://www.youtube.com/watch?v=IITfVcgWYPU"
+      },
+      "details_json": "{\"click_only\":true,\"message_text\":\"Hola 56935281354, te comparto el video de induccion de la plataforma: https://shots-pork-garage-basis.trycloudflare.com/c/eyJleHAiOjE3NzQwOTQxNzcsInUiOiI1NjkzNTI4MTM1NCIsInYiOiJodHRwczovL3d3dy55b3V0dWJlLmNvbS93YXRjaD92PUlJVGZWY2dXWVBVIn0.ab06e2ae401854df219a38826999314e63c8a7e001e7e5685ac36e5ab9817d58 Cuando abras el enlace se registrara tu acceso para confirmar tu capacitacion.\",\"phone\":\"+56935281354\",\"send_status\":\"sent_by_pywhatkit\",\"tracking_url\":\"https://shots-pork-garage-basis.trycloudflare.com/c/eyJleHAiOjE3NzQwOTQxNzcsInUiOiI1NjkzNTI4MTM1NCIsInYiOiJodHRwczovL3d3dy55b3V0dWJlLmNvbS93YXRjaD92PUlJVGZWY2dXWVBVIn0.ab06e2ae401854df219a38826999314e63c8a7e001e7e5685ac36e5ab9817d58\",\"video_url\":\"https://www.youtube.com/watch?v=IITfVcgWYPU\"}"
+    },
+    {
+      "event_id": 117,
+      "created_at_utc": "2026-02-19T11:53:18.744453+00:00",
+      "created_at_local": "2026-02-19 08:53",
+      "created_at": "2026-02-19T11:53:18.744453+00:00",
+      "user_id": "56935281354",
+      "ip_address": "200.73.209.14",
+      "event_name": "page_hidden",
+      "state": "N/D",
+      "reply_text": "",
+      "latitude": null,
+      "longitude": null,
+      "google_address": "",
+      "google_maps_url": "",
+      "location_source": "ip_approx",
+      "details": {
+        "progress": 0
+      },
+      "details_json": "{\"progress\":0}"
+    },
+    {
+      "event_id": 116,
+      "created_at_utc": "2026-02-19T11:53:18.711607+00:00",
+      "created_at_local": "2026-02-19 08:53",
+      "created_at": "2026-02-19T11:53:18.711607+00:00",
+      "user_id": "56935281354",
+      "ip_address": "200.73.209.14",
+      "event_name": "page_exit",
+      "state": "N/D",
+      "reply_text": "",
+      "latitude": null,
+      "longitude": null,
+      "google_address": "",
+      "google_maps_url": "",
+      "location_source": "ip_approx",
+      "details": {
+        "progress": 0
+      },
+      "details_json": "{\"progress\":0}"
+    },
+    {
+      "event_id": 115,
+      "created_at_utc": "2026-02-19T11:53:18.109767+00:00",
+      "created_at_local": "2026-02-19 08:53",
+      "created_at": "2026-02-19T11:53:18.109767+00:00",
+      "user_id": "56935281354",
+      "ip_address": "200.73.209.14",
+      "event_name": "page_visible",
+      "state": "N/D",
+      "reply_text": "",
+      "latitude": null,
+      "longitude": null,
+      "google_address": "",
+      "google_maps_url": "",
+      "location_source": "ip_approx",
+      "details": {
+        "progress": 0
+      },
+      "details_json": "{\"progress\":0}"
+    },
+    {
+      "event_id": 114,
+      "created_at_utc": "2026-02-19T11:53:18.109210+00:00",
+      "created_at_local": "2026-02-19 08:53",
+      "created_at": "2026-02-19T11:53:18.109210+00:00",
+      "user_id": "56935281354",
+      "ip_address": "200.73.209.14",
+      "event_name": "page_hidden",
+      "state": "N/D",
+      "reply_text": "",
+      "latitude": null,
+      "longitude": null,
+      "google_address": "",
+      "google_maps_url": "",
+      "location_source": "ip_approx",
+      "details": {
+        "progress": 0
+      },
+      "details_json": "{\"progress\":0}"
+    },
+    {
+      "event_id": 113,
+      "created_at_utc": "2026-02-19T11:53:17.937874+00:00",
+      "created_at_local": "2026-02-19 08:53",
+      "created_at": "2026-02-19T11:53:17.937874+00:00",
+      "user_id": "56935281354",
+      "ip_address": "200.73.209.14",
+      "event_name": "page_exit",
+      "state": "N/D",
+      "reply_text": "",
+      "latitude": null,
+      "longitude": null,
+      "google_address": "",
+      "google_maps_url": "",
+      "location_source": "ip_approx",
+      "details": {
+        "progress": 0
+      },
+      "details_json": "{\"progress\":0}"
+    },
+    {
+      "event_id": 112,
+      "created_at_utc": "2026-02-19T11:53:17.050675+00:00",
+      "created_at_local": "2026-02-19 08:53",
+      "created_at": "2026-02-19T11:53:17.050675+00:00",
+      "user_id": "56935281354",
+      "ip_address": "200.73.209.14",
+      "event_name": "page_visible",
+      "state": "N/D",
+      "reply_text": "",
+      "latitude": null,
+      "longitude": null,
+      "google_address": "",
+      "google_maps_url": "",
+      "location_source": "ip_approx",
+      "details": {
+        "progress": 0
+      },
+      "details_json": "{\"progress\":0}"
+    },
+    {
+      "event_id": 111,
+      "created_at_utc": "2026-02-19T03:36:19.966688+00:00",
+      "created_at_local": "2026-02-19 00:36",
+      "created_at": "2026-02-19T03:36:19.966688+00:00",
+      "user_id": "56935281354",
+      "ip_address": "local_sender",
+      "event_name": "whatsapp_outbound_local",
+      "state": "N/D",
+      "reply_text": "Hola 56935281354, te comparto el video de induccion de la plataforma: https://shots-pork-garage-basis.trycloudflare.com/c/eyJleHAiOjE3NzQwNjQxNTksInUiOiI1NjkzNTI4MTM1NCIsInYiOiJodHRwczovL3d3dy55b3V0dWJlLmNvbS93YXRjaD92PUlJVGZWY2dXWVBVIn0.05717e2a7a318493ae0c2f560dda91dedc8b9b1a297ca927f691e0d0d49e4ffa Cuando abras el enlace se registrara tu acceso para confirmar tu capacitacion.",
+      "latitude": null,
+      "longitude": null,
+      "google_address": "IP privada/local/no valida",
+      "google_maps_url": "",
+      "location_source": "ip_private",
+      "details": {
+        "click_only": true,
+        "message_text": "Hola 56935281354, te comparto el video de induccion de la plataforma: https://shots-pork-garage-basis.trycloudflare.com/c/eyJleHAiOjE3NzQwNjQxNTksInUiOiI1NjkzNTI4MTM1NCIsInYiOiJodHRwczovL3d3dy55b3V0dWJlLmNvbS93YXRjaD92PUlJVGZWY2dXWVBVIn0.05717e2a7a318493ae0c2f560dda91dedc8b9b1a297ca927f691e0d0d49e4ffa Cuando abras el enlace se registrara tu acceso para confirmar tu capacitacion.",
+        "phone": "+56935281354",
+        "send_status": "sent_by_pywhatkit",
+        "tracking_url": "https://shots-pork-garage-basis.trycloudflare.com/c/eyJleHAiOjE3NzQwNjQxNTksInUiOiI1NjkzNTI4MTM1NCIsInYiOiJodHRwczovL3d3dy55b3V0dWJlLmNvbS93YXRjaD92PUlJVGZWY2dXWVBVIn0.05717e2a7a318493ae0c2f560dda91dedc8b9b1a297ca927f691e0d0d49e4ffa",
+        "video_url": "https://www.youtube.com/watch?v=IITfVcgWYPU"
+      },
+      "details_json": "{\"click_only\":true,\"message_text\":\"Hola 56935281354, te comparto el video de induccion de la plataforma: https://shots-pork-garage-basis.trycloudflare.com/c/eyJleHAiOjE3NzQwNjQxNTksInUiOiI1NjkzNTI4MTM1NCIsInYiOiJodHRwczovL3d3dy55b3V0dWJlLmNvbS93YXRjaD92PUlJVGZWY2dXWVBVIn0.05717e2a7a318493ae0c2f560dda91dedc8b9b1a297ca927f691e0d0d49e4ffa Cuando abras el enlace se registrara tu acceso para confirmar tu capacitacion.\",\"phone\":\"+56935281354\",\"send_status\":\"sent_by_pywhatkit\",\"tracking_url\":\"https://shots-pork-garage-basis.trycloudflare.com/c/eyJleHAiOjE3NzQwNjQxNTksInUiOiI1NjkzNTI4MTM1NCIsInYiOiJodHRwczovL3d3dy55b3V0dWJlLmNvbS93YXRjaD92PUlJVGZWY2dXWVBVIn0.05717e2a7a318493ae0c2f560dda91dedc8b9b1a297ca927f691e0d0d49e4ffa\",\"video_url\":\"https://www.youtube.com/watch?v=IITfVcgWYPU\"}"
+    },
+    {
+      "event_id": 110,
+      "created_at_utc": "2026-02-19T03:35:06.030967+00:00",
+      "created_at_local": "2026-02-19 00:35",
+      "created_at": "2026-02-19T03:35:06.030967+00:00",
+      "user_id": "56935281354",
+      "ip_address": "local_sender",
+      "event_name": "whatsapp_outbound_local",
+      "state": "N/D",
+      "reply_text": "Hola 56935281354, te comparto el video de induccion de la plataforma: https://shots-pork-garage-basis.trycloudflare.com/c/eyJleHAiOjE3NzQwNjQwODUsInUiOiI1NjkzNTI4MTM1NCIsInYiOiJodHRwczovL3d3dy55b3V0dWJlLmNvbS93YXRjaD92PUlJVGZWY2dXWVBVIn0.c2525e376ad9c78695bedbeebf55a171d3521a6da61342a450a361b67c98aeca Cuando abras el enlace se registrara tu acceso para confirmar tu capacitacion.",
+      "latitude": null,
+      "longitude": null,
+      "google_address": "IP privada/local/no valida",
+      "google_maps_url": "",
+      "location_source": "ip_private",
+      "details": {
+        "click_only": true,
+        "message_text": "Hola 56935281354, te comparto el video de induccion de la plataforma: https://shots-pork-garage-basis.trycloudflare.com/c/eyJleHAiOjE3NzQwNjQwODUsInUiOiI1NjkzNTI4MTM1NCIsInYiOiJodHRwczovL3d3dy55b3V0dWJlLmNvbS93YXRjaD92PUlJVGZWY2dXWVBVIn0.c2525e376ad9c78695bedbeebf55a171d3521a6da61342a450a361b67c98aeca Cuando abras el enlace se registrara tu acceso para confirmar tu capacitacion.",
+        "phone": "+56935281354",
+        "send_status": "sent_by_pywhatkit",
+        "tracking_url": "https://shots-pork-garage-basis.trycloudflare.com/c/eyJleHAiOjE3NzQwNjQwODUsInUiOiI1NjkzNTI4MTM1NCIsInYiOiJodHRwczovL3d3dy55b3V0dWJlLmNvbS93YXRjaD92PUlJVGZWY2dXWVBVIn0.c2525e376ad9c78695bedbeebf55a171d3521a6da61342a450a361b67c98aeca",
+        "video_url": "https://www.youtube.com/watch?v=IITfVcgWYPU"
+      },
+      "details_json": "{\"click_only\":true,\"message_text\":\"Hola 56935281354, te comparto el video de induccion de la plataforma: https://shots-pork-garage-basis.trycloudflare.com/c/eyJleHAiOjE3NzQwNjQwODUsInUiOiI1NjkzNTI4MTM1NCIsInYiOiJodHRwczovL3d3dy55b3V0dWJlLmNvbS93YXRjaD92PUlJVGZWY2dXWVBVIn0.c2525e376ad9c78695bedbeebf55a171d3521a6da61342a450a361b67c98aeca Cuando abras el enlace se registrara tu acceso para confirmar tu capacitacion.\",\"phone\":\"+56935281354\",\"send_status\":\"sent_by_pywhatkit\",\"tracking_url\":\"https://shots-pork-garage-basis.trycloudflare.com/c/eyJleHAiOjE3NzQwNjQwODUsInUiOiI1NjkzNTI4MTM1NCIsInYiOiJodHRwczovL3d3dy55b3V0dWJlLmNvbS93YXRjaD92PUlJVGZWY2dXWVBVIn0.c2525e376ad9c78695bedbeebf55a171d3521a6da61342a450a361b67c98aeca\",\"video_url\":\"https://www.youtube.com/watch?v=IITfVcgWYPU\"}"
+    },
+    {
+      "event_id": 109,
+      "created_at_utc": "2026-02-19T03:34:44.559794+00:00",
+      "created_at_local": "2026-02-19 00:34",
+      "created_at": "2026-02-19T03:34:44.559794+00:00",
+      "user_id": "56935281354",
+      "ip_address": "local_sender",
+      "event_name": "whatsapp_outbound_local",
+      "state": "N/D",
+      "reply_text": "Hola 56935281354, te comparto el video de induccion de la plataforma: https://shots-pork-garage-basis.trycloudflare.com/c/eyJleHAiOjE3NzQwNjQwNjQsInUiOiI1NjkzNTI4MTM1NCIsInYiOiJodHRwczovL3d3dy55b3V0dWJlLmNvbS93YXRjaD92PUlJVGZWY2dXWVBVIn0.8241822326792a302332f36ea19f25ebb55f88b8cadff085ff45cb7ae09ee12e Cuando abras el enlace se registrara tu acceso para confirmar tu capacitacion.",
+      "latitude": null,
+      "longitude": null,
+      "google_address": "IP privada/local/no valida",
+      "google_maps_url": "",
+      "location_source": "ip_private",
+      "details": {
+        "click_only": true,
+        "message_text": "Hola 56935281354, te comparto el video de induccion de la plataforma: https://shots-pork-garage-basis.trycloudflare.com/c/eyJleHAiOjE3NzQwNjQwNjQsInUiOiI1NjkzNTI4MTM1NCIsInYiOiJodHRwczovL3d3dy55b3V0dWJlLmNvbS93YXRjaD92PUlJVGZWY2dXWVBVIn0.8241822326792a302332f36ea19f25ebb55f88b8cadff085ff45cb7ae09ee12e Cuando abras el enlace se registrara tu acceso para confirmar tu capacitacion.",
+        "phone": "+56935281354",
+        "send_status": "sent_by_pywhatkit",
+        "tracking_url": "https://shots-pork-garage-basis.trycloudflare.com/c/eyJleHAiOjE3NzQwNjQwNjQsInUiOiI1NjkzNTI4MTM1NCIsInYiOiJodHRwczovL3d3dy55b3V0dWJlLmNvbS93YXRjaD92PUlJVGZWY2dXWVBVIn0.8241822326792a302332f36ea19f25ebb55f88b8cadff085ff45cb7ae09ee12e",
+        "video_url": "https://www.youtube.com/watch?v=IITfVcgWYPU"
+      },
+      "details_json": "{\"click_only\":true,\"message_text\":\"Hola 56935281354, te comparto el video de induccion de la plataforma: https://shots-pork-garage-basis.trycloudflare.com/c/eyJleHAiOjE3NzQwNjQwNjQsInUiOiI1NjkzNTI4MTM1NCIsInYiOiJodHRwczovL3d3dy55b3V0dWJlLmNvbS93YXRjaD92PUlJVGZWY2dXWVBVIn0.8241822326792a302332f36ea19f25ebb55f88b8cadff085ff45cb7ae09ee12e Cuando abras el enlace se registrara tu acceso para confirmar tu capacitacion.\",\"phone\":\"+56935281354\",\"send_status\":\"sent_by_pywhatkit\",\"tracking_url\":\"https://shots-pork-garage-basis.trycloudflare.com/c/eyJleHAiOjE3NzQwNjQwNjQsInUiOiI1NjkzNTI4MTM1NCIsInYiOiJodHRwczovL3d3dy55b3V0dWJlLmNvbS93YXRjaD92PUlJVGZWY2dXWVBVIn0.8241822326792a302332f36ea19f25ebb55f88b8cadff085ff45cb7ae09ee12e\",\"video_url\":\"https://www.youtube.com/watch?v=IITfVcgWYPU\"}"
+    },
+    {
+      "event_id": 108,
+      "created_at_utc": "2026-02-19T03:20:56.412052+00:00",
+      "created_at_local": "2026-02-19 00:20",
+      "created_at": "2026-02-19T03:20:56.412052+00:00",
+      "user_id": "56935281354",
+      "ip_address": "200.73.209.14",
+      "event_name": "link_click",
+      "state": "clicked",
+      "reply_text": "",
+      "latitude": null,
+      "longitude": null,
+      "google_address": "",
+      "google_maps_url": "",
+      "location_source": "ip_approx",
+      "details": {
+        "video_url": "https://www.youtube.com/watch?v=IITfVcgWYPU"
+      },
+      "details_json": "{\"video_url\":\"https://www.youtube.com/watch?v=IITfVcgWYPU\"}"
+    },
+    {
+      "event_id": 107,
+      "created_at_utc": "2026-02-19T03:20:50.112374+00:00",
+      "created_at_local": "2026-02-19 00:20",
+      "created_at": "2026-02-19T03:20:50.112374+00:00",
+      "user_id": "56935281354",
+      "ip_address": "200.73.209.14",
+      "event_name": "link_click",
+      "state": "clicked",
+      "reply_text": "",
+      "latitude": null,
+      "longitude": null,
+      "google_address": "",
+      "google_maps_url": "",
+      "location_source": "ip_approx",
+      "details": {
+        "video_url": "https://www.youtube.com/watch?v=IITfVcgWYPU"
+      },
+      "details_json": "{\"video_url\":\"https://www.youtube.com/watch?v=IITfVcgWYPU\"}"
+    },
+    {
+      "event_id": 106,
+      "created_at_utc": "2026-02-19T03:20:07.842417+00:00",
+      "created_at_local": "2026-02-19 00:20",
+      "created_at": "2026-02-19T03:20:07.842417+00:00",
+      "user_id": "56935281354",
+      "ip_address": "200.73.209.14",
+      "event_name": "page_hidden",
+      "state": "N/D",
+      "reply_text": "",
+      "latitude": null,
+      "longitude": null,
+      "google_address": "",
+      "google_maps_url": "",
+      "location_source": "ip_approx",
+      "details": {
+        "progress": 0
+      },
+      "details_json": "{\"progress\":0}"
+    },
+    {
+      "event_id": 105,
+      "created_at_utc": "2026-02-19T03:20:05.354687+00:00",
+      "created_at_local": "2026-02-19 00:20",
+      "created_at": "2026-02-19T03:20:05.354687+00:00",
+      "user_id": "56935281354",
+      "ip_address": "200.73.209.14",
+      "event_name": "page_visible",
+      "state": "N/D",
+      "reply_text": "",
+      "latitude": null,
+      "longitude": null,
+      "google_address": "",
+      "google_maps_url": "",
+      "location_source": "ip_approx",
+      "details": {
+        "progress": 0
+      },
+      "details_json": "{\"progress\":0}"
+    },
+    {
+      "event_id": 104,
+      "created_at_utc": "2026-02-19T03:20:01.312292+00:00",
+      "created_at_local": "2026-02-19 00:20",
+      "created_at": "2026-02-19T03:20:01.312292+00:00",
+      "user_id": "56935281354",
+      "ip_address": "200.73.209.14",
+      "event_name": "page_hidden",
+      "state": "N/D",
+      "reply_text": "",
+      "latitude": null,
+      "longitude": null,
+      "google_address": "",
+      "google_maps_url": "",
+      "location_source": "ip_approx",
+      "details": {
+        "progress": 0
+      },
+      "details_json": "{\"progress\":0}"
+    },
+    {
+      "event_id": 103,
+      "created_at_utc": "2026-02-19T03:19:34.404482+00:00",
+      "created_at_local": "2026-02-19 00:19",
+      "created_at": "2026-02-19T03:19:34.404482+00:00",
+      "user_id": "56935281354",
+      "ip_address": "200.73.209.14",
+      "event_name": "player_state",
+      "state": "paused",
+      "reply_text": "",
+      "latitude": null,
+      "longitude": null,
+      "google_address": "",
+      "google_maps_url": "",
+      "location_source": "ip_approx",
+      "details": {
+        "progress": 0,
+        "state": "paused"
+      },
+      "details_json": "{\"progress\":0,\"state\":\"paused\"}"
+    },
+    {
+      "event_id": 102,
+      "created_at_utc": "2026-02-19T03:19:33.176914+00:00",
+      "created_at_local": "2026-02-19 00:19",
+      "created_at": "2026-02-19T03:19:33.176914+00:00",
+      "user_id": "56935281354",
+      "ip_address": "200.73.209.14",
+      "event_name": "player_state",
+      "state": "playing",
+      "reply_text": "",
+      "latitude": null,
+      "longitude": null,
+      "google_address": "",
+      "google_maps_url": "",
+      "location_source": "ip_approx",
+      "details": {
+        "progress": 0,
+        "state": "playing"
+      },
+      "details_json": "{\"progress\":0,\"state\":\"playing\"}"
+    },
+    {
+      "event_id": 101,
+      "created_at_utc": "2026-02-19T03:19:32.586798+00:00",
+      "created_at_local": "2026-02-19 00:19",
+      "created_at": "2026-02-19T03:19:32.586798+00:00",
+      "user_id": "56935281354",
+      "ip_address": "200.73.209.14",
+      "event_name": "player_state",
+      "state": "unstarted",
+      "reply_text": "",
+      "latitude": null,
+      "longitude": null,
+      "google_address": "",
+      "google_maps_url": "",
+      "location_source": "ip_approx",
+      "details": {
+        "progress": 0,
+        "state": "unstarted"
+      },
+      "details_json": "{\"progress\":0,\"state\":\"unstarted\"}"
+    },
+    {
+      "event_id": 100,
+      "created_at_utc": "2026-02-19T03:19:32.586798+00:00",
+      "created_at_local": "2026-02-19 00:19",
+      "created_at": "2026-02-19T03:19:32.586798+00:00",
+      "user_id": "56935281354",
+      "ip_address": "200.73.209.14",
+      "event_name": "player_state",
+      "state": "buffering",
+      "reply_text": "",
+      "latitude": null,
+      "longitude": null,
+      "google_address": "",
+      "google_maps_url": "",
+      "location_source": "ip_approx",
+      "details": {
+        "progress": 0,
+        "state": "buffering"
+      },
+      "details_json": "{\"progress\":0,\"state\":\"buffering\"}"
+    },
+    {
+      "event_id": 99,
+      "created_at_utc": "2026-02-19T03:19:29.108092+00:00",
+      "created_at_local": "2026-02-19 00:19",
+      "created_at": "2026-02-19T03:19:29.108092+00:00",
+      "user_id": "56935281354",
+      "ip_address": "200.73.209.14",
+      "event_name": "player_ready",
+      "state": "N/D",
+      "reply_text": "",
+      "latitude": null,
+      "longitude": null,
+      "google_address": "",
+      "google_maps_url": "",
+      "location_source": "ip_approx",
+      "details": {},
+      "details_json": "{}"
+    },
+    {
+      "event_id": 98,
+      "created_at_utc": "2026-02-19T03:19:28.131084+00:00",
+      "created_at_local": "2026-02-19 00:19",
+      "created_at": "2026-02-19T03:19:28.131084+00:00",
+      "user_id": "56935281354",
+      "ip_address": "200.73.209.14",
+      "event_name": "geo_location_error",
+      "state": "N/D",
+      "reply_text": "",
+      "latitude": null,
+      "longitude": null,
+      "google_address": "",
+      "google_maps_url": "",
+      "location_source": "ip_approx",
+      "details": {
+        "code": 1,
+        "message": "User denied Geolocation"
+      },
+      "details_json": "{\"code\":1,\"message\":\"User denied Geolocation\"}"
+    },
+    {
+      "event_id": 97,
+      "created_at_utc": "2026-02-19T03:19:28.086435+00:00",
+      "created_at_local": "2026-02-19 00:19",
+      "created_at": "2026-02-19T03:19:28.086435+00:00",
+      "user_id": "56935281354",
+      "ip_address": "200.73.209.14",
+      "event_name": "page_open_client",
+      "state": "N/D",
+      "reply_text": "",
+      "latitude": null,
+      "longitude": null,
+      "google_address": "",
+      "google_maps_url": "",
+      "location_source": "ip_approx",
+      "details": {},
+      "details_json": "{}"
+    },
+    {
+      "event_id": 96,
+      "created_at_utc": "2026-02-19T03:19:27.996224+00:00",
+      "created_at_local": "2026-02-19 00:19",
+      "created_at": "2026-02-19T03:19:27.996224+00:00",
+      "user_id": "56935281354",
+      "ip_address": "200.73.209.14",
+      "event_name": "page_hidden",
+      "state": "N/D",
+      "reply_text": "",
+      "latitude": null,
+      "longitude": null,
+      "google_address": "",
+      "google_maps_url": "",
+      "location_source": "ip_approx",
+      "details": {
+        "progress": 3
+      },
+      "details_json": "{\"progress\":3}"
+    },
+    {
+      "event_id": 95,
+      "created_at_utc": "2026-02-19T03:19:27.622859+00:00",
+      "created_at_local": "2026-02-19 00:19",
+      "created_at": "2026-02-19T03:19:27.622859+00:00",
+      "user_id": "56935281354",
+      "ip_address": "200.73.209.14",
+      "event_name": "page_open_server",
+      "state": "clicked",
+      "reply_text": "",
+      "latitude": null,
+      "longitude": null,
+      "google_address": "",
+      "google_maps_url": "",
+      "location_source": "ip_approx",
+      "details": {
+        "video_id": "IITfVcgWYPU"
+      },
+      "details_json": "{\"video_id\":\"IITfVcgWYPU\"}"
+    },
+    {
+      "event_id": 94,
+      "created_at_utc": "2026-02-19T03:19:27.492442+00:00",
+      "created_at_local": "2026-02-19 00:19",
+      "created_at": "2026-02-19T03:19:27.492442+00:00",
+      "user_id": "56935281354",
+      "ip_address": "200.73.209.14",
+      "event_name": "page_visible",
+      "state": "N/D",
+      "reply_text": "",
+      "latitude": null,
+      "longitude": null,
+      "google_address": "",
+      "google_maps_url": "",
+      "location_source": "ip_approx",
+      "details": {
+        "progress": 3
+      },
+      "details_json": "{\"progress\":3}"
+    },
+    {
+      "event_id": 93,
+      "created_at_utc": "2026-02-19T03:19:16.885946+00:00",
+      "created_at_local": "2026-02-19 00:19",
+      "created_at": "2026-02-19T03:19:16.885946+00:00",
+      "user_id": "56935281354",
+      "ip_address": "200.73.209.14",
+      "event_name": "page_hidden",
+      "state": "N/D",
+      "reply_text": "",
+      "latitude": null,
+      "longitude": null,
+      "google_address": "",
+      "google_maps_url": "",
+      "location_source": "ip_approx",
+      "details": {
+        "progress": 3
+      },
+      "details_json": "{\"progress\":3}"
+    },
+    {
+      "event_id": 92,
+      "created_at_utc": "2026-02-19T03:19:05.803746+00:00",
+      "created_at_local": "2026-02-19 00:19",
+      "created_at": "2026-02-19T03:19:05.803746+00:00",
+      "user_id": "56935281354",
+      "ip_address": "200.73.209.14",
+      "event_name": "player_state",
+      "state": "paused",
+      "reply_text": "",
+      "latitude": null,
+      "longitude": null,
+      "google_address": "",
+      "google_maps_url": "",
+      "location_source": "ip_approx",
+      "details": {
+        "progress": 3,
+        "state": "paused"
+      },
+      "details_json": "{\"progress\":3,\"state\":\"paused\"}"
+    },
+    {
+      "event_id": 91,
+      "created_at_utc": "2026-02-19T03:18:40.459455+00:00",
+      "created_at_local": "2026-02-19 00:18",
+      "created_at": "2026-02-19T03:18:40.459455+00:00",
+      "user_id": "56935281354",
+      "ip_address": "200.73.209.14",
+      "event_name": "player_state",
+      "state": "playing",
+      "reply_text": "",
+      "latitude": null,
+      "longitude": null,
+      "google_address": "",
+      "google_maps_url": "",
+      "location_source": "ip_approx",
+      "details": {
+        "progress": 0,
+        "state": "playing"
+      },
+      "details_json": "{\"progress\":0,\"state\":\"playing\"}"
+    },
+    {
+      "event_id": 90,
+      "created_at_utc": "2026-02-19T03:18:39.395398+00:00",
+      "created_at_local": "2026-02-19 00:18",
+      "created_at": "2026-02-19T03:18:39.395398+00:00",
+      "user_id": "56935281354",
+      "ip_address": "200.73.209.14",
+      "event_name": "player_state",
+      "state": "buffering",
+      "reply_text": "",
+      "latitude": null,
+      "longitude": null,
+      "google_address": "",
+      "google_maps_url": "",
+      "location_source": "ip_approx",
+      "details": {
+        "progress": 0,
+        "state": "buffering"
+      },
+      "details_json": "{\"progress\":0,\"state\":\"buffering\"}"
+    },
+    {
+      "event_id": 89,
+      "created_at_utc": "2026-02-19T03:18:39.395398+00:00",
+      "created_at_local": "2026-02-19 00:18",
+      "created_at": "2026-02-19T03:18:39.395398+00:00",
+      "user_id": "56935281354",
+      "ip_address": "200.73.209.14",
+      "event_name": "player_state",
+      "state": "unstarted",
+      "reply_text": "",
+      "latitude": null,
+      "longitude": null,
+      "google_address": "",
+      "google_maps_url": "",
+      "location_source": "ip_approx",
+      "details": {
+        "progress": 0,
+        "state": "unstarted"
+      },
+      "details_json": "{\"progress\":0,\"state\":\"unstarted\"}"
+    },
+    {
+      "event_id": 88,
+      "created_at_utc": "2026-02-19T03:18:38.016399+00:00",
+      "created_at_local": "2026-02-19 00:18",
+      "created_at": "2026-02-19T03:18:38.016399+00:00",
+      "user_id": "56935281354",
+      "ip_address": "200.73.209.14",
+      "event_name": "player_ready",
+      "state": "N/D",
+      "reply_text": "",
+      "latitude": null,
+      "longitude": null,
+      "google_address": "",
+      "google_maps_url": "",
+      "location_source": "ip_approx",
+      "details": {},
+      "details_json": "{}"
+    },
+    {
+      "event_id": 87,
+      "created_at_utc": "2026-02-19T03:18:36.478004+00:00",
+      "created_at_local": "2026-02-19 00:18",
+      "created_at": "2026-02-19T03:18:36.478004+00:00",
+      "user_id": "56935281354",
+      "ip_address": "200.73.209.14",
+      "event_name": "page_open_client",
+      "state": "N/D",
+      "reply_text": "",
+      "latitude": null,
+      "longitude": null,
+      "google_address": "",
+      "google_maps_url": "",
+      "location_source": "ip_approx",
+      "details": {},
+      "details_json": "{}"
+    },
+    {
+      "event_id": 86,
+      "created_at_utc": "2026-02-19T03:18:36.465443+00:00",
+      "created_at_local": "2026-02-19 00:18",
+      "created_at": "2026-02-19T03:18:36.465443+00:00",
+      "user_id": "56935281354",
+      "ip_address": "200.73.209.14",
+      "event_name": "geo_location_error",
+      "state": "N/D",
+      "reply_text": "",
+      "latitude": null,
+      "longitude": null,
+      "google_address": "",
+      "google_maps_url": "",
+      "location_source": "ip_approx",
+      "details": {
+        "code": 1,
+        "message": "User denied Geolocation"
+      },
+      "details_json": "{\"code\":1,\"message\":\"User denied Geolocation\"}"
+    },
+    {
+      "event_id": 85,
+      "created_at_utc": "2026-02-19T03:18:34.415535+00:00",
+      "created_at_local": "2026-02-19 00:18",
+      "created_at": "2026-02-19T03:18:34.415535+00:00",
+      "user_id": "56935281354",
+      "ip_address": "200.73.209.14",
+      "event_name": "page_open_server",
+      "state": "clicked",
+      "reply_text": "",
+      "latitude": null,
+      "longitude": null,
+      "google_address": "",
+      "google_maps_url": "",
+      "location_source": "ip_approx",
+      "details": {
+        "video_id": "IITfVcgWYPU"
+      },
+      "details_json": "{\"video_id\":\"IITfVcgWYPU\"}"
+    },
+    {
+      "event_id": 84,
+      "created_at_utc": "2026-02-19T03:18:21.916283+00:00",
+      "created_at_local": "2026-02-19 00:18",
+      "created_at": "2026-02-19T03:18:21.916283+00:00",
+      "user_id": "56935281354",
+      "ip_address": "200.73.209.14",
+      "event_name": "page_open_server",
+      "state": "clicked",
+      "reply_text": "",
+      "latitude": null,
+      "longitude": null,
+      "google_address": "",
+      "google_maps_url": "",
+      "location_source": "ip_approx",
+      "details": {
+        "video_id": "IITfVcgWYPU"
+      },
+      "details_json": "{\"video_id\":\"IITfVcgWYPU\"}"
+    },
+    {
+      "event_id": 82,
+      "created_at_utc": "2026-02-19T02:54:36.501641+00:00",
+      "created_at_local": "2026-02-18 23:54",
+      "created_at": "2026-02-19T02:54:36.501641+00:00",
+      "user_id": "56935281354",
+      "ip_address": "200.73.209.14",
+      "event_name": "page_hidden",
+      "state": "N/D",
+      "reply_text": "",
+      "latitude": null,
+      "longitude": null,
+      "google_address": "",
+      "google_maps_url": "",
+      "location_source": "ip_approx",
+      "details": {
+        "progress": 0
+      },
+      "details_json": "{\"progress\":0}"
+    },
+    {
+      "event_id": 81,
+      "created_at_utc": "2026-02-19T02:54:35.878199+00:00",
+      "created_at_local": "2026-02-18 23:54",
+      "created_at": "2026-02-19T02:54:35.878199+00:00",
+      "user_id": "56935281354",
+      "ip_address": "200.73.209.14",
+      "event_name": "page_visible",
+      "state": "N/D",
+      "reply_text": "",
+      "latitude": null,
+      "longitude": null,
+      "google_address": "",
+      "google_maps_url": "",
+      "location_source": "ip_approx",
+      "details": {
+        "progress": 0
+      },
+      "details_json": "{\"progress\":0}"
+    },
+    {
+      "event_id": 80,
+      "created_at_utc": "2026-02-19T02:54:35.272034+00:00",
+      "created_at_local": "2026-02-18 23:54",
+      "created_at": "2026-02-19T02:54:35.272034+00:00",
+      "user_id": "56935281354",
+      "ip_address": "200.73.209.14",
+      "event_name": "link_click",
+      "state": "clicked",
+      "reply_text": "",
+      "latitude": null,
+      "longitude": null,
+      "google_address": "",
+      "google_maps_url": "",
+      "location_source": "ip_approx",
+      "details": {
+        "video_url": "https://www.youtube.com/watch?v=IITfVcgWYPU"
+      },
+      "details_json": "{\"video_url\":\"https://www.youtube.com/watch?v=IITfVcgWYPU\"}"
+    },
+    {
+      "event_id": 79,
+      "created_at_utc": "2026-02-19T02:53:25.794841+00:00",
+      "created_at_local": "2026-02-18 23:53",
+      "created_at": "2026-02-19T02:53:25.794841+00:00",
+      "user_id": "56935281354",
+      "ip_address": "200.73.209.14",
+      "event_name": "page_hidden",
+      "state": "N/D",
+      "reply_text": "",
+      "latitude": null,
+      "longitude": null,
+      "google_address": "",
+      "google_maps_url": "",
+      "location_source": "ip_approx",
+      "details": {
+        "progress": 0
+      },
+      "details_json": "{\"progress\":0}"
+    },
+    {
+      "event_id": 78,
+      "created_at_utc": "2026-02-19T02:53:24.621387+00:00",
+      "created_at_local": "2026-02-18 23:53",
+      "created_at": "2026-02-19T02:53:24.621387+00:00",
+      "user_id": "56935281354",
+      "ip_address": "200.73.209.14",
+      "event_name": "page_visible",
+      "state": "N/D",
+      "reply_text": "",
+      "latitude": null,
+      "longitude": null,
+      "google_address": "",
+      "google_maps_url": "",
+      "location_source": "ip_approx",
+      "details": {
+        "progress": 0
+      },
+      "details_json": "{\"progress\":0}"
+    },
+    {
+      "event_id": 77,
+      "created_at_utc": "2026-02-19T02:53:24.028739+00:00",
+      "created_at_local": "2026-02-18 23:53",
+      "created_at": "2026-02-19T02:53:24.028739+00:00",
+      "user_id": "56935281354",
+      "ip_address": "200.73.209.14",
+      "event_name": "link_click",
+      "state": "clicked",
+      "reply_text": "",
+      "latitude": null,
+      "longitude": null,
+      "google_address": "",
+      "google_maps_url": "",
+      "location_source": "ip_approx",
+      "details": {
+        "video_url": "https://www.youtube.com/watch?v=IITfVcgWYPU"
+      },
+      "details_json": "{\"video_url\":\"https://www.youtube.com/watch?v=IITfVcgWYPU\"}"
+    },
+    {
+      "event_id": 76,
+      "created_at_utc": "2026-02-19T02:53:21.844278+00:00",
+      "created_at_local": "2026-02-18 23:53",
+      "created_at": "2026-02-19T02:53:21.844278+00:00",
+      "user_id": "56935281354",
+      "ip_address": "200.73.209.14",
+      "event_name": "page_hidden",
+      "state": "N/D",
+      "reply_text": "",
+      "latitude": null,
+      "longitude": null,
+      "google_address": "",
+      "google_maps_url": "",
+      "location_source": "ip_approx",
+      "details": {
+        "progress": 0
+      },
+      "details_json": "{\"progress\":0}"
+    },
+    {
+      "event_id": 75,
+      "created_at_utc": "2026-02-19T02:53:20.773950+00:00",
+      "created_at_local": "2026-02-18 23:53",
+      "created_at": "2026-02-19T02:53:20.773950+00:00",
+      "user_id": "56935281354",
+      "ip_address": "200.73.209.14",
+      "event_name": "player_ready",
+      "state": "N/D",
+      "reply_text": "",
+      "latitude": null,
+      "longitude": null,
+      "google_address": "",
+      "google_maps_url": "",
+      "location_source": "ip_approx",
+      "details": {},
+      "details_json": "{}"
+    },
+    {
+      "event_id": 74,
+      "created_at_utc": "2026-02-19T02:53:19.644102+00:00",
+      "created_at_local": "2026-02-18 23:53",
+      "created_at": "2026-02-19T02:53:19.644102+00:00",
+      "user_id": "56935281354",
+      "ip_address": "200.73.209.14",
+      "event_name": "geo_location_error",
+      "state": "N/D",
+      "reply_text": "",
+      "latitude": null,
+      "longitude": null,
+      "google_address": "",
+      "google_maps_url": "",
+      "location_source": "ip_approx",
+      "details": {
+        "code": 1,
+        "message": "User denied Geolocation"
+      },
+      "details_json": "{\"code\":1,\"message\":\"User denied Geolocation\"}"
+    },
+    {
+      "event_id": 73,
+      "created_at_utc": "2026-02-19T02:53:19.588752+00:00",
+      "created_at_local": "2026-02-18 23:53",
+      "created_at": "2026-02-19T02:53:19.588752+00:00",
+      "user_id": "56935281354",
+      "ip_address": "200.73.209.14",
+      "event_name": "page_open_client",
+      "state": "N/D",
+      "reply_text": "",
+      "latitude": null,
+      "longitude": null,
+      "google_address": "",
+      "google_maps_url": "",
+      "location_source": "ip_approx",
+      "details": {},
+      "details_json": "{}"
+    },
+    {
+      "event_id": 72,
+      "created_at_utc": "2026-02-19T02:53:19.446458+00:00",
+      "created_at_local": "2026-02-18 23:53",
+      "created_at": "2026-02-19T02:53:19.446458+00:00",
+      "user_id": "56935281354",
+      "ip_address": "200.73.209.14",
+      "event_name": "page_hidden",
+      "state": "N/D",
+      "reply_text": "",
+      "latitude": null,
+      "longitude": null,
+      "google_address": "",
+      "google_maps_url": "",
+      "location_source": "ip_approx",
+      "details": {
+        "progress": 0
+      },
+      "details_json": "{\"progress\":0}"
+    },
+    {
+      "event_id": 71,
+      "created_at_utc": "2026-02-19T02:53:19.289298+00:00",
+      "created_at_local": "2026-02-18 23:53",
+      "created_at": "2026-02-19T02:53:19.289298+00:00",
+      "user_id": "56935281354",
+      "ip_address": "200.73.209.14",
+      "event_name": "page_open_server",
+      "state": "clicked",
+      "reply_text": "",
+      "latitude": null,
+      "longitude": null,
+      "google_address": "",
+      "google_maps_url": "",
+      "location_source": "ip_approx",
+      "details": {
+        "video_id": "IITfVcgWYPU"
+      },
+      "details_json": "{\"video_id\":\"IITfVcgWYPU\"}"
+    },
+    {
+      "event_id": 70,
+      "created_at_utc": "2026-02-19T02:53:19.233168+00:00",
+      "created_at_local": "2026-02-18 23:53",
+      "created_at": "2026-02-19T02:53:19.233168+00:00",
+      "user_id": "56935281354",
+      "ip_address": "200.73.209.14",
+      "event_name": "page_visible",
+      "state": "N/D",
+      "reply_text": "",
+      "latitude": null,
+      "longitude": null,
+      "google_address": "",
+      "google_maps_url": "",
+      "location_source": "ip_approx",
+      "details": {
+        "progress": 0
+      },
+      "details_json": "{\"progress\":0}"
+    },
+    {
+      "event_id": 69,
+      "created_at_utc": "2026-02-19T02:53:12.942244+00:00",
+      "created_at_local": "2026-02-18 23:53",
+      "created_at": "2026-02-19T02:53:12.942244+00:00",
+      "user_id": "56935281354",
+      "ip_address": "200.73.209.14",
+      "event_name": "page_hidden",
+      "state": "N/D",
+      "reply_text": "",
+      "latitude": null,
+      "longitude": null,
+      "google_address": "",
+      "google_maps_url": "",
+      "location_source": "ip_approx",
+      "details": {
+        "progress": 0
+      },
+      "details_json": "{\"progress\":0}"
+    },
+    {
+      "event_id": 68,
+      "created_at_utc": "2026-02-19T02:53:12.671862+00:00",
+      "created_at_local": "2026-02-18 23:53",
+      "created_at": "2026-02-19T02:53:12.671862+00:00",
+      "user_id": "56935281354",
+      "ip_address": "200.73.209.14",
+      "event_name": "player_state",
+      "state": "paused",
+      "reply_text": "",
+      "latitude": null,
+      "longitude": null,
+      "google_address": "",
+      "google_maps_url": "",
+      "location_source": "ip_approx",
+      "details": {
+        "progress": 0,
+        "state": "paused"
+      },
+      "details_json": "{\"progress\":0,\"state\":\"paused\"}"
+    },
+    {
+      "event_id": 67,
+      "created_at_utc": "2026-02-19T02:53:10.499898+00:00",
+      "created_at_local": "2026-02-18 23:53",
+      "created_at": "2026-02-19T02:53:10.499898+00:00",
+      "user_id": "56935281354",
+      "ip_address": "200.73.209.14",
+      "event_name": "player_state",
+      "state": "playing",
+      "reply_text": "",
+      "latitude": null,
+      "longitude": null,
+      "google_address": "",
+      "google_maps_url": "",
+      "location_source": "ip_approx",
+      "details": {
+        "progress": 0,
+        "state": "playing"
+      },
+      "details_json": "{\"progress\":0,\"state\":\"playing\"}"
+    },
+    {
+      "event_id": 66,
+      "created_at_utc": "2026-02-19T02:53:09.414317+00:00",
+      "created_at_local": "2026-02-18 23:53",
+      "created_at": "2026-02-19T02:53:09.414317+00:00",
+      "user_id": "56935281354",
+      "ip_address": "200.73.209.14",
+      "event_name": "player_state",
+      "state": "unstarted",
+      "reply_text": "",
+      "latitude": null,
+      "longitude": null,
+      "google_address": "",
+      "google_maps_url": "",
+      "location_source": "ip_approx",
+      "details": {
+        "progress": 0,
+        "state": "unstarted"
+      },
+      "details_json": "{\"progress\":0,\"state\":\"unstarted\"}"
+    },
+    {
+      "event_id": 65,
+      "created_at_utc": "2026-02-19T02:53:09.360386+00:00",
+      "created_at_local": "2026-02-18 23:53",
+      "created_at": "2026-02-19T02:53:09.360386+00:00",
+      "user_id": "56935281354",
+      "ip_address": "200.73.209.14",
+      "event_name": "player_state",
+      "state": "buffering",
+      "reply_text": "",
+      "latitude": null,
+      "longitude": null,
+      "google_address": "",
+      "google_maps_url": "",
+      "location_source": "ip_approx",
+      "details": {
+        "progress": 0,
+        "state": "buffering"
+      },
+      "details_json": "{\"progress\":0,\"state\":\"buffering\"}"
+    },
+    {
+      "event_id": 64,
+      "created_at_utc": "2026-02-19T02:53:07.965211+00:00",
+      "created_at_local": "2026-02-18 23:53",
+      "created_at": "2026-02-19T02:53:07.965211+00:00",
+      "user_id": "56935281354",
+      "ip_address": "200.73.209.14",
+      "event_name": "player_ready",
+      "state": "N/D",
+      "reply_text": "",
+      "latitude": null,
+      "longitude": null,
+      "google_address": "",
+      "google_maps_url": "",
+      "location_source": "ip_approx",
+      "details": {},
+      "details_json": "{}"
+    },
+    {
+      "event_id": 63,
+      "created_at_utc": "2026-02-19T02:53:06.954860+00:00",
+      "created_at_local": "2026-02-18 23:53",
+      "created_at": "2026-02-19T02:53:06.954860+00:00",
+      "user_id": "56935281354",
+      "ip_address": "200.73.209.14",
+      "event_name": "geo_location_error",
+      "state": "N/D",
+      "reply_text": "",
+      "latitude": null,
+      "longitude": null,
+      "google_address": "",
+      "google_maps_url": "",
+      "location_source": "ip_approx",
+      "details": {
+        "code": 1,
+        "message": "User denied Geolocation"
+      },
+      "details_json": "{\"code\":1,\"message\":\"User denied Geolocation\"}"
+    },
+    {
+      "event_id": 62,
+      "created_at_utc": "2026-02-19T02:53:06.892857+00:00",
+      "created_at_local": "2026-02-18 23:53",
+      "created_at": "2026-02-19T02:53:06.892857+00:00",
+      "user_id": "56935281354",
+      "ip_address": "200.73.209.14",
+      "event_name": "page_open_client",
+      "state": "N/D",
+      "reply_text": "",
+      "latitude": null,
+      "longitude": null,
+      "google_address": "",
+      "google_maps_url": "",
+      "location_source": "ip_approx",
+      "details": {},
+      "details_json": "{}"
+    },
+    {
+      "event_id": 61,
+      "created_at_utc": "2026-02-19T02:53:04.557757+00:00",
+      "created_at_local": "2026-02-18 23:53",
+      "created_at": "2026-02-19T02:53:04.557757+00:00",
+      "user_id": "56935281354",
+      "ip_address": "200.73.209.14",
+      "event_name": "page_open_server",
+      "state": "clicked",
+      "reply_text": "",
+      "latitude": null,
+      "longitude": null,
+      "google_address": "",
+      "google_maps_url": "",
+      "location_source": "ip_approx",
+      "details": {
+        "video_id": "IITfVcgWYPU"
+      },
+      "details_json": "{\"video_id\":\"IITfVcgWYPU\"}"
+    },
+    {
+      "event_id": 60,
+      "created_at_utc": "2026-02-19T02:52:47.765005+00:00",
+      "created_at_local": "2026-02-18 23:52",
+      "created_at": "2026-02-19T02:52:47.765005+00:00",
+      "user_id": "56935281354",
+      "ip_address": "200.73.209.14",
+      "event_name": "page_open_server",
+      "state": "clicked",
+      "reply_text": "",
+      "latitude": null,
+      "longitude": null,
+      "google_address": "",
+      "google_maps_url": "",
+      "location_source": "ip_approx",
+      "details": {
+        "video_id": "IITfVcgWYPU"
+      },
+      "details_json": "{\"video_id\":\"IITfVcgWYPU\"}"
+    },
+    {
+      "event_id": 59,
+      "created_at_utc": "2026-02-19T02:40:12.386838+00:00",
+      "created_at_local": "2026-02-18 23:40",
+      "created_at": "2026-02-19T02:40:12.386838+00:00",
+      "user_id": "56935281354",
+      "ip_address": "200.73.209.14",
+      "event_name": "link_click",
+      "state": "clicked",
+      "reply_text": "",
+      "latitude": null,
+      "longitude": null,
+      "google_address": "",
+      "google_maps_url": "",
+      "location_source": "ip_approx",
+      "details": {
+        "video_url": "https://www.youtube.com/watch?v=IITfVcgWYPU"
+      },
+      "details_json": "{\"video_url\":\"https://www.youtube.com/watch?v=IITfVcgWYPU\"}"
+    },
+    {
+      "event_id": 58,
+      "created_at_utc": "2026-02-19T02:40:03.703844+00:00",
+      "created_at_local": "2026-02-18 23:40",
+      "created_at": "2026-02-19T02:40:03.703844+00:00",
+      "user_id": "56935281354",
+      "ip_address": "200.73.209.14",
+      "event_name": "link_click",
+      "state": "clicked",
+      "reply_text": "",
+      "latitude": null,
+      "longitude": null,
+      "google_address": "",
+      "google_maps_url": "",
+      "location_source": "ip_approx",
+      "details": {
+        "video_url": "https://www.youtube.com/watch?v=IITfVcgWYPU"
+      },
+      "details_json": "{\"video_url\":\"https://www.youtube.com/watch?v=IITfVcgWYPU\"}"
+    },
+    {
+      "event_id": 56,
+      "created_at_utc": "2026-02-19T02:32:35.231508+00:00",
+      "created_at_local": "2026-02-18 23:32",
+      "created_at": "2026-02-19T02:32:35.231508+00:00",
+      "user_id": "56935281354",
+      "ip_address": "200.73.209.14",
+      "event_name": "page_hidden",
+      "state": "N/D",
+      "reply_text": "",
+      "latitude": null,
+      "longitude": null,
+      "google_address": "",
+      "google_maps_url": "",
+      "location_source": "ip_approx",
+      "details": {
+        "progress": 0
+      },
+      "details_json": "{\"progress\":0}"
+    },
+    {
+      "event_id": 55,
+      "created_at_utc": "2026-02-19T02:32:08.380625+00:00",
+      "created_at_local": "2026-02-18 23:32",
+      "created_at": "2026-02-19T02:32:08.380625+00:00",
+      "user_id": "56935281354",
+      "ip_address": "200.73.209.14",
+      "event_name": "player_state",
+      "state": "ended",
+      "reply_text": "",
+      "latitude": null,
+      "longitude": null,
+      "google_address": "",
+      "google_maps_url": "",
+      "location_source": "ip_approx",
+      "details": {
+        "progress": 0,
+        "state": "ended"
+      },
+      "details_json": "{\"progress\":0,\"state\":\"ended\"}"
+    },
+    {
+      "event_id": 54,
+      "created_at_utc": "2026-02-19T02:32:08.379493+00:00",
+      "created_at_local": "2026-02-18 23:32",
+      "created_at": "2026-02-19T02:32:08.379493+00:00",
+      "user_id": "56935281354",
+      "ip_address": "200.73.209.14",
+      "event_name": "video_completed",
+      "state": "N/D",
+      "reply_text": "",
+      "latitude": null,
+      "longitude": null,
+      "google_address": "",
+      "google_maps_url": "",
+      "location_source": "ip_approx",
+      "details": {
+        "progress": 100
+      },
+      "details_json": "{\"progress\":100}"
+    },
+    {
+      "event_id": 53,
+      "created_at_utc": "2026-02-19T02:32:06.743554+00:00",
+      "created_at_local": "2026-02-18 23:32",
+      "created_at": "2026-02-19T02:32:06.743554+00:00",
+      "user_id": "56935281354",
+      "ip_address": "200.73.209.14",
+      "event_name": "player_state",
+      "state": "playing",
+      "reply_text": "",
+      "latitude": null,
+      "longitude": null,
+      "google_address": "",
+      "google_maps_url": "",
+      "location_source": "ip_approx",
+      "details": {
+        "progress": 0,
+        "state": "playing"
+      },
+      "details_json": "{\"progress\":0,\"state\":\"playing\"}"
+    },
+    {
+      "event_id": 52,
+      "created_at_utc": "2026-02-19T02:32:05.138956+00:00",
+      "created_at_local": "2026-02-18 23:32",
+      "created_at": "2026-02-19T02:32:05.138956+00:00",
+      "user_id": "56935281354",
+      "ip_address": "200.73.209.14",
+      "event_name": "player_state",
+      "state": "buffering",
+      "reply_text": "",
+      "latitude": null,
+      "longitude": null,
+      "google_address": "",
+      "google_maps_url": "",
+      "location_source": "ip_approx",
+      "details": {
+        "progress": 0,
+        "state": "buffering"
+      },
+      "details_json": "{\"progress\":0,\"state\":\"buffering\"}"
+    },
+    {
+      "event_id": 51,
+      "created_at_utc": "2026-02-19T02:32:05.126115+00:00",
+      "created_at_local": "2026-02-18 23:32",
+      "created_at": "2026-02-19T02:32:05.126115+00:00",
+      "user_id": "56935281354",
+      "ip_address": "200.73.209.14",
+      "event_name": "player_state",
+      "state": "unstarted",
+      "reply_text": "",
+      "latitude": null,
+      "longitude": null,
+      "google_address": "",
+      "google_maps_url": "",
+      "location_source": "ip_approx",
+      "details": {
+        "progress": 0,
+        "state": "unstarted"
+      },
+      "details_json": "{\"progress\":0,\"state\":\"unstarted\"}"
+    },
+    {
+      "event_id": 50,
+      "created_at_utc": "2026-02-19T02:32:03.660736+00:00",
+      "created_at_local": "2026-02-18 23:32",
+      "created_at": "2026-02-19T02:32:03.660736+00:00",
+      "user_id": "56935281354",
+      "ip_address": "200.73.209.14",
+      "event_name": "player_ready",
+      "state": "N/D",
+      "reply_text": "",
+      "latitude": null,
+      "longitude": null,
+      "google_address": "",
+      "google_maps_url": "",
+      "location_source": "ip_approx",
+      "details": {},
+      "details_json": "{}"
+    },
+    {
+      "event_id": 49,
+      "created_at_utc": "2026-02-19T02:32:02.702448+00:00",
+      "created_at_local": "2026-02-18 23:32",
+      "created_at": "2026-02-19T02:32:02.702448+00:00",
+      "user_id": "56935281354",
+      "ip_address": "200.73.209.14",
+      "event_name": "page_open_client",
+      "state": "N/D",
+      "reply_text": "",
+      "latitude": null,
+      "longitude": null,
+      "google_address": "",
+      "google_maps_url": "",
+      "location_source": "ip_approx",
+      "details": {},
+      "details_json": "{}"
+    },
+    {
+      "event_id": 48,
+      "created_at_utc": "2026-02-19T02:32:02.551945+00:00",
+      "created_at_local": "2026-02-18 23:32",
+      "created_at": "2026-02-19T02:32:02.551945+00:00",
+      "user_id": "56935281354",
+      "ip_address": "200.73.209.14",
+      "event_name": "page_hidden",
+      "state": "N/D",
+      "reply_text": "",
+      "latitude": null,
+      "longitude": null,
+      "google_address": "",
+      "google_maps_url": "",
+      "location_source": "ip_approx",
+      "details": {
+        "progress": 0
+      },
+      "details_json": "{\"progress\":0}"
+    },
+    {
+      "event_id": 47,
+      "created_at_utc": "2026-02-19T02:32:01.519471+00:00",
+      "created_at_local": "2026-02-18 23:32",
+      "created_at": "2026-02-19T02:32:01.519471+00:00",
+      "user_id": "56935281354",
+      "ip_address": "200.73.209.14",
+      "event_name": "page_open_server",
+      "state": "clicked",
+      "reply_text": "",
+      "latitude": null,
+      "longitude": null,
+      "google_address": "",
+      "google_maps_url": "",
+      "location_source": "ip_approx",
+      "details": {
+        "video_id": "IITfVcgWYPU"
+      },
+      "details_json": "{\"video_id\":\"IITfVcgWYPU\"}"
+    },
+    {
+      "event_id": 46,
+      "created_at_utc": "2026-02-19T02:32:01.399551+00:00",
+      "created_at_local": "2026-02-18 23:32",
+      "created_at": "2026-02-19T02:32:01.399551+00:00",
+      "user_id": "56935281354",
+      "ip_address": "200.73.209.14",
+      "event_name": "page_visible",
+      "state": "N/D",
+      "reply_text": "",
+      "latitude": null,
+      "longitude": null,
+      "google_address": "",
+      "google_maps_url": "",
+      "location_source": "ip_approx",
+      "details": {
+        "progress": 0
+      },
+      "details_json": "{\"progress\":0}"
+    },
+    {
+      "event_id": 45,
+      "created_at_utc": "2026-02-19T02:31:56.003230+00:00",
+      "created_at_local": "2026-02-18 23:31",
+      "created_at": "2026-02-19T02:31:56.003230+00:00",
+      "user_id": "56935281354",
+      "ip_address": "200.73.209.14",
+      "event_name": "page_hidden",
+      "state": "N/D",
+      "reply_text": "",
+      "latitude": null,
+      "longitude": null,
+      "google_address": "",
+      "google_maps_url": "",
+      "location_source": "ip_approx",
+      "details": {
+        "progress": 0
+      },
+      "details_json": "{\"progress\":0}"
+    },
+    {
+      "event_id": 44,
+      "created_at_utc": "2026-02-19T02:31:53.515699+00:00",
+      "created_at_local": "2026-02-18 23:31",
+      "created_at": "2026-02-19T02:31:53.515699+00:00",
+      "user_id": "56935281354",
+      "ip_address": "200.73.209.14",
+      "event_name": "page_visible",
+      "state": "N/D",
+      "reply_text": "",
+      "latitude": null,
+      "longitude": null,
+      "google_address": "",
+      "google_maps_url": "",
+      "location_source": "ip_approx",
+      "details": {
+        "progress": 0
+      },
+      "details_json": "{\"progress\":0}"
+    },
+    {
+      "event_id": 43,
+      "created_at_utc": "2026-02-19T02:31:41.838377+00:00",
+      "created_at_local": "2026-02-18 23:31",
+      "created_at": "2026-02-19T02:31:41.838377+00:00",
+      "user_id": "56935281354",
+      "ip_address": "200.73.209.14",
+      "event_name": "page_hidden",
+      "state": "N/D",
+      "reply_text": "",
+      "latitude": null,
+      "longitude": null,
+      "google_address": "",
+      "google_maps_url": "",
+      "location_source": "ip_approx",
+      "details": {
+        "progress": 0
+      },
+      "details_json": "{\"progress\":0}"
+    },
+    {
+      "event_id": 42,
+      "created_at_utc": "2026-02-19T02:31:41.061677+00:00",
+      "created_at_local": "2026-02-18 23:31",
+      "created_at": "2026-02-19T02:31:41.061677+00:00",
+      "user_id": "56935281354",
+      "ip_address": "200.73.209.14",
+      "event_name": "player_ready",
+      "state": "N/D",
+      "reply_text": "",
+      "latitude": null,
+      "longitude": null,
+      "google_address": "",
+      "google_maps_url": "",
+      "location_source": "ip_approx",
+      "details": {},
+      "details_json": "{}"
+    },
+    {
+      "event_id": 41,
+      "created_at_utc": "2026-02-19T02:31:40.155536+00:00",
+      "created_at_local": "2026-02-18 23:31",
+      "created_at": "2026-02-19T02:31:40.155536+00:00",
+      "user_id": "56935281354",
+      "ip_address": "200.73.209.14",
+      "event_name": "page_open_client",
+      "state": "N/D",
+      "reply_text": "",
+      "latitude": null,
+      "longitude": null,
+      "google_address": "",
+      "google_maps_url": "",
+      "location_source": "ip_approx",
+      "details": {},
+      "details_json": "{}"
+    },
+    {
+      "event_id": 40,
+      "created_at_utc": "2026-02-19T02:31:39.821962+00:00",
+      "created_at_local": "2026-02-18 23:31",
+      "created_at": "2026-02-19T02:31:39.821962+00:00",
+      "user_id": "56935281354",
+      "ip_address": "200.73.209.14",
+      "event_name": "page_open_server",
+      "state": "clicked",
+      "reply_text": "",
+      "latitude": null,
+      "longitude": null,
+      "google_address": "",
+      "google_maps_url": "",
+      "location_source": "ip_approx",
+      "details": {
+        "video_id": "IITfVcgWYPU"
+      },
+      "details_json": "{\"video_id\":\"IITfVcgWYPU\"}"
+    },
+    {
+      "event_id": 39,
+      "created_at_utc": "2026-02-19T02:22:22.759558+00:00",
+      "created_at_local": "2026-02-18 23:22",
+      "created_at": "2026-02-19T02:22:22.759558+00:00",
+      "user_id": "56935281354",
+      "ip_address": "200.73.209.14",
+      "event_name": "page_hidden",
+      "state": "N/D",
+      "reply_text": "",
+      "latitude": null,
+      "longitude": null,
+      "google_address": "",
+      "google_maps_url": "",
+      "location_source": "ip_approx",
+      "details": {
+        "progress": 0
+      },
+      "details_json": "{\"progress\":0}"
+    },
+    {
+      "event_id": 38,
+      "created_at_utc": "2026-02-19T02:21:36.448578+00:00",
+      "created_at_local": "2026-02-18 23:21",
+      "created_at": "2026-02-19T02:21:36.448578+00:00",
+      "user_id": "56935281354",
+      "ip_address": "200.73.209.14",
+      "event_name": "page_visible",
+      "state": "N/D",
+      "reply_text": "",
+      "latitude": null,
+      "longitude": null,
+      "google_address": "",
+      "google_maps_url": "",
+      "location_source": "ip_approx",
+      "details": {
+        "progress": 0
+      },
+      "details_json": "{\"progress\":0}"
+    },
+    {
+      "event_id": 37,
+      "created_at_utc": "2026-02-19T02:21:34.593385+00:00",
+      "created_at_local": "2026-02-18 23:21",
+      "created_at": "2026-02-19T02:21:34.593385+00:00",
+      "user_id": "56935281354",
+      "ip_address": "200.73.209.14",
+      "event_name": "page_hidden",
+      "state": "N/D",
+      "reply_text": "",
+      "latitude": null,
+      "longitude": null,
+      "google_address": "",
+      "google_maps_url": "",
+      "location_source": "ip_approx",
+      "details": {
+        "progress": 0
+      },
+      "details_json": "{\"progress\":0}"
+    },
+    {
+      "event_id": 36,
+      "created_at_utc": "2026-02-19T02:21:34.532434+00:00",
+      "created_at_local": "2026-02-18 23:21",
+      "created_at": "2026-02-19T02:21:34.532434+00:00",
+      "user_id": "56935281354",
+      "ip_address": "200.73.209.14",
+      "event_name": "page_exit",
+      "state": "N/D",
+      "reply_text": "",
+      "latitude": null,
+      "longitude": null,
+      "google_address": "",
+      "google_maps_url": "",
+      "location_source": "ip_approx",
+      "details": {
+        "progress": 0
+      },
+      "details_json": "{\"progress\":0}"
+    },
+    {
+      "event_id": 35,
+      "created_at_utc": "2026-02-19T02:21:33.511236+00:00",
+      "created_at_local": "2026-02-18 23:21",
+      "created_at": "2026-02-19T02:21:33.511236+00:00",
+      "user_id": "56935281354",
+      "ip_address": "200.73.209.14",
+      "event_name": "player_ready",
+      "state": "N/D",
+      "reply_text": "",
+      "latitude": null,
+      "longitude": null,
+      "google_address": "",
+      "google_maps_url": "",
+      "location_source": "ip_approx",
+      "details": {},
+      "details_json": "{}"
+    },
+    {
+      "event_id": 34,
+      "created_at_utc": "2026-02-19T02:21:32.707841+00:00",
+      "created_at_local": "2026-02-18 23:21",
+      "created_at": "2026-02-19T02:21:32.707841+00:00",
+      "user_id": "56935281354",
+      "ip_address": "200.73.209.14",
+      "event_name": "page_open_client",
+      "state": "N/D",
+      "reply_text": "",
+      "latitude": null,
+      "longitude": null,
+      "google_address": "",
+      "google_maps_url": "",
+      "location_source": "ip_approx",
+      "details": {},
+      "details_json": "{}"
+    },
+    {
+      "event_id": 33,
+      "created_at_utc": "2026-02-19T02:21:32.591397+00:00",
+      "created_at_local": "2026-02-18 23:21",
+      "created_at": "2026-02-19T02:21:32.591397+00:00",
+      "user_id": "56935281354",
+      "ip_address": "200.73.209.14",
+      "event_name": "page_hidden",
+      "state": "N/D",
+      "reply_text": "",
+      "latitude": null,
+      "longitude": null,
+      "google_address": "",
+      "google_maps_url": "",
+      "location_source": "ip_approx",
+      "details": {
+        "progress": 0
+      },
+      "details_json": "{\"progress\":0}"
+    },
+    {
+      "event_id": 32,
+      "created_at_utc": "2026-02-19T02:21:32.422628+00:00",
+      "created_at_local": "2026-02-18 23:21",
+      "created_at": "2026-02-19T02:21:32.422628+00:00",
+      "user_id": "56935281354",
+      "ip_address": "200.73.209.14",
+      "event_name": "page_exit",
+      "state": "N/D",
+      "reply_text": "",
+      "latitude": null,
+      "longitude": null,
+      "google_address": "",
+      "google_maps_url": "",
+      "location_source": "ip_approx",
+      "details": {
+        "progress": 0
+      },
+      "details_json": "{\"progress\":0}"
+    },
+    {
+      "event_id": 31,
+      "created_at_utc": "2026-02-19T02:21:32.368332+00:00",
+      "created_at_local": "2026-02-18 23:21",
+      "created_at": "2026-02-19T02:21:32.368332+00:00",
+      "user_id": "56935281354",
+      "ip_address": "200.73.209.14",
+      "event_name": "page_open_server",
+      "state": "clicked",
+      "reply_text": "",
+      "latitude": null,
+      "longitude": null,
+      "google_address": "",
+      "google_maps_url": "",
+      "location_source": "ip_approx",
+      "details": {
+        "video_id": "IITfVcgWYPU"
+      },
+      "details_json": "{\"video_id\":\"IITfVcgWYPU\"}"
+    },
+    {
+      "event_id": 30,
+      "created_at_utc": "2026-02-19T02:21:29.441983+00:00",
+      "created_at_local": "2026-02-18 23:21",
+      "created_at": "2026-02-19T02:21:29.441983+00:00",
+      "user_id": "56935281354",
+      "ip_address": "200.73.209.14",
+      "event_name": "page_visible",
+      "state": "N/D",
+      "reply_text": "",
+      "latitude": null,
+      "longitude": null,
+      "google_address": "",
+      "google_maps_url": "",
+      "location_source": "ip_approx",
+      "details": {
+        "progress": 0
+      },
+      "details_json": "{\"progress\":0}"
+    },
+    {
+      "event_id": 29,
+      "created_at_utc": "2026-02-19T02:19:34.981867+00:00",
+      "created_at_local": "2026-02-18 23:19",
+      "created_at": "2026-02-19T02:19:34.981867+00:00",
+      "user_id": "56935281354",
+      "ip_address": "200.73.209.14",
+      "event_name": "page_hidden",
+      "state": "N/D",
+      "reply_text": "",
+      "latitude": null,
+      "longitude": null,
+      "google_address": "",
+      "google_maps_url": "",
+      "location_source": "ip_approx",
+      "details": {
+        "progress": 0
+      },
+      "details_json": "{\"progress\":0}"
+    },
+    {
+      "event_id": 28,
+      "created_at_utc": "2026-02-19T02:19:34.408835+00:00",
+      "created_at_local": "2026-02-18 23:19",
+      "created_at": "2026-02-19T02:19:34.408835+00:00",
+      "user_id": "56935281354",
+      "ip_address": "200.73.209.14",
+      "event_name": "player_state",
+      "state": "paused",
+      "reply_text": "",
+      "latitude": null,
+      "longitude": null,
+      "google_address": "",
+      "google_maps_url": "",
+      "location_source": "ip_approx",
+      "details": {
+        "progress": 0,
+        "state": "paused"
+      },
+      "details_json": "{\"progress\":0,\"state\":\"paused\"}"
+    },
+    {
+      "event_id": 27,
+      "created_at_utc": "2026-02-19T02:19:34.206221+00:00",
+      "created_at_local": "2026-02-18 23:19",
+      "created_at": "2026-02-19T02:19:34.206221+00:00",
+      "user_id": "56935281354",
+      "ip_address": "200.73.209.14",
+      "event_name": "player_state",
+      "state": "playing",
+      "reply_text": "",
+      "latitude": null,
+      "longitude": null,
+      "google_address": "",
+      "google_maps_url": "",
+      "location_source": "ip_approx",
+      "details": {
+        "progress": 0,
+        "state": "playing"
+      },
+      "details_json": "{\"progress\":0,\"state\":\"playing\"}"
+    },
+    {
+      "event_id": 26,
+      "created_at_utc": "2026-02-19T02:19:34.073699+00:00",
+      "created_at_local": "2026-02-18 23:19",
+      "created_at": "2026-02-19T02:19:34.073699+00:00",
+      "user_id": "56935281354",
+      "ip_address": "200.73.209.14",
+      "event_name": "player_state",
+      "state": "buffering",
+      "reply_text": "",
+      "latitude": null,
+      "longitude": null,
+      "google_address": "",
+      "google_maps_url": "",
+      "location_source": "ip_approx",
+      "details": {
+        "progress": 0,
+        "state": "buffering"
+      },
+      "details_json": "{\"progress\":0,\"state\":\"buffering\"}"
+    },
+    {
+      "event_id": 25,
+      "created_at_utc": "2026-02-19T02:19:32.570341+00:00",
+      "created_at_local": "2026-02-18 23:19",
+      "created_at": "2026-02-19T02:19:32.570341+00:00",
+      "user_id": "56935281354",
+      "ip_address": "200.73.209.14",
+      "event_name": "page_visible",
+      "state": "N/D",
+      "reply_text": "",
+      "latitude": null,
+      "longitude": null,
+      "google_address": "",
+      "google_maps_url": "",
+      "location_source": "ip_approx",
+      "details": {
+        "progress": 0
+      },
+      "details_json": "{\"progress\":0}"
+    },
+    {
+      "event_id": 24,
+      "created_at_utc": "2026-02-19T02:19:22.818484+00:00",
+      "created_at_local": "2026-02-18 23:19",
+      "created_at": "2026-02-19T02:19:22.818484+00:00",
+      "user_id": "56935281354",
+      "ip_address": "200.73.209.14",
+      "event_name": "page_hidden",
+      "state": "N/D",
+      "reply_text": "",
+      "latitude": null,
+      "longitude": null,
+      "google_address": "",
+      "google_maps_url": "",
+      "location_source": "ip_approx",
+      "details": {
+        "progress": 0
+      },
+      "details_json": "{\"progress\":0}"
+    },
+    {
+      "event_id": 23,
+      "created_at_utc": "2026-02-19T02:19:21.904462+00:00",
+      "created_at_local": "2026-02-18 23:19",
+      "created_at": "2026-02-19T02:19:21.904462+00:00",
+      "user_id": "56935281354",
+      "ip_address": "200.73.209.14",
+      "event_name": "page_visible",
+      "state": "N/D",
+      "reply_text": "",
+      "latitude": null,
+      "longitude": null,
+      "google_address": "",
+      "google_maps_url": "",
+      "location_source": "ip_approx",
+      "details": {
+        "progress": 0
+      },
+      "details_json": "{\"progress\":0}"
+    },
+    {
+      "event_id": 22,
+      "created_at_utc": "2026-02-19T02:16:30.441689+00:00",
+      "created_at_local": "2026-02-18 23:16",
+      "created_at": "2026-02-19T02:16:30.441689+00:00",
+      "user_id": "56935281354",
+      "ip_address": "200.73.209.14",
+      "event_name": "page_hidden",
+      "state": "N/D",
+      "reply_text": "",
+      "latitude": null,
+      "longitude": null,
+      "google_address": "",
+      "google_maps_url": "",
+      "location_source": "ip_approx",
+      "details": {
+        "progress": 0
+      },
+      "details_json": "{\"progress\":0}"
+    },
+    {
+      "event_id": 21,
+      "created_at_utc": "2026-02-19T02:16:03.600107+00:00",
+      "created_at_local": "2026-02-18 23:16",
+      "created_at": "2026-02-19T02:16:03.600107+00:00",
+      "user_id": "56935281354",
+      "ip_address": "200.73.209.14",
+      "event_name": "player_state",
+      "state": "paused",
+      "reply_text": "",
+      "latitude": null,
+      "longitude": null,
+      "google_address": "",
+      "google_maps_url": "",
+      "location_source": "ip_approx",
+      "details": {
+        "progress": 0,
+        "state": "paused"
+      },
+      "details_json": "{\"progress\":0,\"state\":\"paused\"}"
+    },
+    {
+      "event_id": 20,
+      "created_at_utc": "2026-02-19T02:16:02.333512+00:00",
+      "created_at_local": "2026-02-18 23:16",
+      "created_at": "2026-02-19T02:16:02.333512+00:00",
+      "user_id": "56935281354",
+      "ip_address": "200.73.209.14",
+      "event_name": "player_state",
+      "state": "playing",
+      "reply_text": "",
+      "latitude": null,
+      "longitude": null,
+      "google_address": "",
+      "google_maps_url": "",
+      "location_source": "ip_approx",
+      "details": {
+        "progress": 0,
+        "state": "playing"
+      },
+      "details_json": "{\"progress\":0,\"state\":\"playing\"}"
+    },
+    {
+      "event_id": 19,
+      "created_at_utc": "2026-02-19T02:16:00.940202+00:00",
+      "created_at_local": "2026-02-18 23:16",
+      "created_at": "2026-02-19T02:16:00.940202+00:00",
+      "user_id": "56935281354",
+      "ip_address": "200.73.209.14",
+      "event_name": "player_state",
+      "state": "buffering",
+      "reply_text": "",
+      "latitude": null,
+      "longitude": null,
+      "google_address": "",
+      "google_maps_url": "",
+      "location_source": "ip_approx",
+      "details": {
+        "progress": 0,
+        "state": "buffering"
+      },
+      "details_json": "{\"progress\":0,\"state\":\"buffering\"}"
+    },
+    {
+      "event_id": 18,
+      "created_at_utc": "2026-02-19T02:16:00.940202+00:00",
+      "created_at_local": "2026-02-18 23:16",
+      "created_at": "2026-02-19T02:16:00.940202+00:00",
+      "user_id": "56935281354",
+      "ip_address": "200.73.209.14",
+      "event_name": "player_state",
+      "state": "unstarted",
+      "reply_text": "",
+      "latitude": null,
+      "longitude": null,
+      "google_address": "",
+      "google_maps_url": "",
+      "location_source": "ip_approx",
+      "details": {
+        "progress": 0,
+        "state": "unstarted"
+      },
+      "details_json": "{\"progress\":0,\"state\":\"unstarted\"}"
+    },
+    {
+      "event_id": 17,
+      "created_at_utc": "2026-02-19T02:15:59.546545+00:00",
+      "created_at_local": "2026-02-18 23:15",
+      "created_at": "2026-02-19T02:15:59.546545+00:00",
+      "user_id": "56935281354",
+      "ip_address": "200.73.209.14",
+      "event_name": "player_ready",
+      "state": "N/D",
+      "reply_text": "",
+      "latitude": null,
+      "longitude": null,
+      "google_address": "",
+      "google_maps_url": "",
+      "location_source": "ip_approx",
+      "details": {},
+      "details_json": "{}"
+    },
+    {
+      "event_id": 16,
+      "created_at_utc": "2026-02-19T02:15:58.034974+00:00",
+      "created_at_local": "2026-02-18 23:15",
+      "created_at": "2026-02-19T02:15:58.034974+00:00",
+      "user_id": "56935281354",
+      "ip_address": "200.73.209.14",
+      "event_name": "page_open_client",
+      "state": "N/D",
+      "reply_text": "",
+      "latitude": null,
+      "longitude": null,
+      "google_address": "",
+      "google_maps_url": "",
+      "location_source": "ip_approx",
+      "details": {},
+      "details_json": "{}"
+    },
+    {
+      "event_id": 15,
+      "created_at_utc": "2026-02-19T02:15:57.155603+00:00",
+      "created_at_local": "2026-02-18 23:15",
+      "created_at": "2026-02-19T02:15:57.155603+00:00",
+      "user_id": "56935281354",
+      "ip_address": "200.73.209.14",
+      "event_name": "page_open_server",
+      "state": "clicked",
+      "reply_text": "",
+      "latitude": null,
+      "longitude": null,
+      "google_address": "",
+      "google_maps_url": "",
+      "location_source": "ip_approx",
+      "details": {
+        "video_id": "IITfVcgWYPU"
+      },
+      "details_json": "{\"video_id\":\"IITfVcgWYPU\"}"
+    },
+    {
+      "event_id": 14,
+      "created_at_utc": "2026-02-19T02:15:42.152865+00:00",
+      "created_at_local": "2026-02-18 23:15",
+      "created_at": "2026-02-19T02:15:42.152865+00:00",
+      "user_id": "56935281354",
+      "ip_address": "200.73.209.14",
+      "event_name": "page_open_server",
+      "state": "clicked",
+      "reply_text": "",
+      "latitude": null,
+      "longitude": null,
+      "google_address": "",
+      "google_maps_url": "",
+      "location_source": "ip_approx",
+      "details": {
+        "video_id": "IITfVcgWYPU"
+      },
+      "details_json": "{\"video_id\":\"IITfVcgWYPU\"}"
+    },
+    {
+      "event_id": 13,
+      "created_at_utc": "2026-02-19T02:14:50.843067+00:00",
+      "created_at_local": "2026-02-18 23:14",
+      "created_at": "2026-02-19T02:14:50.843067+00:00",
+      "user_id": "56935281354",
+      "ip_address": "200.73.209.14",
+      "event_name": "page_hidden",
+      "state": "N/D",
+      "reply_text": "",
+      "latitude": null,
+      "longitude": null,
+      "google_address": "",
+      "google_maps_url": "",
+      "location_source": "ip_approx",
+      "details": {
+        "progress": 0
+      },
+      "details_json": "{\"progress\":0}"
+    },
+    {
+      "event_id": 12,
+      "created_at_utc": "2026-02-19T02:14:46.753201+00:00",
+      "created_at_local": "2026-02-18 23:14",
+      "created_at": "2026-02-19T02:14:46.753201+00:00",
+      "user_id": "56935281354",
+      "ip_address": "200.73.209.14",
+      "event_name": "player_state",
+      "state": "paused",
+      "reply_text": "",
+      "latitude": null,
+      "longitude": null,
+      "google_address": "",
+      "google_maps_url": "",
+      "location_source": "ip_approx",
+      "details": {
+        "progress": 0,
+        "state": "paused"
+      },
+      "details_json": "{\"progress\":0,\"state\":\"paused\"}"
+    },
+    {
+      "event_id": 11,
+      "created_at_utc": "2026-02-19T02:14:45.298662+00:00",
+      "created_at_local": "2026-02-18 23:14",
+      "created_at": "2026-02-19T02:14:45.298662+00:00",
+      "user_id": "56935281354",
+      "ip_address": "200.73.209.14",
+      "event_name": "player_state",
+      "state": "playing",
+      "reply_text": "",
+      "latitude": null,
+      "longitude": null,
+      "google_address": "",
+      "google_maps_url": "",
+      "location_source": "ip_approx",
+      "details": {
+        "progress": 0,
+        "state": "playing"
+      },
+      "details_json": "{\"progress\":0,\"state\":\"playing\"}"
+    },
+    {
+      "event_id": 10,
+      "created_at_utc": "2026-02-19T02:14:44.539376+00:00",
+      "created_at_local": "2026-02-18 23:14",
+      "created_at": "2026-02-19T02:14:44.539376+00:00",
+      "user_id": "56935281354",
+      "ip_address": "200.73.209.14",
+      "event_name": "player_state",
+      "state": "buffering",
+      "reply_text": "",
+      "latitude": null,
+      "longitude": null,
+      "google_address": "",
+      "google_maps_url": "",
+      "location_source": "ip_approx",
+      "details": {
+        "progress": 0,
+        "state": "buffering"
+      },
+      "details_json": "{\"progress\":0,\"state\":\"buffering\"}"
+    },
+    {
+      "event_id": 9,
+      "created_at_utc": "2026-02-19T02:14:44.536639+00:00",
+      "created_at_local": "2026-02-18 23:14",
+      "created_at": "2026-02-19T02:14:44.536639+00:00",
+      "user_id": "56935281354",
+      "ip_address": "200.73.209.14",
+      "event_name": "player_state",
+      "state": "unstarted",
+      "reply_text": "",
+      "latitude": null,
+      "longitude": null,
+      "google_address": "",
+      "google_maps_url": "",
+      "location_source": "ip_approx",
+      "details": {
+        "progress": 0,
+        "state": "unstarted"
+      },
+      "details_json": "{\"progress\":0,\"state\":\"unstarted\"}"
+    },
+    {
+      "event_id": 8,
+      "created_at_utc": "2026-02-19T02:14:42.750177+00:00",
+      "created_at_local": "2026-02-18 23:14",
+      "created_at": "2026-02-19T02:14:42.750177+00:00",
+      "user_id": "56935281354",
+      "ip_address": "200.73.209.14",
+      "event_name": "player_ready",
+      "state": "N/D",
+      "reply_text": "",
+      "latitude": null,
+      "longitude": null,
+      "google_address": "",
+      "google_maps_url": "",
+      "location_source": "ip_approx",
+      "details": {},
+      "details_json": "{}"
+    },
+    {
+      "event_id": 7,
+      "created_at_utc": "2026-02-19T02:14:41.653886+00:00",
+      "created_at_local": "2026-02-18 23:14",
+      "created_at": "2026-02-19T02:14:41.653886+00:00",
+      "user_id": "56935281354",
+      "ip_address": "200.73.209.14",
+      "event_name": "page_open_client",
+      "state": "N/D",
+      "reply_text": "",
+      "latitude": null,
+      "longitude": null,
+      "google_address": "",
+      "google_maps_url": "",
+      "location_source": "ip_approx",
+      "details": {},
+      "details_json": "{}"
+    },
+    {
+      "event_id": 6,
+      "created_at_utc": "2026-02-19T02:14:41.185476+00:00",
+      "created_at_local": "2026-02-18 23:14",
+      "created_at": "2026-02-19T02:14:41.185476+00:00",
+      "user_id": "56935281354",
+      "ip_address": "200.73.209.14",
+      "event_name": "page_open_server",
+      "state": "clicked",
+      "reply_text": "",
+      "latitude": null,
+      "longitude": null,
+      "google_address": "",
+      "google_maps_url": "",
+      "location_source": "ip_approx",
+      "details": {
+        "video_id": "IITfVcgWYPU"
+      },
+      "details_json": "{\"video_id\":\"IITfVcgWYPU\"}"
+    },
+    {
+      "event_id": 5,
+      "created_at_utc": "2026-02-19T02:14:34.701027+00:00",
+      "created_at_local": "2026-02-18 23:14",
+      "created_at": "2026-02-19T02:14:34.701027+00:00",
+      "user_id": "56935281354",
+      "ip_address": "200.73.209.14",
+      "event_name": "page_hidden",
+      "state": "N/D",
+      "reply_text": "",
+      "latitude": null,
+      "longitude": null,
+      "google_address": "",
+      "google_maps_url": "",
+      "location_source": "ip_approx",
+      "details": {
+        "progress": 0
+      },
+      "details_json": "{\"progress\":0}"
+    },
+    {
+      "event_id": 4,
+      "created_at_utc": "2026-02-19T02:14:34.632093+00:00",
+      "created_at_local": "2026-02-18 23:14",
+      "created_at": "2026-02-19T02:14:34.632093+00:00",
+      "user_id": "56935281354",
+      "ip_address": "200.73.209.14",
+      "event_name": "page_exit",
+      "state": "N/D",
+      "reply_text": "",
+      "latitude": null,
+      "longitude": null,
+      "google_address": "",
+      "google_maps_url": "",
+      "location_source": "ip_approx",
+      "details": {
+        "progress": 0
+      },
+      "details_json": "{\"progress\":0}"
+    },
+    {
+      "event_id": 3,
+      "created_at_utc": "2026-02-19T02:14:21.043620+00:00",
+      "created_at_local": "2026-02-18 23:14",
+      "created_at": "2026-02-19T02:14:21.043620+00:00",
+      "user_id": "56935281354",
+      "ip_address": "200.73.209.14",
+      "event_name": "player_ready",
+      "state": "N/D",
+      "reply_text": "",
+      "latitude": null,
+      "longitude": null,
+      "google_address": "",
+      "google_maps_url": "",
+      "location_source": "ip_approx",
+      "details": {},
+      "details_json": "{}"
+    },
+    {
+      "event_id": 2,
+      "created_at_utc": "2026-02-19T02:14:19.874364+00:00",
+      "created_at_local": "2026-02-18 23:14",
+      "created_at": "2026-02-19T02:14:19.874364+00:00",
+      "user_id": "56935281354",
+      "ip_address": "200.73.209.14",
+      "event_name": "page_open_client",
+      "state": "N/D",
+      "reply_text": "",
+      "latitude": null,
+      "longitude": null,
+      "google_address": "",
+      "google_maps_url": "",
+      "location_source": "ip_approx",
+      "details": {},
+      "details_json": "{}"
+    },
+    {
+      "event_id": 1,
+      "created_at_utc": "2026-02-19T02:14:19.422076+00:00",
+      "created_at_local": "2026-02-18 23:14",
+      "created_at": "2026-02-19T02:14:19.422076+00:00",
+      "user_id": "56935281354",
+      "ip_address": "200.73.209.14",
+      "event_name": "page_open_server",
+      "state": "clicked",
+      "reply_text": "",
+      "latitude": null,
+      "longitude": null,
+      "google_address": "",
+      "google_maps_url": "",
+      "location_source": "ip_approx",
+      "details": {
+        "video_id": "IITfVcgWYPU"
+      },
+      "details_json": "{\"video_id\":\"IITfVcgWYPU\"}"
+    },
+    {
+      "event_id": 139,
+      "created_at_utc": "2026-02-02T03:13:20+00:00",
+      "created_at_local": "2026-02-02 00:13",
+      "created_at": "2026-02-02T03:13:20+00:00",
+      "user_id": "56935281354",
+      "ip_address": "200.73.209.14",
+      "event_name": "whatsapp_reply",
+      "state": "reply_received",
+      "reply_text": "tngo duddas no entnd bn",
+      "latitude": null,
+      "longitude": null,
+      "google_address": "",
+      "google_maps_url": "",
+      "location_source": "ip_approx",
+      "details": {
+        "from": "56935281354",
+        "has_text": true,
+        "intent": "duda",
+        "intent_score": 0.909,
+        "message_id": "wamid.SIMULATED-TYPO-1",
+        "message_type": "text",
+        "profile_name": "Usuario Demo",
+        "raw_message": {
+          "from": "56935281354",
+          "id": "wamid.SIMULATED-TYPO-1",
+          "text": {
+            "body": "tngo duddas no entnd bn"
+          },
+          "timestamp": "1770002000",
+          "type": "text"
+        },
+        "text": "tngo duddas no entnd bn",
+        "text_normalized": "tngo duddas no entnd bn",
+        "text_source": "text.body"
+      },
+      "details_json": "{\"from\":\"56935281354\",\"has_text\":true,\"intent\":\"duda\",\"intent_score\":0.909,\"message_id\":\"wamid.SIMULATED-TYPO-1\",\"message_type\":\"text\",\"profile_name\":\"Usuario Demo\",\"raw_message\":{\"from\":\"56935281354\",\"id\":\"wamid.SIMULATED-TYPO-1\",\"text\":{\"body\":\"tngo duddas no entnd bn\"},\"timestamp\":\"1770002000\",\"type\":\"text\"},\"text\":\"tngo duddas no entnd bn\",\"text_normalized\":\"tngo duddas no entnd bn\",\"text_source\":\"text.body\"}"
+    },
+    {
+      "event_id": 132,
+      "created_at_utc": "2026-02-02T02:56:40+00:00",
+      "created_at_local": "2026-02-01 23:56",
+      "created_at": "2026-02-02T02:56:40+00:00",
+      "user_id": "56935281354",
+      "ip_address": "200.73.209.14",
+      "event_name": "whatsapp_reply",
+      "state": "reply_received",
+      "reply_text": "prueba diagnostico",
+      "latitude": null,
+      "longitude": null,
+      "google_address": "",
+      "google_maps_url": "",
+      "location_source": "ip_approx",
+      "details": {
+        "from": "56935281354",
+        "message_id": "wamid.SIMULATED-2",
+        "message_type": "text",
+        "profile_name": "Usuario Demo",
+        "text": "prueba diagnostico"
+      },
+      "details_json": "{\"from\":\"56935281354\",\"message_id\":\"wamid.SIMULATED-2\",\"message_type\":\"text\",\"profile_name\":\"Usuario Demo\",\"text\":\"prueba diagnostico\"}"
+    },
+    {
+      "event_id": 130,
+      "created_at_utc": "2026-02-02T02:40:00+00:00",
+      "created_at_local": "2026-02-01 23:40",
+      "created_at": "2026-02-02T02:40:00+00:00",
+      "user_id": "56935281354",
+      "ip_address": "200.73.209.14",
+      "event_name": "whatsapp_reply",
+      "state": "reply_received",
+      "reply_text": "prueba webhook externo",
+      "latitude": null,
+      "longitude": null,
+      "google_address": "",
+      "google_maps_url": "",
+      "location_source": "ip_approx",
+      "details": {
+        "from": "56935281354",
+        "message_id": "wamid.SIMULATED-1",
+        "message_type": "text",
+        "profile_name": "Usuario Demo",
+        "text": "prueba webhook externo"
+      },
+      "details_json": "{\"from\":\"56935281354\",\"message_id\":\"wamid.SIMULATED-1\",\"message_type\":\"text\",\"profile_name\":\"Usuario Demo\",\"text\":\"prueba webhook externo\"}"
+    },
+    {
+      "event_id": 83,
+      "created_at_utc": "2026-02-02T02:40:00+00:00",
+      "created_at_local": "2026-02-01 23:40",
+      "created_at": "2026-02-02T02:40:00+00:00",
+      "user_id": "56935281354",
+      "ip_address": "127.0.0.1",
+      "event_name": "whatsapp_reply",
+      "state": "reply_received",
+      "reply_text": "Si, ya vi el video",
+      "latitude": null,
+      "longitude": null,
+      "google_address": "IP privada/local/no valida",
+      "google_maps_url": "",
+      "location_source": "ip_private",
+      "details": {
+        "from": "56935281354",
+        "message_id": "wamid.TEST-1",
+        "message_type": "text",
+        "profile_name": "Usuario Demo",
+        "text": "Si, ya vi el video"
+      },
+      "details_json": "{\"from\":\"56935281354\",\"message_id\":\"wamid.TEST-1\",\"message_type\":\"text\",\"profile_name\":\"Usuario Demo\",\"text\":\"Si, ya vi el video\"}"
+    }
+  ],
+  "reply_rows": [
+    {
+      "event_id": 159,
+      "created_at_utc": "2026-02-19T15:38:43+00:00",
+      "created_at_local": "2026-02-19 12:38",
+      "user_id": "56935281354",
+      "profile_name": "Javi Parada",
+      "text": "Te escribo para saber cómo te va",
+      "text_normalized": "te escribo para saber como te va",
+      "intent": "otro",
+      "intent_score": 0.667,
+      "message_id": "wamid.HBgLNTY5MzUyODEzNTQVAgASGBQzQTQ0NUMwRDg0ODIzQTAxN0QwOAA=",
+      "ip_address": "2a03:2880:21ff:57::",
+      "details_json": "{\"from\":\"56935281354\",\"has_text\":true,\"intent\":\"otro\",\"intent_score\":0.667,\"message_id\":\"wamid.HBgLNTY5MzUyODEzNTQVAgASGBQzQTQ0NUMwRDg0ODIzQTAxN0QwOAA=\",\"message_type\":\"text\",\"profile_name\":\"Javi Parada\",\"raw_message\":{\"from\":\"56935281354\",\"id\":\"wamid.HBgLNTY5MzUyODEzNTQVAgASGBQzQTQ0NUMwRDg0ODIzQTAxN0QwOAA=\",\"text\":{\"body\":\"Te escribo para saber cómo te va\"},\"timestamp\":\"1771515523\",\"type\":\"text\"},\"text\":\"Te escribo para saber cómo te va\",\"text_normalized\":\"te escribo para saber como te va\",\"text_source\":\"text.body\"}"
+    },
+    {
+      "event_id": 157,
+      "created_at_utc": "2026-02-19T15:37:15+00:00",
+      "created_at_local": "2026-02-19 12:37",
+      "user_id": "56935281354",
+      "profile_name": "Javi Parada",
+      "text": "Hola cómo estás",
+      "text_normalized": "hola como estas",
+      "intent": "otro",
+      "intent_score": 0.571,
+      "message_id": "wamid.HBgLNTY5MzUyODEzNTQVAgASGBQzQUI0RUVCNzQyNjZDREI4ODk2MAA=",
+      "ip_address": "2a03:2880:22ff:4::",
+      "details_json": "{\"from\":\"56935281354\",\"has_text\":true,\"intent\":\"otro\",\"intent_score\":0.571,\"message_id\":\"wamid.HBgLNTY5MzUyODEzNTQVAgASGBQzQUI0RUVCNzQyNjZDREI4ODk2MAA=\",\"message_type\":\"text\",\"profile_name\":\"Javi Parada\",\"raw_message\":{\"from\":\"56935281354\",\"id\":\"wamid.HBgLNTY5MzUyODEzNTQVAgASGBQzQUI0RUVCNzQyNjZDREI4ODk2MAA=\",\"text\":{\"body\":\"Hola cómo estás\"},\"timestamp\":\"1771515435\",\"type\":\"text\"},\"text\":\"Hola cómo estás\",\"text_normalized\":\"hola como estas\",\"text_source\":\"text.body\"}"
+    },
+    {
+      "event_id": 139,
+      "created_at_utc": "2026-02-02T03:13:20+00:00",
+      "created_at_local": "2026-02-02 00:13",
+      "user_id": "56935281354",
+      "profile_name": "Usuario Demo",
+      "text": "tngo duddas no entnd bn",
+      "text_normalized": "tngo duddas no entnd bn",
+      "intent": "duda",
+      "intent_score": 0.909,
+      "message_id": "wamid.SIMULATED-TYPO-1",
+      "ip_address": "200.73.209.14",
+      "details_json": "{\"from\":\"56935281354\",\"has_text\":true,\"intent\":\"duda\",\"intent_score\":0.909,\"message_id\":\"wamid.SIMULATED-TYPO-1\",\"message_type\":\"text\",\"profile_name\":\"Usuario Demo\",\"raw_message\":{\"from\":\"56935281354\",\"id\":\"wamid.SIMULATED-TYPO-1\",\"text\":{\"body\":\"tngo duddas no entnd bn\"},\"timestamp\":\"1770002000\",\"type\":\"text\"},\"text\":\"tngo duddas no entnd bn\",\"text_normalized\":\"tngo duddas no entnd bn\",\"text_source\":\"text.body\"}"
+    },
+    {
+      "event_id": 132,
+      "created_at_utc": "2026-02-02T02:56:40+00:00",
+      "created_at_local": "2026-02-01 23:56",
+      "user_id": "56935281354",
+      "profile_name": "Usuario Demo",
+      "text": "prueba diagnostico",
+      "text_normalized": "",
+      "intent": "",
+      "intent_score": null,
+      "message_id": "wamid.SIMULATED-2",
+      "ip_address": "200.73.209.14",
+      "details_json": "{\"from\":\"56935281354\",\"message_id\":\"wamid.SIMULATED-2\",\"message_type\":\"text\",\"profile_name\":\"Usuario Demo\",\"text\":\"prueba diagnostico\"}"
+    },
+    {
+      "event_id": 130,
+      "created_at_utc": "2026-02-02T02:40:00+00:00",
+      "created_at_local": "2026-02-01 23:40",
+      "user_id": "56935281354",
+      "profile_name": "Usuario Demo",
+      "text": "prueba webhook externo",
+      "text_normalized": "",
+      "intent": "",
+      "intent_score": null,
+      "message_id": "wamid.SIMULATED-1",
+      "ip_address": "200.73.209.14",
+      "details_json": "{\"from\":\"56935281354\",\"message_id\":\"wamid.SIMULATED-1\",\"message_type\":\"text\",\"profile_name\":\"Usuario Demo\",\"text\":\"prueba webhook externo\"}"
+    },
+    {
+      "event_id": 83,
+      "created_at_utc": "2026-02-02T02:40:00+00:00",
+      "created_at_local": "2026-02-01 23:40",
+      "user_id": "56935281354",
+      "profile_name": "Usuario Demo",
+      "text": "Si, ya vi el video",
+      "text_normalized": "",
+      "intent": "",
+      "intent_score": null,
+      "message_id": "wamid.TEST-1",
+      "ip_address": "127.0.0.1",
+      "details_json": "{\"from\":\"56935281354\",\"message_id\":\"wamid.TEST-1\",\"message_type\":\"text\",\"profile_name\":\"Usuario Demo\",\"text\":\"Si, ya vi el video\"}"
+    }
+  ]
+}
